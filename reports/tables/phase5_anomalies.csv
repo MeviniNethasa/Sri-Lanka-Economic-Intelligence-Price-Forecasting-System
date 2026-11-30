@@ -26,7 +26,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2016-02-01,Brent (USD/bbl),macro,33.7624,,5.2199,16.4323,,-4.3667,rolling_median,True,False,0.9247,False,1,False,0.0,economic_shock,oil_2014_16
 2018-12-01,Brent (USD/bbl),macro,57.9481,,-13.3565,3.3876,,-3.5493,rolling_median,True,False,0.9143,False,1,False,0.0,unexplained,
 2020-03-01,Brent (USD/bbl),macro,33.9473,,-49.501,-23.4593,,-4.9256,rolling_median,True,True,1.0,False,2,False,0.3077,economic_shock,covid
-2020-04-01,Brent (USD/bbl),macro,26.8486,,-23.4593,18.8634,,-11.1596,rolling_median,True,True,0.9957,False,2,False,0.4545,economic_shock,covid
+2020-04-01,Brent (USD/bbl),macro,26.8486,,-23.4593,18.8634,,-11.1596,rolling_median,True,True,0.9957,False,2,False,0.3636,economic_shock,covid
 2020-05-01,Brent (USD/bbl),macro,32.4224,,18.8634,23.1314,,-6.1469,rolling_median,True,True,0.9829,False,2,False,0.3636,economic_shock,covid
 2026-03-01,Brent (USD/bbl),macro,99.405,,35.9179,3.3716,,4.3208,rolling_median,True,True,0.9771,False,2,False,0.2353,economic_shock,fuel_2026
 2026-04-01,Brent (USD/bbl),macro,102.8136,,3.3716,0.9956,,5.2168,rolling_median,True,False,0.9706,False,1,False,0.3529,economic_shock,fuel_2026
@@ -105,40 +105,41 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2012-04-01,LKR/USD,macro,128.4248,,2.176,0.4504,,0.0,rolling_median,False,True,0.9855,False,1,False,0.0,economic_shock,lkr_2012
 2018-11-01,LKR/USD,macro,176.7275,,3.0834,1.8789,,0.0,rolling_median,False,True,0.981,True,2,False,0.0,economic_shock,political_2018
 2019-01-01,LKR/USD,macro,181.6025,,0.8422,-1.7823,,3.9004,rolling_median,True,False,0.9054,False,1,False,0.0,economic_shock,political_2018
-2020-04-01,LKR/USD,macro,191.3536,,3.6964,-2.0118,,5.9575,rolling_median,True,False,0.9231,False,1,False,0.4545,economic_shock,covid
+2020-04-01,LKR/USD,macro,191.3536,,3.6964,-2.0118,,5.9575,rolling_median,True,False,0.9231,False,1,False,0.3636,economic_shock,covid
 2020-05-01,LKR/USD,macro,187.5425,,-2.0118,-0.8955,,1.934,rolling_median,False,True,0.9786,False,1,False,0.3636,economic_shock,covid
 2022-03-01,LKR/USD,macro,252.6383,,22.366,23.7383,,0.0,rolling_median,False,True,1.0,True,2,False,0.0,economic_shock,crisis_2022
 2022-04-01,LKR/USD,macro,320.3267,,23.7383,10.6417,,0.0,rolling_median,False,True,1.0,True,2,False,0.0,economic_shock,crisis_2022
 2022-05-01,LKR/USD,macro,356.2948,,10.6417,0.091,,0.0,rolling_median,False,True,1.0,True,2,False,0.0,economic_shock,crisis_2022
 2022-06-01,LKR/USD,macro,356.619,,0.091,0.1443,,0.0729,rolling_median,False,True,0.9884,False,1,False,0.0,economic_shock,crisis_2022
 2022-07-01,LKR/USD,macro,357.134,,0.1443,-0.1807,,0.2886,rolling_median,False,True,0.9729,False,1,False,0.0,economic_shock,crisis_2022
-2023-03-01,LKR/USD,macro,327.4417,,-10.2131,-2.5339,,0.0,rolling_median,False,True,0.9852,False,1,False,0.375,economic_shock,crisis_2022
+2023-03-01,LKR/USD,macro,327.4417,,-10.2131,-2.5339,,0.0,rolling_median,False,True,0.9852,False,1,False,0.4375,economic_shock,crisis_2022
 2023-04-01,LKR/USD,macro,319.249,,-2.5339,-3.1272,,0.0,rolling_median,False,True,0.9741,False,1,False,0.3125,economic_shock,crisis_2022
 2023-05-01,LKR/USD,macro,309.42,,-3.1272,-2.5505,,-6.2544,rolling_median,True,False,0.9667,False,1,False,0.375,economic_shock,crisis_2022
 2023-06-01,LKR/USD,macro,301.6281,,-2.5505,5.6114,,-11.3553,rolling_median,True,False,0.9667,True,2,False,0.0,economic_shock,crisis_2022
-2020-02-01,Coconut,staple,68.84,wfp,15.2216,-0.9927,,4.8491,stl,True,False,,False,1,True,0.5385,economic_shock,covid
-2020-03-01,Coconut,staple,68.16,wfp,-0.9927,-6.2975,,4.5702,stl,True,False,,False,1,True,0.3077,economic_shock,covid
-2022-10-01,Coconut,staple,105.2,wfp,8.7046,-0.5911,,3.8748,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2022-11-01,Coconut,staple,104.58,wfp,-0.5911,4.5241,,4.2021,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2022-12-01,Coconut,staple,109.42,wfp,4.5241,9.038,,7.3265,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2023-01-01,Coconut,staple,119.77,wfp,9.038,-0.687,,13.6309,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2023-02-01,Coconut,staple,118.95,wfp,-0.687,0.042,2.5809,15.3068,stl,True,False,,False,1,False,0.4167,economic_shock,crisis_2022
-2023-03-01,Coconut,staple,119.0,wfp,0.042,-2.4585,1.2177,15.4344,stl,True,False,,False,1,False,0.375,economic_shock,crisis_2022
-2023-04-01,Coconut,staple,116.11,wfp,-2.4585,-18.5721,0.5479,15.616,stl,True,False,,False,1,False,0.3125,economic_shock,crisis_2022
-2023-05-01,Coconut,staple,96.43,wfp,-18.5721,-24.2303,-0.1091,8.8391,stl,True,False,,False,1,False,0.375,possible_data_artifact,CBSL moved -0 vs -19 (100×log)
-2023-07-01,Coconut,staple,71.34,wfp,-5.9057,-3.698,-7.659,-3.5404,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2023-08-01,Coconut,staple,68.75,wfp,-3.698,-2.0574,3.4349,-6.1731,stl,True,False,,False,1,False,0.0,unexplained,
-2023-09-01,Coconut,staple,67.35,wfp,-2.0574,6.2588,3.5624,-7.8191,stl,True,False,,False,1,False,0.0,unexplained,
-2023-10-01,Coconut,staple,71.7,wfp,6.2588,4.206,2.3439,-6.8402,stl,True,False,,False,1,False,0.0,unexplained,same-direction move in CBSL
-2023-11-01,Coconut,staple,74.78,wfp,4.206,6.7476,1.1675,-6.7626,stl,True,False,,False,1,False,0.0,unexplained,same-direction move in CBSL
-2023-12-01,Coconut,staple,80.0,wfp,6.7476,2.066,3.9393,-4.1287,stl,True,False,,False,1,False,0.0,unexplained,same-direction move in CBSL
-2024-12-01,Coconut,staple,128.25,wfp,10.6878,11.9852,5.73,3.617,stl,True,False,0.75,False,1,False,0.0,economic_shock,coconut_2024_25
-2025-01-01,Coconut,staple,144.58,wfp,11.9852,11.1724,2.0942,11.1886,stl,True,False,0.7008,False,1,False,0.0,economic_shock,coconut_2024_25
-2025-02-01,Coconut,staple,161.67,wfp,11.1724,-1.2511,17.3575,17.7772,stl,True,False,0.7008,False,1,False,0.0,economic_shock,coconut_2024_25
-2025-03-01,Coconut,staple,159.66,wfp,-1.2511,1.9169,5.2805,14.3091,stl,True,False,0.5615,False,1,False,0.0,economic_shock,coconut_2024_25
-2025-04-01,Coconut,staple,162.75,wfp,1.9169,0.6126,-4.8708,15.6344,stl,True,False,0.5041,False,1,False,0.0,economic_shock,coconut_2024_25
-2025-05-01,Coconut,staple,163.75,wfp,0.6126,-9.5469,2.1202,15.2192,stl,True,False,0.3934,False,1,False,0.3077,economic_shock,coconut_2024_25
-2025-06-01,Coconut,staple,148.84,wfp,-9.5469,-15.9945,-1.8709,9.667,stl,True,False,0.4549,False,1,False,0.0,economic_shock,coconut_2024_25
+2020-02-01,Coconut,staple,68.84,wfp,15.2216,-0.9927,,5.2627,stl,True,False,,False,1,True,0.5385,economic_shock,covid
+2020-03-01,Coconut,staple,68.16,wfp,-0.9927,-6.2975,,4.9583,stl,True,False,,False,1,True,0.3077,economic_shock,covid
+2020-07-01,Coconut,staple,60.66,wfp,-5.1409,7.0486,,-3.7332,stl,True,False,,False,1,False,0.0,economic_shock,covid
+2022-10-01,Coconut,staple,105.2,wfp,8.7046,-0.5911,,4.2452,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2022-11-01,Coconut,staple,104.58,wfp,-0.5911,4.5241,,4.6142,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2022-12-01,Coconut,staple,109.42,wfp,4.5241,9.038,,7.9895,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2023-01-01,Coconut,staple,119.77,wfp,9.038,-0.687,,14.8293,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2023-02-01,Coconut,staple,118.95,wfp,-0.687,0.042,2.5809,16.6457,stl,True,False,,False,1,False,0.4167,economic_shock,crisis_2022
+2023-03-01,Coconut,staple,119.0,wfp,0.042,-2.4585,1.2177,16.7786,stl,True,False,,False,1,False,0.4375,economic_shock,crisis_2022
+2023-04-01,Coconut,staple,116.11,wfp,-2.4585,-18.5721,0.5479,16.9719,stl,True,False,,False,1,False,0.3125,economic_shock,crisis_2022
+2023-05-01,Coconut,staple,96.43,wfp,-18.5721,-24.2303,-0.1091,9.6092,stl,True,False,,False,1,False,0.375,possible_data_artifact,CBSL moved -0 vs -19 (100×log)
+2023-07-01,Coconut,staple,71.34,wfp,-5.9057,-3.698,-7.659,-3.8395,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2023-08-01,Coconut,staple,68.75,wfp,-3.698,-2.0574,3.4349,-6.7092,stl,True,False,,False,1,False,0.0,unexplained,
+2023-09-01,Coconut,staple,67.35,wfp,-2.0574,6.2588,3.5624,-8.6026,stl,True,False,,False,1,False,0.0,unexplained,
+2023-10-01,Coconut,staple,71.7,wfp,6.2588,4.206,2.3439,-7.4291,stl,True,False,,False,1,False,0.0,unexplained,same-direction move in CBSL
+2023-11-01,Coconut,staple,74.78,wfp,4.206,6.7476,1.1675,-7.3067,stl,True,False,,False,1,False,0.0,unexplained,same-direction move in CBSL
+2023-12-01,Coconut,staple,80.0,wfp,6.7476,2.066,3.9393,-4.4702,stl,True,False,,False,1,False,0.0,unexplained,same-direction move in CBSL
+2024-12-01,Coconut,staple,128.25,wfp,10.6878,11.9852,5.73,3.9132,stl,True,False,0.75,False,1,False,0.0,economic_shock,coconut_2024_25
+2025-01-01,Coconut,staple,144.58,wfp,11.9852,11.1724,2.0942,12.1334,stl,True,False,0.7008,False,1,False,0.0,economic_shock,coconut_2024_25
+2025-02-01,Coconut,staple,161.67,wfp,11.1724,-1.2511,17.3575,19.2811,stl,True,False,0.7008,False,1,False,0.0,economic_shock,coconut_2024_25
+2025-03-01,Coconut,staple,159.66,wfp,-1.2511,1.9169,5.2805,15.4986,stl,True,False,0.5615,False,1,False,0.0,economic_shock,coconut_2024_25
+2025-04-01,Coconut,staple,162.75,wfp,1.9169,0.6126,-4.8708,16.9204,stl,True,False,0.5041,False,1,False,0.0,economic_shock,coconut_2024_25
+2025-05-01,Coconut,staple,163.75,wfp,0.6126,-9.5469,2.1202,16.451,stl,True,False,0.3934,False,1,False,0.3077,economic_shock,coconut_2024_25
+2025-06-01,Coconut,staple,148.84,wfp,-9.5469,-15.9945,-1.8709,10.4158,stl,True,False,0.4549,False,1,False,0.0,economic_shock,coconut_2024_25
 2020-02-01,Lentils,staple,132.17,wfp,-2.2962,2.1186,,-9.1848,rolling_median,True,False,,False,1,True,0.5385,economic_shock,covid
 2020-03-01,Lentils,staple,135.0,wfp,2.1186,,,-7.3348,rolling_median,True,False,,False,1,True,0.3077,economic_shock,covid
 2020-06-01,Lentils,staple,149.9,wfp,,-0.1335,,13.2939,rolling_median,True,False,,False,1,False,0.0,economic_shock,covid
@@ -155,8 +156,8 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-07-01,Lentils,staple,256.71,cbsl_scaled,-4.304,0.1635,,-17.216,rolling_median,True,False,0.2273,False,1,False,0.2857,economic_shock,broad: 29% of series flagged
 2026-08-01,Lentils,staple,257.13,cbsl_scaled,0.1635,2.3788,,-16.5621,rolling_median,True,False,0.1051,False,1,False,0.0,unexplained,
 2026-09-01,Lentils,staple,263.32,cbsl_scaled,2.3788,2.3866,,-3.5234,rolling_median,True,False,0.0455,False,1,True,0.0,unexplained,
-2026-10-01,Lentils,staple,269.68,cbsl_scaled,2.3866,0.1815,,9.5464,rolling_median,True,False,0.071,False,1,True,0.3077,economic_shock,broad: 31% of series flagged
-2026-11-01,Lentils,staple,270.17,cbsl_scaled,0.1815,,,5.4993,rolling_median,True,False,0.0455,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2026-10-01,Lentils,staple,269.68,cbsl_scaled,2.3866,0.1741,,9.5464,rolling_median,True,False,0.071,False,1,True,0.3077,economic_shock,broad: 31% of series flagged
+2026-11-01,Lentils,staple,270.15,cbsl_scaled,0.1741,,,5.4697,rolling_median,True,False,0.0455,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-01-01,Onions (imported),staple,118.9,wfp,,20.1137,,-4.761,rolling_median,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Onions (imported),staple,145.39,wfp,20.1137,7.3253,,5.6171,rolling_median,True,False,,False,1,True,0.5385,economic_shock,covid
 2020-03-01,Onions (imported),staple,156.44,wfp,7.3253,,,9.3501,rolling_median,True,False,,False,1,True,0.3077,economic_shock,covid
@@ -175,43 +176,43 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2024-04-01,Onions (imported),staple,606.0,wfp,12.3455,-87.349,2.1197,14.8885,rolling_median,True,False,0.8603,False,1,False,0.0,unexplained,same-direction move in CBSL
 2024-11-01,Onions (imported),staple,343.08,wfp,17.7924,-15.3024,15.5682,8.4066,rolling_median,True,False,0.2868,True,2,False,0.0,unexplained,same-direction move in CBSL
 2025-12-01,Onions (imported),staple,232.05,cbsl_scaled,20.3039,-12.0145,,4.6351,rolling_median,True,False,0.7992,False,1,False,0.0,unexplained,
-2026-11-01,Onions (imported),staple,348.75,cbsl_scaled,10.9207,,,3.6327,rolling_median,True,False,0.4318,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
-2007-07-01,Rice (white),staple,36.36,wfp,1.6639,2.0148,,-8.7228,stl,True,False,,False,1,False,0.0,unexplained,
-2007-08-01,Rice (white),staple,37.1,wfp,2.0148,1.4185,,-7.6931,stl,True,False,,False,1,False,0.0,unexplained,
-2007-09-01,Rice (white),staple,37.63,wfp,1.4185,0.6622,,-7.754,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
-2007-10-01,Rice (white),staple,37.88,wfp,0.6622,22.6306,,-8.2947,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
-2008-01-01,Rice (white),staple,57.41,wfp,6.0494,8.8621,,4.4213,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
-2008-02-01,Rice (white),staple,62.73,wfp,8.8621,0.0,,6.1967,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
-2008-03-01,Rice (white),staple,62.73,wfp,0.0,4.7932,,9.0678,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
-2008-04-01,Rice (white),staple,65.81,wfp,4.7932,-1.2385,,12.9844,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
-2008-05-01,Rice (white),staple,65.0,wfp,-1.2385,1.6025,,11.3136,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
-2008-06-01,Rice (white),staple,66.05,wfp,1.6025,-5.3647,,11.184,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
-2009-06-01,Rice (white),staple,62.11,wfp,3.3563,-1.9345,,4.511,stl,True,False,,False,1,False,0.0,unexplained,
-2010-07-01,Rice (white),staple,49.45,wfp,-4.6621,-4.2762,,-6.7875,stl,True,False,0.6111,False,1,False,0.0,unexplained,
-2010-08-01,Rice (white),staple,47.38,wfp,-4.2762,2.2332,,-7.286,stl,True,False,0.8056,False,1,False,0.0,unexplained,
-2010-09-01,Rice (white),staple,48.45,wfp,2.2332,9.5404,,-5.1243,stl,True,False,0.5833,False,1,False,0.0,unexplained,
-2011-03-01,Rice (white),staple,59.23,wfp,0.0845,-1.9435,,4.2683,stl,True,False,0.2917,False,1,False,0.0,economic_shock,floods_2011
-2011-04-01,Rice (white),staple,58.09,wfp,-1.9435,0.2579,,5.357,stl,True,False,0.3125,False,1,False,0.0,economic_shock,floods_2011
-2011-05-01,Rice (white),staple,58.24,wfp,0.2579,-1.3831,,5.2639,stl,True,False,0.2083,False,1,False,0.0,economic_shock,floods_2011
-2011-06-01,Rice (white),staple,57.44,wfp,-1.3831,-1.7917,,4.7547,stl,True,False,0.2917,False,1,False,0.0,economic_shock,floods_2011
-2013-11-01,Rice (white),staple,59.49,wfp,0.1851,1.5843,,-3.9309,stl,True,False,0.1806,False,1,False,0.0,unexplained,
-2013-12-01,Rice (white),staple,60.44,wfp,1.5843,7.1042,,-4.4768,stl,True,False,0.1806,False,1,False,0.0,unexplained,
-2014-09-01,Rice (white),staple,78.56,wfp,7.4774,0.2796,,5.8619,stl,True,False,0.869,False,1,False,0.0,unexplained,
-2014-10-01,Rice (white),staple,78.78,wfp,0.2796,-0.1397,,4.4613,stl,True,False,0.75,False,1,False,0.0,unexplained,
-2016-12-01,Rice (white),staple,88.56,wfp,12.4539,5.2354,,4.9716,stl,True,False,0.9537,False,1,False,0.0,economic_shock,drought_2016_17
-2017-01-01,Rice (white),staple,93.32,wfp,5.2354,-5.8016,,6.5096,stl,True,False,0.9417,False,1,False,0.0,economic_shock,drought_2016_17
-2017-02-01,Rice (white),staple,88.06,wfp,-5.8016,-13.9291,,4.5655,stl,True,False,0.9083,False,1,False,0.0,economic_shock,drought_2016_17
-2019-12-01,Rice (white),staple,105.55,wfp,7.1975,1.5045,,3.8312,stl,True,False,0.9028,False,1,False,0.0,unexplained,
-2021-08-01,Rice (white),staple,107.0,wfp,-4.567,-3.81,,-5.7946,stl,True,False,0.5893,False,1,False,0.0,economic_shock,fertiliser_ban
-2021-09-01,Rice (white),staple,103.0,wfp,-3.81,10.1469,,-9.2641,stl,True,False,0.7262,False,1,False,0.0,economic_shock,fertiliser_ban
-2021-10-01,Rice (white),staple,114.0,wfp,10.1469,14.6603,,-6.8922,stl,True,False,0.8988,False,1,False,0.0,economic_shock,fertiliser_ban
-2021-12-01,Rice (white),staple,131.66,wfp,-0.2579,18.5406,,-5.3687,stl,True,False,0.9464,False,1,False,0.0,economic_shock,fertiliser_ban
-2022-01-01,Rice (white),staple,158.48,wfp,18.5406,1.8939,,0.3201,stl,False,True,0.9722,False,1,False,0.0,economic_shock,fertiliser_ban
-2022-04-01,Rice (white),staple,206.17,wfp,19.7383,4.778,,8.1903,stl,True,True,0.9833,False,2,False,0.0,economic_shock,crisis_2022
-2022-05-01,Rice (white),staple,216.26,wfp,4.778,5.0757,,8.1083,stl,True,True,0.9833,False,2,False,0.0,economic_shock,crisis_2022
-2022-06-01,Rice (white),staple,227.52,wfp,5.0757,,,9.0619,stl,True,False,0.9611,False,1,False,0.0,economic_shock,crisis_2022
+2026-11-01,Onions (imported),staple,348.61,cbsl_scaled,10.8805,,,3.6176,rolling_median,True,False,0.4318,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2007-07-01,Rice (white),staple,36.36,wfp,1.6639,2.0148,,-8.6755,stl,True,False,,False,1,False,0.0,unexplained,
+2007-08-01,Rice (white),staple,37.1,wfp,2.0148,1.4185,,-7.6538,stl,True,False,,False,1,False,0.0,unexplained,
+2007-09-01,Rice (white),staple,37.63,wfp,1.4185,0.6622,,-7.7153,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
+2007-10-01,Rice (white),staple,37.88,wfp,0.6622,22.6306,,-8.2553,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
+2008-01-01,Rice (white),staple,57.41,wfp,6.0494,8.8621,,4.3904,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
+2008-02-01,Rice (white),staple,62.73,wfp,8.8621,0.0,,6.1602,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
+2008-03-01,Rice (white),staple,62.73,wfp,0.0,4.7932,,9.0207,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
+2008-04-01,Rice (white),staple,65.81,wfp,4.7932,-1.2385,,12.9131,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
+2008-05-01,Rice (white),staple,65.0,wfp,-1.2385,1.6025,,11.2429,stl,True,False,,True,2,False,0.0,economic_shock,global_2008
+2008-06-01,Rice (white),staple,66.05,wfp,1.6025,-5.3647,,11.1227,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
+2009-06-01,Rice (white),staple,62.11,wfp,3.3563,-1.9345,,4.4827,stl,True,False,,False,1,False,0.0,unexplained,
+2010-07-01,Rice (white),staple,49.45,wfp,-4.6621,-4.2762,,-6.7509,stl,True,False,0.6111,False,1,False,0.0,unexplained,
+2010-08-01,Rice (white),staple,47.38,wfp,-4.2762,2.2332,,-7.2495,stl,True,False,0.8056,False,1,False,0.0,unexplained,
+2010-09-01,Rice (white),staple,48.45,wfp,2.2332,9.5404,,-5.1012,stl,True,False,0.5833,False,1,False,0.0,unexplained,
+2011-03-01,Rice (white),staple,59.23,wfp,0.0845,-1.9435,,4.2474,stl,True,False,0.2917,False,1,False,0.0,economic_shock,floods_2011
+2011-04-01,Rice (white),staple,58.09,wfp,-1.9435,0.2579,,5.3234,stl,True,False,0.3125,False,1,False,0.0,economic_shock,floods_2011
+2011-05-01,Rice (white),staple,58.24,wfp,0.2579,-1.3831,,5.2277,stl,True,False,0.2083,False,1,False,0.0,economic_shock,floods_2011
+2011-06-01,Rice (white),staple,57.44,wfp,-1.3831,-1.7917,,4.7265,stl,True,False,0.2917,False,1,False,0.0,economic_shock,floods_2011
+2013-11-01,Rice (white),staple,59.49,wfp,0.1851,1.5843,,-3.9053,stl,True,False,0.1806,False,1,False,0.0,unexplained,
+2013-12-01,Rice (white),staple,60.44,wfp,1.5843,7.1042,,-4.4575,stl,True,False,0.1806,False,1,False,0.0,unexplained,
+2014-09-01,Rice (white),staple,78.56,wfp,7.4774,0.2796,,5.8225,stl,True,False,0.869,False,1,False,0.0,unexplained,
+2014-10-01,Rice (white),staple,78.78,wfp,0.2796,-0.1397,,4.4359,stl,True,False,0.75,False,1,False,0.0,unexplained,
+2016-12-01,Rice (white),staple,88.56,wfp,12.4539,5.2354,,4.9374,stl,True,False,0.9537,False,1,False,0.0,economic_shock,drought_2016_17
+2017-01-01,Rice (white),staple,93.32,wfp,5.2354,-5.8016,,6.4676,stl,True,False,0.9417,False,1,False,0.0,economic_shock,drought_2016_17
+2017-02-01,Rice (white),staple,88.06,wfp,-5.8016,-13.9291,,4.5384,stl,True,False,0.9083,False,1,False,0.0,economic_shock,drought_2016_17
+2019-12-01,Rice (white),staple,105.55,wfp,7.1975,1.5045,,3.7952,stl,True,False,0.9028,False,1,False,0.0,unexplained,
+2021-08-01,Rice (white),staple,107.0,wfp,-4.567,-3.81,,-5.7571,stl,True,False,0.5893,False,1,False,0.0,economic_shock,fertiliser_ban
+2021-09-01,Rice (white),staple,103.0,wfp,-3.81,10.1469,,-9.2091,stl,True,False,0.7262,False,1,False,0.0,economic_shock,fertiliser_ban
+2021-10-01,Rice (white),staple,114.0,wfp,10.1469,14.6603,,-6.8485,stl,True,False,0.8988,False,1,False,0.0,economic_shock,fertiliser_ban
+2021-12-01,Rice (white),staple,131.66,wfp,-0.2579,18.5406,,-5.3384,stl,True,False,0.9464,False,1,False,0.0,economic_shock,fertiliser_ban
+2022-01-01,Rice (white),staple,158.48,wfp,18.5406,1.8939,,0.3189,stl,False,True,0.9722,False,1,False,0.0,economic_shock,fertiliser_ban
+2022-04-01,Rice (white),staple,206.17,wfp,19.7383,4.778,,8.1519,stl,True,True,0.9833,False,2,False,0.0,economic_shock,crisis_2022
+2022-05-01,Rice (white),staple,216.26,wfp,4.778,5.0757,,8.0696,stl,True,True,0.9833,False,2,False,0.0,economic_shock,crisis_2022
+2022-06-01,Rice (white),staple,227.52,wfp,5.0757,,,9.0166,stl,True,False,0.9611,False,1,False,0.0,economic_shock,crisis_2022
 2023-02-01,Sugar (CBSL),staple,226.2857,,2.2667,-6.0506,,3.7998,rolling_median,True,False,,False,1,True,0.4167,economic_shock,crisis_2022
-2023-03-01,Sugar (CBSL),staple,213.0,,-6.0506,4.604,,-13.9928,rolling_median,True,False,,False,1,True,0.375,economic_shock,crisis_2022
+2023-03-01,Sugar (CBSL),staple,213.0,,-6.0506,4.604,,-13.9928,rolling_median,True,False,,False,1,True,0.4375,economic_shock,crisis_2022
 2023-04-01,Sugar (CBSL),staple,223.0357,,4.604,12.2402,,-3.7998,rolling_median,True,False,,False,1,False,0.3125,economic_shock,crisis_2022
 2023-05-01,Sugar (CBSL),staple,252.0769,,12.2402,-7.9191,,20.8005,rolling_median,True,False,,False,1,False,0.375,economic_shock,crisis_2022
 2023-07-01,Sugar (CBSL),staple,235.881,,1.2784,6.241,,-16.3928,rolling_median,True,False,,False,1,False,0.0,economic_shock,crisis_2022
@@ -224,7 +225,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-06-01,Sugar (CBSL),staple,231.119,,3.1783,-3.7802,,3.6457,rolling_median,True,False,0.392,False,1,False,0.0,unexplained,
 2026-07-01,Sugar (CBSL),staple,222.5455,,-3.7802,3.5234,,-9.2545,rolling_median,True,False,0.3011,False,1,False,0.2857,economic_shock,broad: 29% of series flagged
 2026-09-01,Sugar (CBSL),staple,241.3864,,4.6034,0.2821,,5.7084,rolling_median,True,False,0.3778,False,1,True,0.0,unexplained,
-2026-11-01,Sugar (CBSL),staple,254.3125,,4.9344,,,13.3313,rolling_median,True,False,0.3864,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2026-11-01,Sugar (CBSL),staple,255.0526,,5.225,,,14.0946,rolling_median,True,False,0.3949,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2004-11-01,Wheat flour,staple,39.6,,34.1282,54.0679,,30.2266,rolling_median,True,False,,False,1,False,0.0,unexplained,
 2004-12-01,Wheat flour,staple,68.0,,54.0679,-66.0168,,72.9384,rolling_median,True,False,,False,1,False,0.0,possible_data_artifact,isolated spike +54 then -66 (100×log) in a normally smooth series
 2005-01-01,Wheat flour,staple,35.14,,-66.0168,-18.2777,,6.9216,rolling_median,True,False,,True,2,False,0.0,unexplained,
@@ -240,44 +241,44 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2016-03-01,Wheat flour,staple,87.58,,1.3334,5.1733,,-5.1733,rolling_median,True,False,0.6567,False,1,False,0.0,unexplained,
 2016-08-01,Wheat flour,staple,87.0,,-5.0431,2.0816,,-5.0431,rolling_median,True,False,0.8433,False,1,False,0.0,unexplained,
 2016-11-01,Wheat flour,staple,93.33,,4.9417,-4.8292,,4.8292,rolling_median,True,False,0.6493,True,2,False,0.0,unexplained,
-2020-04-01,Wheat flour,staple,89.04,,-3.5308,3.5525,,-3.5525,rolling_median,True,False,0.7637,False,1,False,0.4545,economic_shock,covid
+2020-04-01,Wheat flour,staple,89.04,,-3.5308,3.5525,,-3.5525,rolling_median,True,False,0.7637,False,1,False,0.3636,economic_shock,covid
 2022-04-01,Wheat flour,staple,233.46,,28.0257,12.9884,,14.0128,rolling_median,True,True,0.9854,False,2,True,0.0,economic_shock,crisis_2022
 2022-05-01,Wheat flour,staple,265.84,,12.9884,6.7171,,12.9884,rolling_median,True,True,0.9806,False,2,True,0.0,economic_shock,crisis_2022
 2022-06-01,Wheat flour,staple,284.31,,6.7171,,,13.2113,rolling_median,True,True,0.9757,False,2,True,0.0,economic_shock,crisis_2022
-2020-01-01,Beans,vegetable,296.07,wfp,,-25.3952,,7.1246,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
-2020-02-01,Beans,vegetable,229.67,wfp,-25.3952,-50.7363,,4.1202,stl,True,False,,False,1,True,0.5385,economic_shock,covid
-2023-03-01,Beans,vegetable,242.22,wfp,-80.9636,44.1204,-42.9626,-3.5493,stl,True,False,,False,1,False,0.375,economic_shock,crisis_2022
-2024-01-01,Beans,vegetable,890.4,wfp,33.8834,-21.242,30.7516,3.9419,stl,True,False,0.8824,False,1,False,0.2353,unexplained,same-direction move in CBSL
-2024-04-01,Beans,vegetable,259.33,wfp,-36.9944,66.3979,-45.4997,-4.0464,stl,True,False,0.9412,False,1,False,0.0,unexplained,same-direction move in CBSL
-2026-07-01,Beans,vegetable,437.3,cbsl_scaled,-31.3289,26.5122,,-3.9398,stl,True,False,0.5625,False,1,False,0.2857,economic_shock,broad: 29% of series flagged
-2020-05-01,Cabbage,vegetable,55.92,wfp,-3.6521,61.8351,,-4.2173,stl,True,False,,False,1,False,0.3636,economic_shock,covid
-2022-12-01,Cabbage,vegetable,107.0,wfp,-109.7584,44.8155,,-7.3701,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2023-01-01,Cabbage,vegetable,167.5,wfp,44.8155,-124.9782,,-4.8554,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
-2023-02-01,Cabbage,vegetable,48.0,wfp,-124.9782,120.8587,-25.356,-11.812,stl,True,False,,False,1,False,0.4167,data_artifact,cabbage_wfp_2023_02
-2023-03-01,Cabbage,vegetable,160.74,wfp,120.8587,50.7985,14.7992,-4.7373,stl,True,False,,True,2,False,0.375,possible_data_artifact,CBSL moved +15 vs +121 (100×log)
-2025-05-01,Cabbage,vegetable,524.5,wfp,22.2191,-8.0898,31.7371,3.5223,stl,True,False,0.5738,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
-2026-10-01,Cabbage,vegetable,529.13,cbsl_scaled,38.3243,46.6859,,6.7647,stl,True,False,0.8523,False,1,True,0.3077,seasonal_or_unverified,veg_nov_2026
-2026-11-01,Cabbage,vegetable,843.95,cbsl_scaled,46.6859,,,9.0117,stl,True,False,0.9659,False,1,True,0.3846,seasonal_or_unverified,veg_nov_2026
+2020-01-01,Beans,vegetable,296.07,wfp,,-25.3952,,7.122,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2020-02-01,Beans,vegetable,229.67,wfp,-25.3952,-50.7363,,4.123,stl,True,False,,False,1,True,0.5385,economic_shock,covid
+2023-03-01,Beans,vegetable,242.22,wfp,-80.9636,44.1204,-42.9626,-3.555,stl,True,False,,False,1,False,0.4375,economic_shock,crisis_2022
+2024-01-01,Beans,vegetable,890.4,wfp,33.8834,-21.242,30.7516,3.9398,stl,True,False,0.8824,False,1,False,0.2353,unexplained,same-direction move in CBSL
+2024-04-01,Beans,vegetable,259.33,wfp,-36.9944,66.3979,-45.4997,-4.0478,stl,True,False,0.9412,False,1,False,0.0,unexplained,same-direction move in CBSL
+2026-07-01,Beans,vegetable,437.3,cbsl_scaled,-31.3289,26.5122,,-3.9286,stl,True,False,0.5625,False,1,False,0.2857,economic_shock,broad: 29% of series flagged
+2020-05-01,Cabbage,vegetable,55.92,wfp,-3.6521,61.8351,,-4.2157,stl,True,False,,False,1,False,0.3636,economic_shock,covid
+2022-12-01,Cabbage,vegetable,107.0,wfp,-109.7584,44.8155,,-7.3671,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2023-01-01,Cabbage,vegetable,167.5,wfp,44.8155,-124.9782,,-4.8588,stl,True,False,,False,1,False,0.0,economic_shock,crisis_2022
+2023-02-01,Cabbage,vegetable,48.0,wfp,-124.9782,120.8587,-25.356,-11.8065,stl,True,False,,False,1,False,0.4167,data_artifact,cabbage_wfp_2023_02
+2023-03-01,Cabbage,vegetable,160.74,wfp,120.8587,50.7985,14.7992,-4.7352,stl,True,False,,True,2,False,0.4375,possible_data_artifact,CBSL moved +15 vs +121 (100×log)
+2025-05-01,Cabbage,vegetable,524.5,wfp,22.2191,-8.0898,31.7371,3.5177,stl,True,False,0.5738,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
+2026-10-01,Cabbage,vegetable,529.13,cbsl_scaled,38.3243,44.2014,,6.7605,stl,True,False,0.8523,False,1,True,0.3077,seasonal_or_unverified,veg_nov_2026
+2026-11-01,Cabbage,vegetable,823.24,cbsl_scaled,44.2014,,,8.8665,stl,True,False,0.9517,False,1,True,0.3846,seasonal_or_unverified,veg_nov_2026
 2020-01-01,Carrots,vegetable,397.52,wfp,,-36.8074,,9.6901,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Carrots,vegetable,275.11,wfp,-36.8074,-46.1685,,8.4935,stl,True,False,,False,1,True,0.5385,economic_shock,covid
-2023-02-01,Carrots,vegetable,97.0,wfp,-120.1392,74.0119,-23.306,-11.4628,stl,True,False,,False,1,False,0.4167,possible_data_artifact,CBSL moved -23 vs -120 (100×log)
-2023-03-01,Carrots,vegetable,203.33,wfp,74.0119,22.5688,-11.6541,-4.6634,stl,True,False,,False,1,False,0.375,possible_data_artifact,CBSL moved -12 vs +74 (100×log)
-2024-01-01,Carrots,vegetable,1299.2,wfp,85.9586,-50.7649,99.9711,7.5377,stl,True,True,0.9926,False,2,False,0.2353,unexplained,same-direction move in CBSL
-2025-03-01,Carrots,vegetable,811.5,wfp,2.2506,-34.6673,-4.3885,4.6892,stl,True,False,0.9139,False,1,False,0.0,unexplained,
-2025-05-01,Carrots,vegetable,942.5,wfp,49.6325,-37.4645,45.8338,6.681,stl,True,False,0.9221,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
-2026-02-01,Carrots,vegetable,388.5,cbsl_scaled,-25.2275,6.9209,,-7.2395,stl,True,False,0.6761,False,1,False,0.3077,economic_shock,ditwah
-2026-10-01,Carrots,vegetable,386.67,cbsl_scaled,15.9085,66.102,,5.9657,stl,True,False,0.3494,False,1,True,0.3077,seasonal_or_unverified,veg_nov_2026
-2026-11-01,Carrots,vegetable,748.89,cbsl_scaled,66.102,,,9.0566,stl,True,False,0.9403,False,1,True,0.3846,seasonal_or_unverified,veg_nov_2026
-2020-01-01,Potatoes (local),vegetable,181.94,wfp,,-1.2722,,6.7275,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
-2020-02-01,Potatoes (local),vegetable,179.64,wfp,-1.2722,-20.1679,,5.7409,stl,True,False,,False,1,True,0.5385,economic_shock,covid
-2020-04-01,Potatoes (local),vegetable,115.5,wfp,-24.0005,-59.4301,,-4.5141,stl,True,False,,False,1,False,0.4545,economic_shock,covid
-2020-05-01,Potatoes (local),vegetable,63.75,wfp,-59.4301,105.2,,-16.9261,stl,True,False,,False,1,False,0.3636,economic_shock,covid
-2023-05-01,Potatoes (local),vegetable,260.0,wfp,-32.5422,36.0575,0.8052,-7.0222,stl,True,False,,False,1,False,0.375,possible_data_artifact,CBSL moved +1 vs -33 (100×log)
-2020-01-01,Tomatoes,vegetable,297.6,wfp,,-14.0971,,6.6757,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
-2020-02-01,Tomatoes,vegetable,258.47,wfp,-14.0971,-72.9591,,4.4851,stl,True,False,,False,1,True,0.5385,economic_shock,covid
-2020-04-01,Tomatoes,vegetable,45.5,wfp,-100.7477,41.5234,,-4.7777,stl,True,False,,False,1,False,0.4545,economic_shock,covid
-2024-02-01,Tomatoes,vegetable,849.0,wfp,22.8458,-77.5352,27.7438,4.8967,stl,True,False,0.9044,False,1,False,0.0,unexplained,same-direction move in CBSL
-2025-04-01,Tomatoes,vegetable,594.5,wfp,62.6928,40.0451,66.344,5.6172,stl,True,False,0.873,False,1,False,0.0,unexplained,same-direction move in CBSL
-2025-05-01,Tomatoes,vegetable,887.29,wfp,40.0451,-56.3198,32.2612,5.1994,stl,True,False,0.9303,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
-2026-03-01,Tomatoes,vegetable,185.82,cbsl_scaled,-29.6882,16.7166,,-3.685,stl,True,False,0.9375,False,1,False,0.2353,unexplained,
-2026-06-01,Tomatoes,vegetable,770.8,cbsl_scaled,49.8341,-43.9423,,-0.2841,stl,False,True,0.9886,False,1,False,0.0,unexplained,
+2023-02-01,Carrots,vegetable,97.0,wfp,-120.1392,74.0119,-23.306,-11.4629,stl,True,False,,False,1,False,0.4167,possible_data_artifact,CBSL moved -23 vs -120 (100×log)
+2023-03-01,Carrots,vegetable,203.33,wfp,74.0119,22.5688,-11.6541,-4.6633,stl,True,False,,False,1,False,0.4375,possible_data_artifact,CBSL moved -12 vs +74 (100×log)
+2024-01-01,Carrots,vegetable,1299.2,wfp,85.9586,-50.7649,99.9711,7.5381,stl,True,True,0.9926,False,2,False,0.2353,unexplained,same-direction move in CBSL
+2025-03-01,Carrots,vegetable,811.5,wfp,2.2506,-34.6673,-4.3885,4.6894,stl,True,False,0.9139,False,1,False,0.0,unexplained,
+2025-05-01,Carrots,vegetable,942.5,wfp,49.6325,-37.4645,45.8338,6.6812,stl,True,False,0.9221,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
+2026-02-01,Carrots,vegetable,388.5,cbsl_scaled,-25.2275,6.9209,,-7.2399,stl,True,False,0.6761,False,1,False,0.3077,economic_shock,ditwah
+2026-10-01,Carrots,vegetable,386.67,cbsl_scaled,15.9085,66.6334,,5.9662,stl,True,False,0.3494,False,1,True,0.3077,seasonal_or_unverified,veg_nov_2026
+2026-11-01,Carrots,vegetable,752.88,cbsl_scaled,66.6334,,,9.0938,stl,True,False,0.9403,False,1,True,0.3846,seasonal_or_unverified,veg_nov_2026
+2020-01-01,Potatoes (local),vegetable,181.94,wfp,,-1.2722,,8.7831,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2020-02-01,Potatoes (local),vegetable,179.64,wfp,-1.2722,-20.1679,,7.6565,stl,True,False,,False,1,True,0.5385,economic_shock,covid
+2020-05-01,Potatoes (local),vegetable,63.75,wfp,-59.4301,105.2,,-16.5477,stl,True,False,,False,1,False,0.3636,economic_shock,covid
+2023-03-01,Potatoes (local),vegetable,339.2,wfp,-5.7707,5.9514,-16.5733,-3.7616,stl,True,False,,False,1,False,0.4375,economic_shock,crisis_2022
+2023-05-01,Potatoes (local),vegetable,260.0,wfp,-32.5422,36.0575,0.8052,-7.3061,stl,True,False,,False,1,False,0.375,possible_data_artifact,CBSL moved +1 vs -33 (100×log)
+2020-01-01,Tomatoes,vegetable,297.6,wfp,,-14.0971,,6.7001,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2020-02-01,Tomatoes,vegetable,258.47,wfp,-14.0971,-72.9591,,4.5,stl,True,False,,False,1,True,0.5385,economic_shock,covid
+2020-04-01,Tomatoes,vegetable,45.5,wfp,-100.7477,41.5234,,-4.7991,stl,True,False,,False,1,False,0.3636,economic_shock,covid
+2024-02-01,Tomatoes,vegetable,849.0,wfp,22.8458,-77.5352,27.7438,4.9137,stl,True,False,0.9044,False,1,False,0.0,unexplained,same-direction move in CBSL
+2025-04-01,Tomatoes,vegetable,594.5,wfp,62.6928,40.0451,66.344,5.6366,stl,True,False,0.873,False,1,False,0.0,unexplained,same-direction move in CBSL
+2025-05-01,Tomatoes,vegetable,887.29,wfp,40.0451,-56.3198,32.2612,5.2127,stl,True,False,0.9303,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
+2026-03-01,Tomatoes,vegetable,185.82,cbsl_scaled,-29.6882,16.7166,,-3.6959,stl,True,False,0.9375,False,1,False,0.2353,unexplained,
+2026-06-01,Tomatoes,vegetable,770.8,cbsl_scaled,49.8341,-43.9423,,-0.2822,stl,False,True,0.9886,False,1,False,0.0,unexplained,

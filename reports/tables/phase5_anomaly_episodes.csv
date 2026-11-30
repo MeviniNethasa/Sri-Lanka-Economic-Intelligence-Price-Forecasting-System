@@ -41,9 +41,10 @@ LKR/USD,macro,2018-11-01,2019-01-01,2,2019-01-01,3.9004,1,True,economic_shock,po
 LKR/USD,macro,2020-04-01,2020-05-01,2,2020-04-01,5.9575,1,False,economic_shock,covid,False
 LKR/USD,macro,2022-03-01,2022-07-01,5,2022-07-01,0.2886,5,True,economic_shock,crisis_2022,False
 LKR/USD,macro,2023-03-01,2023-06-01,4,2023-06-01,-11.3553,2,True,economic_shock,crisis_2022,False
-Coconut,staple,2020-02-01,2020-03-01,2,2020-02-01,4.8491,0,False,economic_shock,covid,True
-Coconut,staple,2022-10-01,2023-12-01,14,2023-04-01,15.616,0,False,economic_shock,crisis_2022,False
-Coconut,staple,2024-12-01,2025-06-01,7,2025-02-01,17.7772,0,False,economic_shock,coconut_2024_25,False
+Coconut,staple,2020-02-01,2020-03-01,2,2020-02-01,5.2627,0,False,economic_shock,covid,True
+Coconut,staple,2020-07-01,2020-07-01,1,2020-07-01,-3.7332,0,False,economic_shock,covid,False
+Coconut,staple,2022-10-01,2023-12-01,14,2023-04-01,16.9719,0,False,economic_shock,crisis_2022,False
+Coconut,staple,2024-12-01,2025-06-01,7,2025-02-01,19.2811,0,False,economic_shock,coconut_2024_25,False
 Lentils,staple,2020-02-01,2020-03-01,2,2020-02-01,-9.1848,0,False,economic_shock,covid,True
 Lentils,staple,2020-06-01,2020-08-01,2,2020-06-01,13.2939,0,False,economic_shock,covid,False
 Lentils,staple,2022-07-01,2022-07-01,1,2022-07-01,76.3444,0,False,economic_shock,crisis_2022,False
@@ -60,22 +61,22 @@ Onions (imported),staple,2023-05-01,2023-05-01,1,2023-05-01,-12.4374,0,False,pos
 Onions (imported),staple,2024-03-01,2024-04-01,2,2024-04-01,14.8885,0,False,unexplained,same-direction move in CBSL,False
 Onions (imported),staple,2024-11-01,2024-11-01,1,2024-11-01,8.4066,0,True,unexplained,same-direction move in CBSL,False
 Onions (imported),staple,2025-12-01,2025-12-01,1,2025-12-01,4.6351,0,False,unexplained,,False
-Onions (imported),staple,2026-11-01,2026-11-01,1,2026-11-01,3.6327,0,False,economic_shock,broad: 38% of series flagged,True
-Rice (white),staple,2007-07-01,2007-10-01,4,2007-07-01,-8.7228,0,False,unexplained,,False
-Rice (white),staple,2008-01-01,2008-06-01,6,2008-04-01,12.9844,0,True,economic_shock,global_2008,False
-Rice (white),staple,2009-06-01,2009-06-01,1,2009-06-01,4.511,0,False,unexplained,,False
-Rice (white),staple,2010-07-01,2010-09-01,3,2010-08-01,-7.286,0,False,unexplained,,False
-Rice (white),staple,2011-03-01,2011-06-01,4,2011-04-01,5.357,0,False,economic_shock,floods_2011,False
-Rice (white),staple,2013-11-01,2013-12-01,2,2013-12-01,-4.4768,0,False,unexplained,,False
-Rice (white),staple,2014-09-01,2014-10-01,2,2014-09-01,5.8619,0,False,unexplained,,False
-Rice (white),staple,2016-12-01,2017-02-01,3,2017-01-01,6.5096,0,False,economic_shock,drought_2016_17,False
-Rice (white),staple,2019-12-01,2019-12-01,1,2019-12-01,3.8312,0,False,unexplained,,False
-Rice (white),staple,2021-08-01,2022-01-01,5,2021-09-01,-9.2641,1,False,economic_shock,fertiliser_ban,False
-Rice (white),staple,2022-04-01,2022-06-01,3,2022-06-01,9.0619,2,False,economic_shock,crisis_2022,False
+Onions (imported),staple,2026-11-01,2026-11-01,1,2026-11-01,3.6176,0,False,economic_shock,broad: 38% of series flagged,True
+Rice (white),staple,2007-07-01,2007-10-01,4,2007-07-01,-8.6755,0,False,unexplained,,False
+Rice (white),staple,2008-01-01,2008-06-01,6,2008-04-01,12.9131,0,True,economic_shock,global_2008,False
+Rice (white),staple,2009-06-01,2009-06-01,1,2009-06-01,4.4827,0,False,unexplained,,False
+Rice (white),staple,2010-07-01,2010-09-01,3,2010-08-01,-7.2495,0,False,unexplained,,False
+Rice (white),staple,2011-03-01,2011-06-01,4,2011-04-01,5.3234,0,False,economic_shock,floods_2011,False
+Rice (white),staple,2013-11-01,2013-12-01,2,2013-12-01,-4.4575,0,False,unexplained,,False
+Rice (white),staple,2014-09-01,2014-10-01,2,2014-09-01,5.8225,0,False,unexplained,,False
+Rice (white),staple,2016-12-01,2017-02-01,3,2017-01-01,6.4676,0,False,economic_shock,drought_2016_17,False
+Rice (white),staple,2019-12-01,2019-12-01,1,2019-12-01,3.7952,0,False,unexplained,,False
+Rice (white),staple,2021-08-01,2022-01-01,5,2021-09-01,-9.2091,1,False,economic_shock,fertiliser_ban,False
+Rice (white),staple,2022-04-01,2022-06-01,3,2022-06-01,9.0166,2,False,economic_shock,crisis_2022,False
 Sugar (CBSL),staple,2023-02-01,2023-07-01,5,2023-05-01,20.8005,0,False,economic_shock,crisis_2022,True
 Sugar (CBSL),staple,2023-11-01,2024-01-01,3,2023-12-01,17.5687,0,True,unexplained,,False
 Sugar (CBSL),staple,2024-06-01,2024-06-01,1,2024-06-01,4.8515,0,False,unexplained,,False
-Sugar (CBSL),staple,2026-02-01,2026-11-01,6,2026-11-01,13.3313,0,True,economic_shock,broad: 38% of series flagged,True
+Sugar (CBSL),staple,2026-02-01,2026-11-01,6,2026-11-01,14.0946,0,True,economic_shock,broad: 38% of series flagged,True
 Wheat flour,staple,2004-11-01,2005-07-01,8,2004-12-01,72.9384,0,True,possible_data_artifact,isolated spike +54 then -66 (100×log) in a normally smooth series,False
 Wheat flour,staple,2008-08-01,2008-08-01,1,2008-08-01,4.335,0,True,economic_shock,global_2008,False
 Wheat flour,staple,2010-03-01,2010-04-01,2,2010-04-01,-3.8649,0,False,unexplained,,False
@@ -84,25 +85,26 @@ Wheat flour,staple,2016-08-01,2016-08-01,1,2016-08-01,-5.0431,0,False,unexplaine
 Wheat flour,staple,2016-11-01,2016-11-01,1,2016-11-01,4.8292,0,True,unexplained,,False
 Wheat flour,staple,2020-04-01,2020-04-01,1,2020-04-01,-3.5525,0,False,economic_shock,covid,False
 Wheat flour,staple,2022-04-01,2022-06-01,3,2022-04-01,14.0128,3,False,economic_shock,crisis_2022,True
-Beans,vegetable,2020-01-01,2020-02-01,2,2020-01-01,7.1246,0,False,economic_shock,broad: 38% of series flagged,True
-Beans,vegetable,2023-03-01,2023-03-01,1,2023-03-01,-3.5493,0,False,economic_shock,crisis_2022,False
-Beans,vegetable,2024-01-01,2024-01-01,1,2024-01-01,3.9419,0,False,unexplained,same-direction move in CBSL,False
-Beans,vegetable,2024-04-01,2024-04-01,1,2024-04-01,-4.0464,0,False,unexplained,same-direction move in CBSL,False
-Beans,vegetable,2026-07-01,2026-07-01,1,2026-07-01,-3.9398,0,False,economic_shock,broad: 29% of series flagged,False
-Cabbage,vegetable,2020-05-01,2020-05-01,1,2020-05-01,-4.2173,0,False,economic_shock,covid,False
-Cabbage,vegetable,2022-12-01,2023-03-01,4,2023-02-01,-11.812,0,True,data_artifact,cabbage_wfp_2023_02,False
-Cabbage,vegetable,2025-05-01,2025-05-01,1,2025-05-01,3.5223,0,False,economic_shock,broad: 31% of series flagged,False
-Cabbage,vegetable,2026-10-01,2026-11-01,2,2026-11-01,9.0117,0,False,seasonal_or_unverified,veg_nov_2026,True
+Beans,vegetable,2020-01-01,2020-02-01,2,2020-01-01,7.122,0,False,economic_shock,broad: 38% of series flagged,True
+Beans,vegetable,2023-03-01,2023-03-01,1,2023-03-01,-3.555,0,False,economic_shock,crisis_2022,False
+Beans,vegetable,2024-01-01,2024-01-01,1,2024-01-01,3.9398,0,False,unexplained,same-direction move in CBSL,False
+Beans,vegetable,2024-04-01,2024-04-01,1,2024-04-01,-4.0478,0,False,unexplained,same-direction move in CBSL,False
+Beans,vegetable,2026-07-01,2026-07-01,1,2026-07-01,-3.9286,0,False,economic_shock,broad: 29% of series flagged,False
+Cabbage,vegetable,2020-05-01,2020-05-01,1,2020-05-01,-4.2157,0,False,economic_shock,covid,False
+Cabbage,vegetable,2022-12-01,2023-03-01,4,2023-02-01,-11.8065,0,True,data_artifact,cabbage_wfp_2023_02,False
+Cabbage,vegetable,2025-05-01,2025-05-01,1,2025-05-01,3.5177,0,False,economic_shock,broad: 31% of series flagged,False
+Cabbage,vegetable,2026-10-01,2026-11-01,2,2026-11-01,8.8665,0,False,seasonal_or_unverified,veg_nov_2026,True
 Carrots,vegetable,2020-01-01,2020-02-01,2,2020-01-01,9.6901,0,False,economic_shock,broad: 38% of series flagged,True
-Carrots,vegetable,2023-02-01,2023-03-01,2,2023-02-01,-11.4628,0,False,possible_data_artifact,CBSL moved -23 vs -120 (100×log),False
-Carrots,vegetable,2024-01-01,2024-01-01,1,2024-01-01,7.5377,1,False,unexplained,same-direction move in CBSL,False
-Carrots,vegetable,2025-03-01,2025-05-01,2,2025-05-01,6.681,0,False,economic_shock,broad: 31% of series flagged,False
-Carrots,vegetable,2026-02-01,2026-02-01,1,2026-02-01,-7.2395,0,False,economic_shock,ditwah,False
-Carrots,vegetable,2026-10-01,2026-11-01,2,2026-11-01,9.0566,0,False,seasonal_or_unverified,veg_nov_2026,True
-Potatoes (local),vegetable,2020-01-01,2020-05-01,4,2020-05-01,-16.9261,0,False,economic_shock,covid,True
-Potatoes (local),vegetable,2023-05-01,2023-05-01,1,2023-05-01,-7.0222,0,False,possible_data_artifact,CBSL moved +1 vs -33 (100×log),False
-Tomatoes,vegetable,2020-01-01,2020-04-01,3,2020-01-01,6.6757,0,False,economic_shock,broad: 38% of series flagged,True
-Tomatoes,vegetable,2024-02-01,2024-02-01,1,2024-02-01,4.8967,0,False,unexplained,same-direction move in CBSL,False
-Tomatoes,vegetable,2025-04-01,2025-05-01,2,2025-04-01,5.6172,0,False,unexplained,same-direction move in CBSL,False
-Tomatoes,vegetable,2026-03-01,2026-03-01,1,2026-03-01,-3.685,0,False,unexplained,,False
-Tomatoes,vegetable,2026-06-01,2026-06-01,1,2026-06-01,-0.2841,1,False,unexplained,,False
+Carrots,vegetable,2023-02-01,2023-03-01,2,2023-02-01,-11.4629,0,False,possible_data_artifact,CBSL moved -23 vs -120 (100×log),False
+Carrots,vegetable,2024-01-01,2024-01-01,1,2024-01-01,7.5381,1,False,unexplained,same-direction move in CBSL,False
+Carrots,vegetable,2025-03-01,2025-05-01,2,2025-05-01,6.6812,0,False,economic_shock,broad: 31% of series flagged,False
+Carrots,vegetable,2026-02-01,2026-02-01,1,2026-02-01,-7.2399,0,False,economic_shock,ditwah,False
+Carrots,vegetable,2026-10-01,2026-11-01,2,2026-11-01,9.0938,0,False,seasonal_or_unverified,veg_nov_2026,True
+Potatoes (local),vegetable,2020-01-01,2020-02-01,2,2020-01-01,8.7831,0,False,economic_shock,broad: 38% of series flagged,True
+Potatoes (local),vegetable,2020-05-01,2020-05-01,1,2020-05-01,-16.5477,0,False,economic_shock,covid,False
+Potatoes (local),vegetable,2023-03-01,2023-05-01,2,2023-05-01,-7.3061,0,False,possible_data_artifact,CBSL moved +1 vs -33 (100×log),False
+Tomatoes,vegetable,2020-01-01,2020-04-01,3,2020-01-01,6.7001,0,False,economic_shock,broad: 38% of series flagged,True
+Tomatoes,vegetable,2024-02-01,2024-02-01,1,2024-02-01,4.9137,0,False,unexplained,same-direction move in CBSL,False
+Tomatoes,vegetable,2025-04-01,2025-05-01,2,2025-04-01,5.6366,0,False,unexplained,same-direction move in CBSL,False
+Tomatoes,vegetable,2026-03-01,2026-03-01,1,2026-03-01,-3.6959,0,False,unexplained,,False
+Tomatoes,vegetable,2026-06-01,2026-06-01,1,2026-06-01,-0.2822,1,False,unexplained,,False

@@ -108,7 +108,7 @@ date,commodity,price_lkr,source
 2026-08-01,Beans,570.06,cbsl_scaled
 2026-09-01,Beans,592.7,cbsl_scaled
 2026-10-01,Beans,661.83,cbsl_scaled
-2026-11-01,Beans,704.35,cbsl_scaled
+2026-11-01,Beans,695.96,cbsl_scaled
 2020-01-01,Cabbage,146.74,wfp
 2020-02-01,Cabbage,132.31,wfp
 2020-03-01,Cabbage,110.33,wfp
@@ -171,7 +171,7 @@ date,commodity,price_lkr,source
 2026-08-01,Cabbage,277.22,cbsl_scaled
 2026-09-01,Cabbage,360.68,cbsl_scaled
 2026-10-01,Cabbage,529.13,cbsl_scaled
-2026-11-01,Cabbage,843.95,cbsl_scaled
+2026-11-01,Cabbage,823.24,cbsl_scaled
 2020-01-01,Carrots,397.52,wfp
 2020-02-01,Carrots,275.11,wfp
 2020-03-01,Carrots,173.38,wfp
@@ -234,7 +234,7 @@ date,commodity,price_lkr,source
 2026-08-01,Carrots,360.14,cbsl_scaled
 2026-09-01,Carrots,329.8,cbsl_scaled
 2026-10-01,Carrots,386.67,cbsl_scaled
-2026-11-01,Carrots,748.89,cbsl_scaled
+2026-11-01,Carrots,752.88,cbsl_scaled
 2020-01-01,"Chili (red, dry raw)",514.26,wfp
 2020-02-01,"Chili (red, dry raw)",570.78,wfp
 2020-03-01,"Chili (red, dry raw)",425.69,wfp
@@ -297,7 +297,7 @@ date,commodity,price_lkr,source
 2026-08-01,"Chili (red, dry raw)",1217.95,cbsl_scaled
 2026-09-01,"Chili (red, dry raw)",1226.89,cbsl_scaled
 2026-10-01,"Chili (red, dry raw)",1260.44,cbsl_scaled
-2026-11-01,"Chili (red, dry raw)",1666.88,cbsl_scaled
+2026-11-01,"Chili (red, dry raw)",1745.96,cbsl_scaled
 2020-01-01,Coconut,59.12,wfp
 2020-02-01,Coconut,68.84,wfp
 2020-03-01,Coconut,68.16,wfp
@@ -360,7 +360,7 @@ date,commodity,price_lkr,source
 2026-08-01,Coconut,125.36,cbsl_scaled
 2026-09-01,Coconut,126.96,cbsl_scaled
 2026-10-01,Coconut,135.12,cbsl_scaled
-2026-11-01,Coconut,142.12,cbsl_scaled
+2026-11-01,Coconut,141.39,cbsl_scaled
 2020-01-01,Eggplants,154.34,wfp
 2020-02-01,Eggplants,114.38,wfp
 2020-03-01,Eggplants,112.22,wfp
@@ -423,7 +423,7 @@ date,commodity,price_lkr,source
 2026-08-01,Eggplants,412.35,cbsl_scaled
 2026-09-01,Eggplants,430.31,cbsl_scaled
 2026-10-01,Eggplants,436.14,cbsl_scaled
-2026-11-01,Eggplants,538.92,cbsl_scaled
+2026-11-01,Eggplants,522.64,cbsl_scaled
 2020-01-01,Eggs,19.95,wfp
 2020-02-01,Eggs,19.94,wfp
 2020-03-01,Eggs,19.89,wfp
@@ -492,7 +492,7 @@ date,commodity,price_lkr,source
 2026-08-01,Eggs,45.1,cbsl_scaled
 2026-09-01,Eggs,38.71,cbsl_scaled
 2026-10-01,Eggs,37.51,cbsl_scaled
-2026-11-01,Eggs,40.93,cbsl_scaled
+2026-11-01,Eggs,41.58,cbsl_scaled
 2020-01-01,"Fish (dry, katta)",954.76,wfp
 2020-02-01,"Fish (dry, katta)",950.0,wfp
 2020-03-01,"Fish (dry, katta)",950.0,wfp
@@ -647,7 +647,7 @@ date,commodity,price_lkr,source
 2026-08-01,Lentils,257.13,cbsl_scaled
 2026-09-01,Lentils,263.32,cbsl_scaled
 2026-10-01,Lentils,269.68,cbsl_scaled
-2026-11-01,Lentils,270.17,cbsl_scaled
+2026-11-01,Lentils,270.15,cbsl_scaled
 2020-01-01,Onions (imported),118.9,wfp
 2020-02-01,Onions (imported),145.39,wfp
 2020-03-01,Onions (imported),156.44,wfp
@@ -680,7 +680,7 @@ date,commodity,price_lkr,source
 2023-06-01,Onions (imported),129.5,wfp
 2023-07-01,Onions (imported),144.12,wfp
 2023-08-01,Onions (imported),183.39,wfp
-2023-09-01,Onions (imported),213.84,wfp
+2023-09-01,Onions (imported),213.83,wfp
 2023-10-01,Onions (imported),255.6,wfp
 2023-11-01,Onions (imported),292.62,wfp
 2023-12-01,Onions (imported),425.16,wfp
@@ -691,7 +691,7 @@ date,commodity,price_lkr,source
 2024-05-01,Onions (imported),253.0,wfp
 2024-06-01,Onions (imported),251.0,wfp
 2024-07-01,Onions (imported),250.0,wfp
-2024-08-01,Onions (imported),253.16,wfp
+2024-08-01,Onions (imported),253.17,wfp
 2024-09-01,Onions (imported),274.4,wfp
 2024-10-01,Onions (imported),287.16,wfp
 2024-11-01,Onions (imported),343.08,wfp
@@ -718,7 +718,7 @@ date,commodity,price_lkr,source
 2026-08-01,Onions (imported),286.88,cbsl_scaled
 2026-09-01,Onions (imported),320.7,cbsl_scaled
 2026-10-01,Onions (imported),312.67,cbsl_scaled
-2026-11-01,Onions (imported),348.75,cbsl_scaled
+2026-11-01,Onions (imported),348.61,cbsl_scaled
 2020-01-01,"Onions (red, imported)",476.58,wfp
 2020-02-01,"Onions (red, imported)",351.86,wfp
 2020-03-01,"Onions (red, imported)",240.65,wfp
@@ -777,7 +777,7 @@ date,commodity,price_lkr,source
 2026-08-01,"Onions (red, imported)",424.93,cbsl_scaled
 2026-09-01,"Onions (red, imported)",370.82,cbsl_scaled
 2026-10-01,"Onions (red, imported)",429.03,cbsl_scaled
-2026-11-01,"Onions (red, imported)",528.79,cbsl_scaled
+2026-11-01,"Onions (red, imported)",538.81,cbsl_scaled
 2020-01-01,"Onions (red, local)",471.72,wfp
 2020-02-01,"Onions (red, local)",329.19,wfp
 2020-03-01,"Onions (red, local)",235.94,wfp
@@ -885,7 +885,7 @@ date,commodity,price_lkr,source
 2026-08-01,Papaya,213.9,cbsl_scaled
 2026-09-01,Papaya,234.96,cbsl_scaled
 2026-10-01,Papaya,166.19,cbsl_scaled
-2026-11-01,Papaya,157.77,cbsl_scaled
+2026-11-01,Papaya,163.36,cbsl_scaled
 2020-01-01,Pineapples,193.1,wfp
 2020-02-01,Pineapples,193.0,wfp
 2020-03-01,Pineapples,186.0,wfp
@@ -946,7 +946,7 @@ date,commodity,price_lkr,source
 2026-08-01,Pineapples,362.83,cbsl_scaled
 2026-09-01,Pineapples,367.33,cbsl_scaled
 2026-10-01,Pineapples,338.93,cbsl_scaled
-2026-11-01,Pineapples,246.7,cbsl_scaled
+2026-11-01,Pineapples,251.04,cbsl_scaled
 2020-01-01,Potatoes (imported),154.43,wfp
 2020-02-01,Potatoes (imported),125.62,wfp
 2020-03-01,Potatoes (imported),111.44,wfp
@@ -980,9 +980,9 @@ date,commodity,price_lkr,source
 2024-05-01,Potatoes (imported),200.62,wfp
 2024-06-01,Potatoes (imported),217.0,wfp
 2024-07-01,Potatoes (imported),284.09,wfp
-2024-08-01,Potatoes (imported),235.66,wfp
+2024-08-01,Potatoes (imported),235.67,wfp
 2024-09-01,Potatoes (imported),222.68,wfp
-2024-10-01,Potatoes (imported),223.84,wfp
+2024-10-01,Potatoes (imported),223.83,wfp
 2024-11-01,Potatoes (imported),228.0,wfp
 2024-12-01,Potatoes (imported),268.95,wfp
 2025-01-01,Potatoes (imported),222.5,wfp
@@ -993,7 +993,7 @@ date,commodity,price_lkr,source
 2025-06-01,Potatoes (imported),206.88,wfp
 2025-07-01,Potatoes (imported),206.0,wfp
 2025-08-01,Potatoes (imported),212.75,wfp
-2025-09-01,Potatoes (imported),223.66,wfp
+2025-09-01,Potatoes (imported),223.67,wfp
 2025-10-01,Potatoes (imported),225.35,cbsl_scaled
 2025-11-01,Potatoes (imported),217.06,cbsl_scaled
 2025-12-01,Potatoes (imported),225.13,cbsl_scaled
@@ -1007,7 +1007,7 @@ date,commodity,price_lkr,source
 2026-08-01,Potatoes (imported),225.91,cbsl_scaled
 2026-09-01,Potatoes (imported),234.39,cbsl_scaled
 2026-10-01,Potatoes (imported),210.47,cbsl_scaled
-2026-11-01,Potatoes (imported),242.55,cbsl_scaled
+2026-11-01,Potatoes (imported),240.55,cbsl_scaled
 2020-01-01,Potatoes (local),181.94,wfp
 2020-02-01,Potatoes (local),179.64,wfp
 2020-03-01,Potatoes (local),146.83,wfp
@@ -1070,7 +1070,7 @@ date,commodity,price_lkr,source
 2026-08-01,Potatoes (local),451.64,cbsl_scaled
 2026-09-01,Potatoes (local),465.63,cbsl_scaled
 2026-10-01,Potatoes (local),392.72,cbsl_scaled
-2026-11-01,Potatoes (local),420.19,cbsl_scaled
+2026-11-01,Potatoes (local),421.69,cbsl_scaled
 2020-01-01,Pumpkin,104.14,wfp
 2020-02-01,Pumpkin,184.58,wfp
 2020-03-01,Pumpkin,99.34,wfp
@@ -1098,7 +1098,7 @@ date,commodity,price_lkr,source
 2023-09-01,Pumpkin,140.62,wfp
 2023-10-01,Pumpkin,127.2,wfp
 2023-11-01,Pumpkin,149.17,wfp
-2023-12-01,Pumpkin,224.84,wfp
+2023-12-01,Pumpkin,224.83,wfp
 2024-01-01,Pumpkin,238.4,wfp
 2024-02-01,Pumpkin,333.5,wfp
 2024-03-01,Pumpkin,302.0,wfp
@@ -1403,7 +1403,7 @@ date,commodity,price_lkr,source
 2026-08-01,Rice (white),243.9,cbsl_scaled
 2026-09-01,Rice (white),242.55,cbsl_scaled
 2026-10-01,Rice (white),242.48,cbsl_scaled
-2026-11-01,Rice (white),242.76,cbsl_scaled
+2026-11-01,Rice (white),242.96,cbsl_scaled
 2020-01-01,Snake gourd,158.29,wfp
 2020-02-01,Snake gourd,131.7,wfp
 2020-03-01,Snake gourd,97.61,wfp
@@ -1466,7 +1466,7 @@ date,commodity,price_lkr,source
 2026-08-01,Snake gourd,311.73,cbsl_scaled
 2026-09-01,Snake gourd,326.98,cbsl_scaled
 2026-10-01,Snake gourd,449.1,cbsl_scaled
-2026-11-01,Snake gourd,528.17,cbsl_scaled
+2026-11-01,Snake gourd,519.91,cbsl_scaled
 2020-01-01,Tomatoes,297.6,wfp
 2020-02-01,Tomatoes,258.47,wfp
 2020-03-01,Tomatoes,124.61,wfp
@@ -1529,4 +1529,4 @@ date,commodity,price_lkr,source
 2026-08-01,Tomatoes,463.85,cbsl_scaled
 2026-09-01,Tomatoes,516.0,cbsl_scaled
 2026-10-01,Tomatoes,785.96,cbsl_scaled
-2026-11-01,Tomatoes,791.39,cbsl_scaled
+2026-11-01,Tomatoes,787.02,cbsl_scaled

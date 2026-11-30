@@ -125852,3 +125852,480 @@ date,item,unit,pricetype,market,price_lkr,layout_pairs
 2026-11-25,Linna,Rs./kg,Wholesale,Negombo,950.0,4
 2026-11-25,Linna,Rs./kg,Retail,Negombo,1260.0,4
 2026-11-25,Linna,Rs./kg,Retail,Narahenpita,1280.0,4
+2026-11-26,Beans,Rs./kg,Wholesale,Pettah,500.0,5
+2026-11-26,Beans,Rs./kg,Wholesale,Dambulla,510.0,5
+2026-11-26,Beans,Rs./kg,Retail,Pettah,600.0,5
+2026-11-26,Beans,Rs./kg,Retail,Dambulla,540.0,5
+2026-11-26,Beans,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-26,Carrot,Rs./kg,Wholesale,Pettah,450.0,5
+2026-11-26,Carrot,Rs./kg,Wholesale,Dambulla,525.0,5
+2026-11-26,Carrot,Rs./kg,Retail,Pettah,550.0,5
+2026-11-26,Carrot,Rs./kg,Retail,Dambulla,555.0,5
+2026-11-26,Carrot,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-26,Cabbage,Rs./kg,Wholesale,Pettah,600.0,5
+2026-11-26,Cabbage,Rs./kg,Wholesale,Dambulla,450.0,5
+2026-11-26,Cabbage,Rs./kg,Retail,Pettah,700.0,5
+2026-11-26,Cabbage,Rs./kg,Retail,Dambulla,480.0,5
+2026-11-26,Cabbage,Rs./kg,Retail,Narahenpita,780.0,5
+2026-11-26,Tomato,Rs./kg,Wholesale,Pettah,600.0,5
+2026-11-26,Tomato,Rs./kg,Wholesale,Dambulla,425.0,5
+2026-11-26,Tomato,Rs./kg,Retail,Pettah,650.0,5
+2026-11-26,Tomato,Rs./kg,Retail,Dambulla,455.0,5
+2026-11-26,Tomato,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-26,Brinjal,Rs./kg,Wholesale,Pettah,350.0,5
+2026-11-26,Brinjal,Rs./kg,Wholesale,Dambulla,225.0,5
+2026-11-26,Brinjal,Rs./kg,Retail,Pettah,450.0,5
+2026-11-26,Brinjal,Rs./kg,Retail,Dambulla,255.0,5
+2026-11-26,Brinjal,Rs./kg,Retail,Narahenpita,600.0,5
+2026-11-26,Pumpkin,Rs./kg,Wholesale,Pettah,350.0,5
+2026-11-26,Pumpkin,Rs./kg,Wholesale,Dambulla,245.0,5
+2026-11-26,Pumpkin,Rs./kg,Retail,Pettah,400.0,5
+2026-11-26,Pumpkin,Rs./kg,Retail,Dambulla,275.0,5
+2026-11-26,Pumpkin,Rs./kg,Retail,Narahenpita,400.0,5
+2026-11-26,Snake gourd,Rs./kg,Wholesale,Pettah,400.0,5
+2026-11-26,Snake gourd,Rs./kg,Wholesale,Dambulla,245.0,5
+2026-11-26,Snake gourd,Rs./kg,Retail,Pettah,450.0,5
+2026-11-26,Snake gourd,Rs./kg,Retail,Dambulla,275.0,5
+2026-11-26,Snake gourd,Rs./kg,Retail,Narahenpita,600.0,5
+2026-11-26,Green Chilli,Rs./kg,Wholesale,Pettah,450.0,5
+2026-11-26,Green Chilli,Rs./kg,Wholesale,Dambulla,395.0,5
+2026-11-26,Green Chilli,Rs./kg,Retail,Pettah,500.0,5
+2026-11-26,Green Chilli,Rs./kg,Retail,Dambulla,425.0,5
+2026-11-26,Green Chilli,Rs./kg,Retail,Narahenpita,800.0,5
+2026-11-26,Lime,Rs./kg,Wholesale,Pettah,1000.0,5
+2026-11-26,Lime,Rs./kg,Wholesale,Dambulla,745.0,5
+2026-11-26,Lime,Rs./kg,Retail,Pettah,1200.0,5
+2026-11-26,Lime,Rs./kg,Retail,Dambulla,775.0,5
+2026-11-26,Lime,Rs./kg,Retail,Narahenpita,1800.0,5
+2026-11-26,Red Onion (Local),Rs./kg,Wholesale,Pettah,604.0,5
+2026-11-26,Red Onion (Local),Rs./kg,Wholesale,Dambulla,575.0,5
+2026-11-26,Red Onion (Local),Rs./kg,Retail,Pettah,725.0,5
+2026-11-26,Red Onion (Local),Rs./kg,Retail,Dambulla,595.0,5
+2026-11-26,Red Onion (Local),Rs./kg,Retail,Narahenpita,1000.0,5
+2026-11-26,Red Onion (Imp),Rs./kg,Wholesale,Pettah,633.0,5
+2026-11-26,Red Onion (Imp),Rs./kg,Wholesale,Dambulla,625.0,5
+2026-11-26,Red Onion (Imp),Rs./kg,Retail,Pettah,650.0,5
+2026-11-26,Red Onion (Imp),Rs./kg,Retail,Dambulla,645.0,5
+2026-11-26,Big Onion (Local),Rs./kg,Wholesale,Pettah,265.0,5
+2026-11-26,Big Onion (Local),Rs./kg,Wholesale,Dambulla,295.0,5
+2026-11-26,Big Onion (Local),Rs./kg,Retail,Dambulla,315.0,5
+2026-11-26,Big Onion (Local),Rs./kg,Retail,Narahenpita,400.0,5
+2026-11-26,Big Onion (Imp),Rs./kg,Wholesale,Pettah,255.0,5
+2026-11-26,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,270.0,5
+2026-11-26,Big Onion (Imp),Rs./kg,Retail,Pettah,288.0,5
+2026-11-26,Big Onion (Imp),Rs./kg,Retail,Dambulla,290.0,5
+2026-11-26,Big Onion (Imp),Rs./kg,Retail,Narahenpita,380.0,5
+2026-11-26,Potato (Local),Rs./kg,Wholesale,Pettah,330.0,5
+2026-11-26,Potato (Local),Rs./kg,Wholesale,Dambulla,345.0,5
+2026-11-26,Potato (Local),Rs./kg,Retail,Pettah,347.0,5
+2026-11-26,Potato (Local),Rs./kg,Retail,Dambulla,365.0,5
+2026-11-26,Potato (Local),Rs./kg,Retail,Narahenpita,480.0,5
+2026-11-26,Potato (Imp),Rs./kg,Wholesale,Pettah,173.0,5
+2026-11-26,Potato (Imp),Rs./kg,Wholesale,Dambulla,160.0,5
+2026-11-26,Potato (Imp),Rs./kg,Retail,Pettah,205.0,5
+2026-11-26,Potato (Imp),Rs./kg,Retail,Dambulla,180.0,5
+2026-11-26,Potato (Imp),Rs./kg,Retail,Narahenpita,280.0,5
+2026-11-26,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,1983.0,5
+2026-11-26,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,1975.0,5
+2026-11-26,Dried Chilli (Imp),Rs./kg,Retail,Pettah,2233.0,5
+2026-11-26,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,2005.0,5
+2026-11-26,Dried Chilli (Imp),Rs./kg,Retail,Narahenpita,1600.0,5
+2026-11-26,Coconut (Avg.),Rs./Nut,Wholesale,Pettah,165.0,5
+2026-11-26,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,135.0,5
+2026-11-26,Coconut (Avg.),Rs./Nut,Retail,Pettah,167.0,5
+2026-11-26,Coconut (Avg.),Rs./Nut,Retail,Dambulla,140.0,5
+2026-11-26,Coconut (Avg.),Rs./Nut,Retail,Narahenpita,200.0,5
+2026-11-26,Coconut oil,Rs./Ltr,Wholesale,Pettah,843.0,3
+2026-11-26,Coconut oil,Rs./Ltr,Retail,Pettah,897.0,3
+2026-11-26,Coconut oil,Rs./Ltr,Retail,Narahenpita,852.0,3
+2026-11-26,Red Dhal,Rs./kg,Wholesale,Pettah,247.0,3
+2026-11-26,Red Dhal,Rs./kg,Retail,Pettah,258.0,3
+2026-11-26,Red Dhal,Rs./kg,Retail,Narahenpita,280.0,3
+2026-11-26,Sugar (White),Rs./kg,Wholesale,Pettah,242.0,3
+2026-11-26,Sugar (White),Rs./kg,Retail,Pettah,258.0,3
+2026-11-26,Sugar (White),Rs./kg,Retail,Narahenpita,260.0,3
+2026-11-26,Egg (White),Rs./Each,Wholesale,Pettah,43.0,3
+2026-11-26,Egg (White),Rs./Each,Retail,Pettah,43.0,3
+2026-11-26,Egg (White),Rs./Each,Retail,Narahenpita,44.0,3
+2026-11-26,Katta (Imp),Rs./kg,Wholesale,Pettah,1963.0,3
+2026-11-26,Katta (Imp),Rs./kg,Retail,Pettah,2600.0,3
+2026-11-26,Sprat (Imp),Rs./kg,Wholesale,Pettah,1050.0,3
+2026-11-26,Sprat (Imp),Rs./kg,Retail,Pettah,1250.0,3
+2026-11-26,Sprat (Imp),Rs./kg,Retail,Narahenpita,1800.0,3
+2026-11-26,Banana (Sour),Rs./kg,Wholesale,Pettah,150.0,5
+2026-11-26,Banana (Sour),Rs./kg,Wholesale,Dambulla,125.0,5
+2026-11-26,Banana (Sour),Rs./kg,Retail,Pettah,200.0,5
+2026-11-26,Banana (Sour),Rs./kg,Retail,Dambulla,155.0,5
+2026-11-26,Banana (Sour),Rs./kg,Retail,Narahenpita,260.0,5
+2026-11-26,Papaw,Rs./kg,Wholesale,Pettah,100.0,5
+2026-11-26,Papaw,Rs./kg,Wholesale,Dambulla,125.0,5
+2026-11-26,Papaw,Rs./kg,Retail,Pettah,150.0,5
+2026-11-26,Papaw,Rs./kg,Retail,Dambulla,155.0,5
+2026-11-26,Papaw,Rs./kg,Retail,Narahenpita,280.0,5
+2026-11-26,Pineapple,Rs./kg,Wholesale,Dambulla,235.0,5
+2026-11-26,Pineapple,Rs./kg,Retail,Pettah,275.0,5
+2026-11-26,Pineapple,Rs./kg,Retail,Dambulla,265.0,5
+2026-11-26,Pineapple,Rs./kg,Retail,Narahenpita,380.0,5
+2026-11-26,Apple (Imp),Rs./Each,Retail,Pettah,200.0,2
+2026-11-26,Apple (Imp),Rs./Each,Retail,Narahenpita,290.0,2
+2026-11-26,Orange (Imp),Rs./Each,Retail,Pettah,225.0,2
+2026-11-26,Orange (Imp),Rs./Each,Retail,Narahenpita,290.0,2
+2026-11-26,Samba,Rs./kg,Wholesale,Pettah,233.0,5
+2026-11-26,Samba,Rs./kg,Wholesale,Marandagahamula,221.0,5
+2026-11-26,Samba,Rs./kg,Retail,Pettah,240.0,5
+2026-11-26,Samba,Rs./kg,Retail,Dambulla,240.0,5
+2026-11-26,Samba,Rs./kg,Retail,Narahenpita,240.0,5
+2026-11-26,Nadu,Rs./kg,Wholesale,Pettah,198.0,5
+2026-11-26,Nadu,Rs./kg,Wholesale,Marandagahamula,195.0,5
+2026-11-26,Nadu,Rs./kg,Retail,Pettah,225.0,5
+2026-11-26,Nadu,Rs./kg,Retail,Dambulla,235.0,5
+2026-11-26,Nadu,Rs./kg,Retail,Narahenpita,230.0,5
+2026-11-26,Kekulu (White),Rs./kg,Wholesale,Pettah,181.0,5
+2026-11-26,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,184.0,5
+2026-11-26,Kekulu (White),Rs./kg,Retail,Pettah,193.0,5
+2026-11-26,Kekulu (White),Rs./kg,Retail,Dambulla,220.0,5
+2026-11-26,Kekulu (White),Rs./kg,Retail,Narahenpita,220.0,5
+2026-11-26,Kekulu (Red),Rs./kg,Wholesale,Pettah,178.0,5
+2026-11-26,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,188.0,5
+2026-11-26,Kekulu (Red),Rs./kg,Retail,Pettah,195.0,5
+2026-11-26,Kekulu (Red),Rs./kg,Retail,Dambulla,220.0,5
+2026-11-26,Kekulu (Red),Rs./kg,Retail,Narahenpita,190.0,5
+2026-11-26,Kelawalla,Rs./kg,Wholesale,Peliyagoda,1400.0,4
+2026-11-26,Kelawalla,Rs./kg,Wholesale,Negombo,1200.0,4
+2026-11-26,Kelawalla,Rs./kg,Retail,Negombo,1880.0,4
+2026-11-26,Kelawalla,Rs./kg,Retail,Narahenpita,2380.0,4
+2026-11-26,Thalapath,Rs./kg,Wholesale,Negombo,1700.0,4
+2026-11-26,Thalapath,Rs./kg,Retail,Negombo,2400.0,4
+2026-11-26,Thalapath,Rs./kg,Retail,Narahenpita,2580.0,4
+2026-11-26,Balaya,Rs./kg,Wholesale,Peliyagoda,900.0,4
+2026-11-26,Balaya,Rs./kg,Retail,Narahenpita,1200.0,4
+2026-11-26,Paraw,Rs./kg,Wholesale,Peliyagoda,1200.0,4
+2026-11-26,Paraw,Rs./kg,Retail,Narahenpita,1280.0,4
+2026-11-26,Salaya,Rs./kg,Wholesale,Peliyagoda,450.0,4
+2026-11-26,Salaya,Rs./kg,Wholesale,Negombo,480.0,4
+2026-11-26,Salaya,Rs./kg,Retail,Negombo,640.0,4
+2026-11-26,Salaya,Rs./kg,Retail,Narahenpita,540.0,4
+2026-11-26,Hurulla,Rs./kg,Wholesale,Peliyagoda,750.0,4
+2026-11-26,Hurulla,Rs./kg,Wholesale,Negombo,950.0,4
+2026-11-26,Hurulla,Rs./kg,Retail,Negombo,1240.0,4
+2026-11-26,Linna,Rs./kg,Wholesale,Peliyagoda,750.0,4
+2026-11-26,Linna,Rs./kg,Wholesale,Negombo,800.0,4
+2026-11-26,Linna,Rs./kg,Retail,Negombo,1100.0,4
+2026-11-26,Linna,Rs./kg,Retail,Narahenpita,1180.0,4
+2026-11-27,Beans,Rs./kg,Wholesale,Pettah,500.0,5
+2026-11-27,Beans,Rs./kg,Wholesale,Dambulla,350.0,5
+2026-11-27,Beans,Rs./kg,Retail,Pettah,550.0,5
+2026-11-27,Beans,Rs./kg,Retail,Dambulla,380.0,5
+2026-11-27,Beans,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-27,Carrot,Rs./kg,Wholesale,Pettah,450.0,5
+2026-11-27,Carrot,Rs./kg,Wholesale,Dambulla,565.0,5
+2026-11-27,Carrot,Rs./kg,Retail,Pettah,500.0,5
+2026-11-27,Carrot,Rs./kg,Retail,Dambulla,595.0,5
+2026-11-27,Carrot,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-27,Cabbage,Rs./kg,Wholesale,Pettah,600.0,5
+2026-11-27,Cabbage,Rs./kg,Wholesale,Dambulla,400.0,5
+2026-11-27,Cabbage,Rs./kg,Retail,Pettah,700.0,5
+2026-11-27,Cabbage,Rs./kg,Retail,Dambulla,430.0,5
+2026-11-27,Cabbage,Rs./kg,Retail,Narahenpita,600.0,5
+2026-11-27,Tomato,Rs./kg,Wholesale,Pettah,600.0,5
+2026-11-27,Tomato,Rs./kg,Wholesale,Dambulla,425.0,5
+2026-11-27,Tomato,Rs./kg,Retail,Pettah,650.0,5
+2026-11-27,Tomato,Rs./kg,Retail,Dambulla,455.0,5
+2026-11-27,Tomato,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-27,Brinjal,Rs./kg,Wholesale,Pettah,350.0,5
+2026-11-27,Brinjal,Rs./kg,Wholesale,Dambulla,290.0,5
+2026-11-27,Brinjal,Rs./kg,Retail,Pettah,450.0,5
+2026-11-27,Brinjal,Rs./kg,Retail,Dambulla,320.0,5
+2026-11-27,Brinjal,Rs./kg,Retail,Narahenpita,600.0,5
+2026-11-27,Pumpkin,Rs./kg,Wholesale,Pettah,320.0,5
+2026-11-27,Pumpkin,Rs./kg,Wholesale,Dambulla,165.0,5
+2026-11-27,Pumpkin,Rs./kg,Retail,Pettah,370.0,5
+2026-11-27,Pumpkin,Rs./kg,Retail,Dambulla,195.0,5
+2026-11-27,Pumpkin,Rs./kg,Retail,Narahenpita,400.0,5
+2026-11-27,Snake gourd,Rs./kg,Wholesale,Pettah,400.0,5
+2026-11-27,Snake gourd,Rs./kg,Wholesale,Dambulla,205.0,5
+2026-11-27,Snake gourd,Rs./kg,Retail,Pettah,450.0,5
+2026-11-27,Snake gourd,Rs./kg,Retail,Dambulla,235.0,5
+2026-11-27,Snake gourd,Rs./kg,Retail,Narahenpita,600.0,5
+2026-11-27,Green Chilli,Rs./kg,Wholesale,Pettah,400.0,5
+2026-11-27,Green Chilli,Rs./kg,Wholesale,Dambulla,275.0,5
+2026-11-27,Green Chilli,Rs./kg,Retail,Pettah,450.0,5
+2026-11-27,Green Chilli,Rs./kg,Retail,Dambulla,305.0,5
+2026-11-27,Green Chilli,Rs./kg,Retail,Narahenpita,800.0,5
+2026-11-27,Lime,Rs./kg,Wholesale,Pettah,1000.0,5
+2026-11-27,Lime,Rs./kg,Wholesale,Dambulla,925.0,5
+2026-11-27,Lime,Rs./kg,Retail,Pettah,1200.0,5
+2026-11-27,Lime,Rs./kg,Retail,Dambulla,955.0,5
+2026-11-27,Lime,Rs./kg,Retail,Narahenpita,1600.0,5
+2026-11-27,Red Onion (Local),Rs./kg,Wholesale,Pettah,597.0,5
+2026-11-27,Red Onion (Local),Rs./kg,Wholesale,Dambulla,575.0,5
+2026-11-27,Red Onion (Local),Rs./kg,Retail,Pettah,725.0,5
+2026-11-27,Red Onion (Local),Rs./kg,Retail,Dambulla,595.0,5
+2026-11-27,Red Onion (Local),Rs./kg,Retail,Narahenpita,1000.0,5
+2026-11-27,Red Onion (Imp),Rs./kg,Wholesale,Pettah,636.0,5
+2026-11-27,Red Onion (Imp),Rs./kg,Wholesale,Dambulla,655.0,5
+2026-11-27,Red Onion (Imp),Rs./kg,Retail,Pettah,650.0,5
+2026-11-27,Red Onion (Imp),Rs./kg,Retail,Dambulla,675.0,5
+2026-11-27,Big Onion (Local),Rs./kg,Wholesale,Dambulla,305.0,5
+2026-11-27,Big Onion (Local),Rs./kg,Retail,Dambulla,325.0,5
+2026-11-27,Big Onion (Local),Rs./kg,Retail,Narahenpita,400.0,5
+2026-11-27,Big Onion (Imp),Rs./kg,Wholesale,Pettah,257.0,5
+2026-11-27,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,270.0,5
+2026-11-27,Big Onion (Imp),Rs./kg,Retail,Pettah,294.0,5
+2026-11-27,Big Onion (Imp),Rs./kg,Retail,Dambulla,290.0,5
+2026-11-27,Big Onion (Imp),Rs./kg,Retail,Narahenpita,380.0,5
+2026-11-27,Potato (Local),Rs./kg,Wholesale,Pettah,333.0,5
+2026-11-27,Potato (Local),Rs./kg,Wholesale,Dambulla,295.0,5
+2026-11-27,Potato (Local),Rs./kg,Retail,Pettah,347.0,5
+2026-11-27,Potato (Local),Rs./kg,Retail,Dambulla,320.0,5
+2026-11-27,Potato (Local),Rs./kg,Retail,Narahenpita,480.0,5
+2026-11-27,Potato (Imp),Rs./kg,Wholesale,Pettah,179.0,5
+2026-11-27,Potato (Imp),Rs./kg,Wholesale,Dambulla,165.0,5
+2026-11-27,Potato (Imp),Rs./kg,Retail,Pettah,200.0,5
+2026-11-27,Potato (Imp),Rs./kg,Retail,Dambulla,185.0,5
+2026-11-27,Potato (Imp),Rs./kg,Retail,Narahenpita,280.0,5
+2026-11-27,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,2008.0,5
+2026-11-27,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,1975.0,5
+2026-11-27,Dried Chilli (Imp),Rs./kg,Retail,Pettah,2233.0,5
+2026-11-27,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,2005.0,5
+2026-11-27,Dried Chilli (Imp),Rs./kg,Retail,Narahenpita,1600.0,5
+2026-11-27,Coconut (Avg.),Rs./Nut,Wholesale,Pettah,165.0,5
+2026-11-27,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,145.0,5
+2026-11-27,Coconut (Avg.),Rs./Nut,Retail,Pettah,175.0,5
+2026-11-27,Coconut (Avg.),Rs./Nut,Retail,Dambulla,150.0,5
+2026-11-27,Coconut (Avg.),Rs./Nut,Retail,Narahenpita,200.0,5
+2026-11-27,Coconut oil,Rs./Ltr,Wholesale,Pettah,843.0,3
+2026-11-27,Coconut oil,Rs./Ltr,Retail,Pettah,878.0,3
+2026-11-27,Coconut oil,Rs./Ltr,Retail,Narahenpita,852.0,3
+2026-11-27,Red Dhal,Rs./kg,Wholesale,Pettah,247.0,3
+2026-11-27,Red Dhal,Rs./kg,Retail,Pettah,258.0,3
+2026-11-27,Red Dhal,Rs./kg,Retail,Narahenpita,280.0,3
+2026-11-27,Sugar (White),Rs./kg,Wholesale,Pettah,242.0,3
+2026-11-27,Sugar (White),Rs./kg,Retail,Pettah,258.0,3
+2026-11-27,Sugar (White),Rs./kg,Retail,Narahenpita,260.0,3
+2026-11-27,Egg (White),Rs./Each,Wholesale,Pettah,43.0,3
+2026-11-27,Egg (White),Rs./Each,Retail,Pettah,43.0,3
+2026-11-27,Egg (White),Rs./Each,Retail,Narahenpita,44.0,3
+2026-11-27,Katta (Imp),Rs./kg,Wholesale,Pettah,1950.0,3
+2026-11-27,Katta (Imp),Rs./kg,Retail,Pettah,2500.0,3
+2026-11-27,Sprat (Imp),Rs./kg,Wholesale,Pettah,1013.0,3
+2026-11-27,Sprat (Imp),Rs./kg,Retail,Pettah,1225.0,3
+2026-11-27,Sprat (Imp),Rs./kg,Retail,Narahenpita,1800.0,3
+2026-11-27,Banana (Sour),Rs./kg,Wholesale,Pettah,150.0,5
+2026-11-27,Banana (Sour),Rs./kg,Wholesale,Dambulla,100.0,5
+2026-11-27,Banana (Sour),Rs./kg,Retail,Pettah,200.0,5
+2026-11-27,Banana (Sour),Rs./kg,Retail,Dambulla,130.0,5
+2026-11-27,Banana (Sour),Rs./kg,Retail,Narahenpita,260.0,5
+2026-11-27,Papaw,Rs./kg,Wholesale,Pettah,100.0,5
+2026-11-27,Papaw,Rs./kg,Wholesale,Dambulla,95.0,5
+2026-11-27,Papaw,Rs./kg,Retail,Pettah,150.0,5
+2026-11-27,Papaw,Rs./kg,Retail,Dambulla,125.0,5
+2026-11-27,Papaw,Rs./kg,Retail,Narahenpita,280.0,5
+2026-11-27,Pineapple,Rs./kg,Wholesale,Dambulla,225.0,5
+2026-11-27,Pineapple,Rs./kg,Retail,Pettah,275.0,5
+2026-11-27,Pineapple,Rs./kg,Retail,Dambulla,255.0,5
+2026-11-27,Pineapple,Rs./kg,Retail,Narahenpita,380.0,5
+2026-11-27,Apple (Imp),Rs./Each,Retail,Pettah,200.0,2
+2026-11-27,Apple (Imp),Rs./Each,Retail,Narahenpita,290.0,2
+2026-11-27,Orange (Imp),Rs./Each,Retail,Pettah,225.0,2
+2026-11-27,Orange (Imp),Rs./Each,Retail,Narahenpita,290.0,2
+2026-11-27,Samba,Rs./kg,Wholesale,Pettah,230.0,5
+2026-11-27,Samba,Rs./kg,Wholesale,Marandagahamula,223.0,5
+2026-11-27,Samba,Rs./kg,Retail,Pettah,240.0,5
+2026-11-27,Samba,Rs./kg,Retail,Dambulla,240.0,5
+2026-11-27,Samba,Rs./kg,Retail,Narahenpita,240.0,5
+2026-11-27,Nadu,Rs./kg,Wholesale,Pettah,198.0,5
+2026-11-27,Nadu,Rs./kg,Wholesale,Marandagahamula,195.0,5
+2026-11-27,Nadu,Rs./kg,Retail,Pettah,222.0,5
+2026-11-27,Nadu,Rs./kg,Retail,Dambulla,235.0,5
+2026-11-27,Nadu,Rs./kg,Retail,Narahenpita,230.0,5
+2026-11-27,Kekulu (White),Rs./kg,Wholesale,Pettah,181.0,5
+2026-11-27,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,184.0,5
+2026-11-27,Kekulu (White),Rs./kg,Retail,Pettah,194.0,5
+2026-11-27,Kekulu (White),Rs./kg,Retail,Dambulla,220.0,5
+2026-11-27,Kekulu (White),Rs./kg,Retail,Narahenpita,210.0,5
+2026-11-27,Kekulu (Red),Rs./kg,Wholesale,Pettah,178.0,5
+2026-11-27,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,188.0,5
+2026-11-27,Kekulu (Red),Rs./kg,Retail,Pettah,197.0,5
+2026-11-27,Kekulu (Red),Rs./kg,Retail,Dambulla,220.0,5
+2026-11-27,Kekulu (Red),Rs./kg,Retail,Narahenpita,190.0,5
+2026-11-27,Kelawalla,Rs./kg,Wholesale,Peliyagoda,1500.0,4
+2026-11-27,Kelawalla,Rs./kg,Wholesale,Negombo,1200.0,4
+2026-11-27,Kelawalla,Rs./kg,Retail,Negombo,1880.0,4
+2026-11-27,Thalapath,Rs./kg,Wholesale,Negombo,1700.0,4
+2026-11-27,Thalapath,Rs./kg,Retail,Negombo,2400.0,4
+2026-11-27,Thalapath,Rs./kg,Retail,Narahenpita,2600.0,4
+2026-11-27,Balaya,Rs./kg,Wholesale,Peliyagoda,900.0,4
+2026-11-27,Balaya,Rs./kg,Retail,Narahenpita,1180.0,4
+2026-11-27,Paraw,Rs./kg,Retail,Narahenpita,1300.0,4
+2026-11-27,Salaya,Rs./kg,Wholesale,Peliyagoda,450.0,4
+2026-11-27,Salaya,Rs./kg,Wholesale,Negombo,400.0,4
+2026-11-27,Salaya,Rs./kg,Retail,Negombo,580.0,4
+2026-11-27,Salaya,Rs./kg,Retail,Narahenpita,560.0,4
+2026-11-27,Hurulla,Rs./kg,Wholesale,Peliyagoda,1000.0,4
+2026-11-27,Hurulla,Rs./kg,Wholesale,Negombo,900.0,4
+2026-11-27,Hurulla,Rs./kg,Retail,Negombo,1180.0,4
+2026-11-27,Hurulla,Rs./kg,Retail,Narahenpita,1380.0,4
+2026-11-27,Linna,Rs./kg,Wholesale,Peliyagoda,800.0,4
+2026-11-27,Linna,Rs./kg,Wholesale,Negombo,800.0,4
+2026-11-27,Linna,Rs./kg,Retail,Negombo,980.0,4
+2026-11-27,Linna,Rs./kg,Retail,Narahenpita,1060.0,4
+2026-11-30,Beans,Rs./kg,Wholesale,Pettah,400.0,5
+2026-11-30,Beans,Rs./kg,Wholesale,Dambulla,400.0,5
+2026-11-30,Beans,Rs./kg,Retail,Pettah,500.0,5
+2026-11-30,Beans,Rs./kg,Retail,Dambulla,430.0,5
+2026-11-30,Beans,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-30,Carrot,Rs./kg,Wholesale,Pettah,700.0,5
+2026-11-30,Carrot,Rs./kg,Wholesale,Dambulla,550.0,5
+2026-11-30,Carrot,Rs./kg,Retail,Pettah,800.0,5
+2026-11-30,Carrot,Rs./kg,Retail,Dambulla,580.0,5
+2026-11-30,Carrot,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-30,Cabbage,Rs./kg,Wholesale,Pettah,400.0,5
+2026-11-30,Cabbage,Rs./kg,Wholesale,Dambulla,330.0,5
+2026-11-30,Cabbage,Rs./kg,Retail,Pettah,500.0,5
+2026-11-30,Cabbage,Rs./kg,Retail,Dambulla,360.0,5
+2026-11-30,Cabbage,Rs./kg,Retail,Narahenpita,600.0,5
+2026-11-30,Tomato,Rs./kg,Wholesale,Pettah,600.0,5
+2026-11-30,Tomato,Rs./kg,Wholesale,Dambulla,600.0,5
+2026-11-30,Tomato,Rs./kg,Retail,Pettah,700.0,5
+2026-11-30,Tomato,Rs./kg,Retail,Dambulla,630.0,5
+2026-11-30,Tomato,Rs./kg,Retail,Narahenpita,700.0,5
+2026-11-30,Brinjal,Rs./kg,Wholesale,Pettah,250.0,5
+2026-11-30,Brinjal,Rs./kg,Wholesale,Dambulla,300.0,5
+2026-11-30,Brinjal,Rs./kg,Retail,Pettah,300.0,5
+2026-11-30,Brinjal,Rs./kg,Retail,Dambulla,330.0,5
+2026-11-30,Brinjal,Rs./kg,Retail,Narahenpita,560.0,5
+2026-11-30,Pumpkin,Rs./kg,Wholesale,Pettah,130.0,5
+2026-11-30,Pumpkin,Rs./kg,Wholesale,Dambulla,95.0,5
+2026-11-30,Pumpkin,Rs./kg,Retail,Pettah,180.0,5
+2026-11-30,Pumpkin,Rs./kg,Retail,Dambulla,125.0,5
+2026-11-30,Pumpkin,Rs./kg,Retail,Narahenpita,320.0,5
+2026-11-30,Snake gourd,Rs./kg,Wholesale,Pettah,300.0,5
+2026-11-30,Snake gourd,Rs./kg,Wholesale,Dambulla,310.0,5
+2026-11-30,Snake gourd,Rs./kg,Retail,Pettah,350.0,5
+2026-11-30,Snake gourd,Rs./kg,Retail,Dambulla,340.0,5
+2026-11-30,Snake gourd,Rs./kg,Retail,Narahenpita,560.0,5
+2026-11-30,Green Chilli,Rs./kg,Wholesale,Pettah,600.0,5
+2026-11-30,Green Chilli,Rs./kg,Wholesale,Dambulla,550.0,5
+2026-11-30,Green Chilli,Rs./kg,Retail,Pettah,650.0,5
+2026-11-30,Green Chilli,Rs./kg,Retail,Dambulla,580.0,5
+2026-11-30,Green Chilli,Rs./kg,Retail,Narahenpita,900.0,5
+2026-11-30,Lime,Rs./kg,Wholesale,Pettah,1000.0,5
+2026-11-30,Lime,Rs./kg,Wholesale,Dambulla,825.0,5
+2026-11-30,Lime,Rs./kg,Retail,Pettah,1200.0,5
+2026-11-30,Lime,Rs./kg,Retail,Dambulla,855.0,5
+2026-11-30,Lime,Rs./kg,Retail,Narahenpita,1600.0,5
+2026-11-30,Red Onion (Local),Rs./kg,Wholesale,Pettah,575.0,5
+2026-11-30,Red Onion (Local),Rs./kg,Wholesale,Dambulla,590.0,5
+2026-11-30,Red Onion (Local),Rs./kg,Retail,Pettah,800.0,5
+2026-11-30,Red Onion (Local),Rs./kg,Retail,Dambulla,610.0,5
+2026-11-30,Red Onion (Local),Rs./kg,Retail,Narahenpita,1000.0,5
+2026-11-30,Red Onion (Imp),Rs./kg,Wholesale,Pettah,638.0,5
+2026-11-30,Red Onion (Imp),Rs./kg,Wholesale,Dambulla,645.0,5
+2026-11-30,Red Onion (Imp),Rs./kg,Retail,Pettah,700.0,5
+2026-11-30,Red Onion (Imp),Rs./kg,Retail,Dambulla,665.0,5
+2026-11-30,Big Onion (Local),Rs./kg,Wholesale,Dambulla,310.0,5
+2026-11-30,Big Onion (Local),Rs./kg,Retail,Dambulla,330.0,5
+2026-11-30,Big Onion (Local),Rs./kg,Retail,Narahenpita,400.0,5
+2026-11-30,Big Onion (Imp),Rs./kg,Wholesale,Pettah,264.0,5
+2026-11-30,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,290.0,5
+2026-11-30,Big Onion (Imp),Rs./kg,Retail,Pettah,302.0,5
+2026-11-30,Big Onion (Imp),Rs./kg,Retail,Dambulla,310.0,5
+2026-11-30,Big Onion (Imp),Rs./kg,Retail,Narahenpita,380.0,5
+2026-11-30,Potato (Local),Rs./kg,Wholesale,Pettah,346.0,5
+2026-11-30,Potato (Local),Rs./kg,Wholesale,Dambulla,325.0,5
+2026-11-30,Potato (Local),Rs./kg,Retail,Pettah,346.0,5
+2026-11-30,Potato (Local),Rs./kg,Retail,Dambulla,345.0,5
+2026-11-30,Potato (Local),Rs./kg,Retail,Narahenpita,350.0,5
+2026-11-30,Potato (Imp),Rs./kg,Wholesale,Pettah,177.0,5
+2026-11-30,Potato (Imp),Rs./kg,Wholesale,Dambulla,140.0,5
+2026-11-30,Potato (Imp),Rs./kg,Retail,Pettah,202.0,5
+2026-11-30,Potato (Imp),Rs./kg,Retail,Dambulla,160.0,5
+2026-11-30,Potato (Imp),Rs./kg,Retail,Narahenpita,240.0,5
+2026-11-30,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,2460.0,5
+2026-11-30,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,2175.0,5
+2026-11-30,Dried Chilli (Imp),Rs./kg,Retail,Pettah,2460.0,5
+2026-11-30,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,2205.0,5
+2026-11-30,Dried Chilli (Imp),Rs./kg,Retail,Narahenpita,2400.0,5
+2026-11-30,Coconut (Avg.),Rs./Nut,Wholesale,Pettah,165.0,5
+2026-11-30,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,130.0,5
+2026-11-30,Coconut (Avg.),Rs./Nut,Retail,Pettah,175.0,5
+2026-11-30,Coconut (Avg.),Rs./Nut,Retail,Dambulla,135.0,5
+2026-11-30,Coconut (Avg.),Rs./Nut,Retail,Narahenpita,200.0,5
+2026-11-30,Coconut oil,Rs./Ltr,Wholesale,Pettah,843.0,3
+2026-11-30,Coconut oil,Rs./Ltr,Retail,Pettah,878.0,3
+2026-11-30,Coconut oil,Rs./Ltr,Retail,Narahenpita,852.0,3
+2026-11-30,Red Dhal,Rs./kg,Wholesale,Pettah,245.0,3
+2026-11-30,Red Dhal,Rs./kg,Retail,Pettah,258.0,3
+2026-11-30,Red Dhal,Rs./kg,Retail,Narahenpita,270.0,3
+2026-11-30,Sugar (White),Rs./kg,Wholesale,Pettah,244.0,3
+2026-11-30,Sugar (White),Rs./kg,Retail,Pettah,258.0,3
+2026-11-30,Sugar (White),Rs./kg,Retail,Narahenpita,260.0,3
+2026-11-30,Egg (White),Rs./Each,Wholesale,Pettah,42.0,3
+2026-11-30,Egg (White),Rs./Each,Retail,Pettah,43.0,3
+2026-11-30,Egg (White),Rs./Each,Retail,Narahenpita,44.0,3
+2026-11-30,Katta (Imp),Rs./kg,Wholesale,Pettah,1870.0,3
+2026-11-30,Katta (Imp),Rs./kg,Retail,Pettah,2500.0,3
+2026-11-30,Sprat (Imp),Rs./kg,Wholesale,Pettah,1025.0,3
+2026-11-30,Sprat (Imp),Rs./kg,Retail,Pettah,1238.0,3
+2026-11-30,Sprat (Imp),Rs./kg,Retail,Narahenpita,1800.0,3
+2026-11-30,Banana (Sour),Rs./kg,Wholesale,Pettah,150.0,5
+2026-11-30,Banana (Sour),Rs./kg,Wholesale,Dambulla,115.0,5
+2026-11-30,Banana (Sour),Rs./kg,Retail,Pettah,200.0,5
+2026-11-30,Banana (Sour),Rs./kg,Retail,Dambulla,145.0,5
+2026-11-30,Banana (Sour),Rs./kg,Retail,Narahenpita,260.0,5
+2026-11-30,Papaw,Rs./kg,Wholesale,Pettah,100.0,5
+2026-11-30,Papaw,Rs./kg,Wholesale,Dambulla,115.0,5
+2026-11-30,Papaw,Rs./kg,Retail,Pettah,150.0,5
+2026-11-30,Papaw,Rs./kg,Retail,Dambulla,145.0,5
+2026-11-30,Papaw,Rs./kg,Retail,Narahenpita,280.0,5
+2026-11-30,Pineapple,Rs./kg,Wholesale,Dambulla,190.0,5
+2026-11-30,Pineapple,Rs./kg,Retail,Pettah,275.0,5
+2026-11-30,Pineapple,Rs./kg,Retail,Dambulla,220.0,5
+2026-11-30,Pineapple,Rs./kg,Retail,Narahenpita,380.0,5
+2026-11-30,Apple (Imp),Rs./Each,Retail,Pettah,200.0,2
+2026-11-30,Apple (Imp),Rs./Each,Retail,Narahenpita,290.0,2
+2026-11-30,Orange (Imp),Rs./Each,Retail,Pettah,225.0,2
+2026-11-30,Orange (Imp),Rs./Each,Retail,Narahenpita,290.0,2
+2026-11-30,Samba,Rs./kg,Wholesale,Pettah,230.0,5
+2026-11-30,Samba,Rs./kg,Wholesale,Marandagahamula,218.0,5
+2026-11-30,Samba,Rs./kg,Retail,Pettah,240.0,5
+2026-11-30,Samba,Rs./kg,Retail,Dambulla,240.0,5
+2026-11-30,Samba,Rs./kg,Retail,Narahenpita,240.0,5
+2026-11-30,Nadu,Rs./kg,Wholesale,Pettah,198.0,5
+2026-11-30,Nadu,Rs./kg,Wholesale,Marandagahamula,193.0,5
+2026-11-30,Nadu,Rs./kg,Retail,Pettah,222.0,5
+2026-11-30,Nadu,Rs./kg,Retail,Dambulla,235.0,5
+2026-11-30,Nadu,Rs./kg,Retail,Narahenpita,230.0,5
+2026-11-30,Kekulu (White),Rs./kg,Wholesale,Pettah,181.0,5
+2026-11-30,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,184.0,5
+2026-11-30,Kekulu (White),Rs./kg,Retail,Pettah,194.0,5
+2026-11-30,Kekulu (White),Rs./kg,Retail,Dambulla,220.0,5
+2026-11-30,Kekulu (White),Rs./kg,Retail,Narahenpita,220.0,5
+2026-11-30,Kekulu (Red),Rs./kg,Wholesale,Pettah,178.0,5
+2026-11-30,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,190.0,5
+2026-11-30,Kekulu (Red),Rs./kg,Retail,Pettah,197.0,5
+2026-11-30,Kekulu (Red),Rs./kg,Retail,Dambulla,220.0,5
+2026-11-30,Kekulu (Red),Rs./kg,Retail,Narahenpita,190.0,5
+2026-11-30,Kelawalla,Rs./kg,Wholesale,Peliyagoda,1500.0,4
+2026-11-30,Kelawalla,Rs./kg,Wholesale,Negombo,1200.0,4
+2026-11-30,Kelawalla,Rs./kg,Retail,Negombo,1980.0,4
+2026-11-30,Thalapath,Rs./kg,Wholesale,Negombo,1650.0,4
+2026-11-30,Thalapath,Rs./kg,Retail,Negombo,2400.0,4
+2026-11-30,Thalapath,Rs./kg,Retail,Narahenpita,2600.0,4
+2026-11-30,Balaya,Rs./kg,Wholesale,Peliyagoda,900.0,4
+2026-11-30,Balaya,Rs./kg,Wholesale,Negombo,1050.0,4
+2026-11-30,Balaya,Rs./kg,Retail,Negombo,1380.0,4
+2026-11-30,Balaya,Rs./kg,Retail,Narahenpita,1200.0,4
+2026-11-30,Paraw,Rs./kg,Wholesale,Peliyagoda,1300.0,4
+2026-11-30,Paraw,Rs./kg,Retail,Narahenpita,1700.0,4
+2026-11-30,Salaya,Rs./kg,Wholesale,Peliyagoda,450.0,4
+2026-11-30,Salaya,Rs./kg,Wholesale,Negombo,500.0,4
+2026-11-30,Salaya,Rs./kg,Retail,Negombo,680.0,4
+2026-11-30,Salaya,Rs./kg,Retail,Narahenpita,600.0,4
+2026-11-30,Hurulla,Rs./kg,Wholesale,Peliyagoda,1200.0,4
+2026-11-30,Hurulla,Rs./kg,Retail,Narahenpita,1480.0,4
+2026-11-30,Linna,Rs./kg,Wholesale,Peliyagoda,850.0,4
+2026-11-30,Linna,Rs./kg,Wholesale,Negombo,800.0,4
+2026-11-30,Linna,Rs./kg,Retail,Negombo,1100.0,4
+2026-11-30,Linna,Rs./kg,Retail,Narahenpita,1040.0,4

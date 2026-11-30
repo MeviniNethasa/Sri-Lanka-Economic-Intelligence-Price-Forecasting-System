@@ -1,6 +1,6 @@
 file,rows,cols,start,end
 analysis_panel_monthly.csv,274,62,2004-01-01,2026-10-01
-cbsl_daily_prices.csv,125853,7,2023-01-02,2026-11-25
+cbsl_daily_prices.csv,126330,7,2023-01-02,2026-11-30
 cbsl_prices_monthly.csv,7687,7,2023-01-01,2026-11-01
 commodity_prices_continuous_monthly.csv,1531,4,2006-07-01,2026-11-01
 commodity_prices_market_monthly.csv,34067,12,2004-01-01,2025-09-01
