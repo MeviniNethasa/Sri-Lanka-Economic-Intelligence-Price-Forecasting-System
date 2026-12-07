@@ -1,5 +1,5 @@
 file,rows,cols,start,end
-analysis_panel_monthly.csv,274,62,2004-01-01,2026-10-01
+analysis_panel_monthly.csv,275,62,2004-01-01,2026-11-01
 cbsl_daily_prices.csv,126330,7,2023-01-02,2026-11-30
 cbsl_prices_monthly.csv,7687,7,2023-01-01,2026-11-01
 commodity_prices_continuous_monthly.csv,1531,4,2006-07-01,2026-11-01
@@ -9,6 +9,6 @@ cpi_reconciliation.csv,23,10,2023-12-01,2025-10-01
 fuel_prices_monthly.csv,195,5,2015-09-01,2026-11-01
 fuel_revision_check.csv,6,6,2026-03-01,2026-04-01
 macro_annual.csv,36,23,1990,2025
-macro_monthly.csv,322,40,2000-01-01,2026-10-01
+macro_monthly.csv,323,40,2000-01-01,2026-11-01
 wfp_cbsl_agreement.csv,23,14,,
 wfp_cbsl_overlap_monthly.csv,1081,7,2023-01-01,2026-11-01

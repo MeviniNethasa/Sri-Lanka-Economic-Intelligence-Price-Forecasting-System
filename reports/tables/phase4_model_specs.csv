@@ -1,6 +1,6 @@
 series,group,n_origins,first_origin,last_origin,note,sarima_order,sarima_seasonal,sarimax_order,sarimax_seasonal,sarimax_exog
 CPI (cleaned),long,199,2010-01,2026-07,"drivers: FX (0.27→0.58 pass-through), world food (0.29)","(1, 1, 0)","(0, 0, 0, 12)","(1, 1, 0)","(0, 0, 0, 12)","['lkr_per_usd', 'world_food_index']"
-LKR/USD,long,201,2010-01,2026-09,macro driver; no external drivers,"(1, 1, 0)","(0, 0, 0, 0)",,,
+LKR/USD,long,202,2010-01,2026-10,macro driver; no external drivers,"(1, 1, 0)","(0, 0, 0, 0)",,,
 Rice (white),long,174,2011-06,2026-10,"gap 2022-07..2023-05 kept missing; Phase 3: no FX/world pass-through, so no SARIMAX","(1, 1, 0)","(0, 0, 0, 12)",,,
 Wheat flour,long,138,2010-12,2022-05,ends 2022-06: backtest/stress test only,"(1, 1, 0)","(0, 0, 0, 12)","(0, 1, 0)","(0, 0, 0, 12)","['lkr_per_usd', 'world_wheat_usd']"
 Coconut,recent,29,2024-06,2026-10,domestic crop; no validated driver,"(0, 1, 1)","(0, 0, 0, 12)",,,

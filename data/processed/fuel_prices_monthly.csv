@@ -57,6 +57,7 @@ date,product,price_lkr,source,flag
 2026-09-01,auto_diesel,392.0,cpc_revision,
 2026-10-01,auto_diesel,392.0,cpc_revision,
 2026-11-01,auto_diesel,397.0,cpc_revision,
+2026-12-01,auto_diesel,397.0,cpc_revision,
 2023-01-01,kerosene,358.32,dcs_ccpi,
 2023-03-01,kerosene,317.5,dcs_ccpi,
 2023-04-01,kerosene,296.07,dcs_ccpi,
@@ -91,6 +92,7 @@ date,product,price_lkr,source,flag
 2026-09-01,kerosene,255.0,cpc_revision,possible_missing_revision
 2026-10-01,kerosene,255.0,cpc_revision,possible_missing_revision
 2026-11-01,kerosene,285.0,cpc_revision,
+2026-12-01,kerosene,285.0,cpc_revision,
 2023-01-01,lpg_12_5kg,4659.54,dcs_ccpi,
 2023-03-01,lpg_12_5kg,4877.25,dcs_ccpi,
 2023-04-01,lpg_12_5kg,4146.94,dcs_ccpi,
@@ -176,6 +178,7 @@ date,product,price_lkr,source,flag
 2026-09-01,petrol_92,398.0,cpc_revision,possible_missing_revision
 2026-10-01,petrol_92,398.0,cpc_revision,possible_missing_revision
 2026-11-01,petrol_92,424.0,cpc_revision,
+2026-12-01,petrol_92,424.0,cpc_revision,
 2026-03-01,petrol_95,358.55,cpc_revision,possible_missing_revision
 2026-04-01,petrol_95,365.0,cpc_revision,possible_missing_revision
 2026-05-01,petrol_95,365.0,cpc_revision,possible_missing_revision
@@ -185,6 +188,7 @@ date,product,price_lkr,source,flag
 2026-09-01,petrol_95,365.0,cpc_revision,possible_missing_revision
 2026-10-01,petrol_95,365.0,cpc_revision,possible_missing_revision
 2026-11-01,petrol_95,490.0,cpc_revision,
+2026-12-01,petrol_95,490.0,cpc_revision,
 2026-03-01,super_diesel,384.94,cpc_revision,possible_missing_revision
 2026-04-01,super_diesel,443.0,cpc_revision,possible_missing_revision
 2026-05-01,super_diesel,443.0,cpc_revision,possible_missing_revision
@@ -194,3 +198,4 @@ date,product,price_lkr,source,flag
 2026-09-01,super_diesel,443.0,cpc_revision,possible_missing_revision
 2026-10-01,super_diesel,443.0,cpc_revision,possible_missing_revision
 2026-11-01,super_diesel,543.0,cpc_revision,
+2026-12-01,super_diesel,543.0,cpc_revision,

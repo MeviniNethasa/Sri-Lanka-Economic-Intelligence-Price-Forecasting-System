@@ -47,7 +47,7 @@ crisis_2022,2022 economic crisis,economic_shock,Tomatoes,2021-08..2023-07,13,Fal
 crisis_2022,2022 economic crisis,economic_shock,Potatoes (local),2021-08..2023-07,13,True,False,False,False,7.3061,2023-05,detect,detected
 crisis_2022,2022 economic crisis,economic_shock,Diesel,2021-08..2023-07,5,True,False,False,True,9.7017,2023-04,detect,detected
 crisis_2022,2022 economic crisis,economic_shock,Petrol 92,2021-08..2023-07,5,True,False,False,True,7.1892,2023-04,detect,detected
-crisis_2022,2022 economic crisis,economic_shock,Kerosene,2021-08..2023-07,5,False,False,False,False,1.5013,2023-04,detect,missed
+crisis_2022,2022 economic crisis,economic_shock,Kerosene,2021-08..2023-07,5,False,False,False,False,1.8741,2023-04,detect,missed
 crisis_2022,2022 economic crisis,economic_shock,LPG 12.5 kg,2021-08..2023-07,5,False,False,False,False,3.3915,2023-04,detect,missed
 lkr_float,LKR float and collapse,policy,CPI (cleaned),2022-02..2022-06,5,True,True,True,False,14.7412,2022-06,detect,detected
 lkr_float,LKR float and collapse,policy,LKR/USD,2022-02..2022-06,5,False,True,True,True,0.0729,2022-06,detect,detected
@@ -78,7 +78,7 @@ fuel_2026,2026 global oil shock and fuel hikes,economic_shock,LKR/USD,2026-02..2
 fuel_2026,2026 global oil shock and fuel hikes,economic_shock,Brent (USD/bbl),2026-02..2026-07,6,True,True,True,False,5.2667,2026-07,detect,detected
 fuel_2026,2026 global oil shock and fuel hikes,economic_shock,Diesel,2026-02..2026-07,5,True,False,False,True,13.2317,2026-04,detect,detected
 fuel_2026,2026 global oil shock and fuel hikes,economic_shock,Petrol 92,2026-02..2026-07,2,True,False,False,False,13.0095,2026-04,detect,detected
-fuel_2026,2026 global oil shock and fuel hikes,economic_shock,Kerosene,2026-02..2026-07,2,True,False,False,False,4.6263,2026-04,detect,detected
+fuel_2026,2026 global oil shock and fuel hikes,economic_shock,Kerosene,2026-02..2026-07,2,True,False,False,False,5.5867,2026-04,detect,detected
 fuel_2026,2026 global oil shock and fuel hikes,economic_shock,LPG 12.5 kg,2026-02..2026-07,2,False,False,False,False,2.9177,2026-04,detect,missed
 veg_nov_2026,Oct–Nov 2026 vegetable spike,seasonal,Beans,2026-09..2026-12,3,False,False,True,False,0.8171,2026-09,check,not_flagged
 veg_nov_2026,Oct–Nov 2026 vegetable spike,seasonal,Cabbage,2026-09..2026-12,3,True,False,True,False,8.8665,2026-11,check,flagged

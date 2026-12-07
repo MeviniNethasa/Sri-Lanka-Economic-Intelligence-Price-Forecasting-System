@@ -4,7 +4,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2023-04-01,Diesel,fuel,333.57,,-19.4034,-6.1256,,-9.7017,jump,True,False,,False,1,False,0.3125,economic_shock,crisis_2022
 2023-09-01,Diesel,fuel,332.25,,8.0442,4.7751,,4.0221,jump,True,False,,False,1,False,0.0,unexplained,
 2026-04-01,Diesel,fuel,382.0,,26.4634,2.5025,,13.2317,jump,True,False,,True,2,False,0.3529,economic_shock,fuel_2026
-2026-04-01,Kerosene,fuel,255.0,,18.7559,,,4.6263,jump,True,False,,False,1,True,0.3529,economic_shock,fuel_2026
+2026-04-01,Kerosene,fuel,255.0,,18.7559,,,5.5867,jump,True,False,,False,1,True,0.3529,economic_shock,fuel_2026
 2017-08-01,Petrol 92,fuel,95.0,,-20.8297,20.8297,,-10.4149,jump,True,False,,False,1,False,0.0,data_artifact,wfp_fuel_swap_2017_08
 2017-09-01,Petrol 92,fuel,117.0,,20.8297,0.0,,10.4149,jump,True,False,,False,1,False,0.0,data_artifact,wfp_fuel_swap_2017_08
 2023-04-01,Petrol 92,fuel,346.43,,-14.3784,-3.4297,,-7.1892,jump,True,False,,False,1,False,0.3125,economic_shock,crisis_2022
@@ -157,7 +157,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-08-01,Lentils,staple,257.13,cbsl_scaled,0.1635,2.3788,,-16.5621,rolling_median,True,False,0.1051,False,1,False,0.0,unexplained,
 2026-09-01,Lentils,staple,263.32,cbsl_scaled,2.3788,2.3866,,-3.5234,rolling_median,True,False,0.0455,False,1,True,0.0,unexplained,
 2026-10-01,Lentils,staple,269.68,cbsl_scaled,2.3866,0.1741,,9.5464,rolling_median,True,False,0.071,False,1,True,0.3077,economic_shock,broad: 31% of series flagged
-2026-11-01,Lentils,staple,270.15,cbsl_scaled,0.1741,,,5.4697,rolling_median,True,False,0.0455,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2026-11-01,Lentils,staple,270.15,cbsl_scaled,0.1741,,,5.4697,rolling_median,True,False,0.0455,False,1,True,0.3571,economic_shock,broad: 36% of series flagged
 2020-01-01,Onions (imported),staple,118.9,wfp,,20.1137,,-4.761,rolling_median,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Onions (imported),staple,145.39,wfp,20.1137,7.3253,,5.6171,rolling_median,True,False,,False,1,True,0.5385,economic_shock,covid
 2020-03-01,Onions (imported),staple,156.44,wfp,7.3253,,,9.3501,rolling_median,True,False,,False,1,True,0.3077,economic_shock,covid
@@ -176,7 +176,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2024-04-01,Onions (imported),staple,606.0,wfp,12.3455,-87.349,2.1197,14.8885,rolling_median,True,False,0.8603,False,1,False,0.0,unexplained,same-direction move in CBSL
 2024-11-01,Onions (imported),staple,343.08,wfp,17.7924,-15.3024,15.5682,8.4066,rolling_median,True,False,0.2868,True,2,False,0.0,unexplained,same-direction move in CBSL
 2025-12-01,Onions (imported),staple,232.05,cbsl_scaled,20.3039,-12.0145,,4.6351,rolling_median,True,False,0.7992,False,1,False,0.0,unexplained,
-2026-11-01,Onions (imported),staple,348.61,cbsl_scaled,10.8805,,,3.6176,rolling_median,True,False,0.4318,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2026-11-01,Onions (imported),staple,348.61,cbsl_scaled,10.8805,,,3.6176,rolling_median,True,False,0.4318,False,1,True,0.3571,economic_shock,broad: 36% of series flagged
 2007-07-01,Rice (white),staple,36.36,wfp,1.6639,2.0148,,-8.6755,stl,True,False,,False,1,False,0.0,unexplained,
 2007-08-01,Rice (white),staple,37.1,wfp,2.0148,1.4185,,-7.6538,stl,True,False,,False,1,False,0.0,unexplained,
 2007-09-01,Rice (white),staple,37.63,wfp,1.4185,0.6622,,-7.7153,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
@@ -225,7 +225,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-06-01,Sugar (CBSL),staple,231.119,,3.1783,-3.7802,,3.6457,rolling_median,True,False,0.392,False,1,False,0.0,unexplained,
 2026-07-01,Sugar (CBSL),staple,222.5455,,-3.7802,3.5234,,-9.2545,rolling_median,True,False,0.3011,False,1,False,0.2857,economic_shock,broad: 29% of series flagged
 2026-09-01,Sugar (CBSL),staple,241.3864,,4.6034,0.2821,,5.7084,rolling_median,True,False,0.3778,False,1,True,0.0,unexplained,
-2026-11-01,Sugar (CBSL),staple,255.0526,,5.225,,,14.0946,rolling_median,True,False,0.3949,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
+2026-11-01,Sugar (CBSL),staple,255.0526,,5.225,,,14.0946,rolling_median,True,False,0.3949,False,1,True,0.3571,economic_shock,broad: 36% of series flagged
 2004-11-01,Wheat flour,staple,39.6,,34.1282,54.0679,,30.2266,rolling_median,True,False,,False,1,False,0.0,unexplained,
 2004-12-01,Wheat flour,staple,68.0,,54.0679,-66.0168,,72.9384,rolling_median,True,False,,False,1,False,0.0,possible_data_artifact,isolated spike +54 then -66 (100×log) in a normally smooth series
 2005-01-01,Wheat flour,staple,35.14,,-66.0168,-18.2777,,6.9216,rolling_median,True,False,,True,2,False,0.0,unexplained,
@@ -258,7 +258,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2023-03-01,Cabbage,vegetable,160.74,wfp,120.8587,50.7985,14.7992,-4.7352,stl,True,False,,True,2,False,0.4375,possible_data_artifact,CBSL moved +15 vs +121 (100×log)
 2025-05-01,Cabbage,vegetable,524.5,wfp,22.2191,-8.0898,31.7371,3.5177,stl,True,False,0.5738,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
 2026-10-01,Cabbage,vegetable,529.13,cbsl_scaled,38.3243,44.2014,,6.7605,stl,True,False,0.8523,False,1,True,0.3077,seasonal_or_unverified,veg_nov_2026
-2026-11-01,Cabbage,vegetable,823.24,cbsl_scaled,44.2014,,,8.8665,stl,True,False,0.9517,False,1,True,0.3846,seasonal_or_unverified,veg_nov_2026
+2026-11-01,Cabbage,vegetable,823.24,cbsl_scaled,44.2014,,,8.8665,stl,True,False,0.9517,False,1,True,0.3571,seasonal_or_unverified,veg_nov_2026
 2020-01-01,Carrots,vegetable,397.52,wfp,,-36.8074,,9.6901,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Carrots,vegetable,275.11,wfp,-36.8074,-46.1685,,8.4935,stl,True,False,,False,1,True,0.5385,economic_shock,covid
 2023-02-01,Carrots,vegetable,97.0,wfp,-120.1392,74.0119,-23.306,-11.4629,stl,True,False,,False,1,False,0.4167,possible_data_artifact,CBSL moved -23 vs -120 (100×log)
@@ -268,7 +268,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2025-05-01,Carrots,vegetable,942.5,wfp,49.6325,-37.4645,45.8338,6.6812,stl,True,False,0.9221,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
 2026-02-01,Carrots,vegetable,388.5,cbsl_scaled,-25.2275,6.9209,,-7.2399,stl,True,False,0.6761,False,1,False,0.3077,economic_shock,ditwah
 2026-10-01,Carrots,vegetable,386.67,cbsl_scaled,15.9085,66.6334,,5.9662,stl,True,False,0.3494,False,1,True,0.3077,seasonal_or_unverified,veg_nov_2026
-2026-11-01,Carrots,vegetable,752.88,cbsl_scaled,66.6334,,,9.0938,stl,True,False,0.9403,False,1,True,0.3846,seasonal_or_unverified,veg_nov_2026
+2026-11-01,Carrots,vegetable,752.88,cbsl_scaled,66.6334,,,9.0938,stl,True,False,0.9403,False,1,True,0.3571,seasonal_or_unverified,veg_nov_2026
 2020-01-01,Potatoes (local),vegetable,181.94,wfp,,-1.2722,,8.7831,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Potatoes (local),vegetable,179.64,wfp,-1.2722,-20.1679,,7.6565,stl,True,False,,False,1,True,0.5385,economic_shock,covid
 2020-05-01,Potatoes (local),vegetable,63.75,wfp,-59.4301,105.2,,-16.5477,stl,True,False,,False,1,False,0.3636,economic_shock,covid

@@ -20,27 +20,27 @@ CPI (cleaned),sarima,2026-08-01,6,2027-02-01,220.2422,204.1399,237.6146,196.098,
 CPI (cleaned),sarimax,2026-08-01,1,2026-09-01,209.1327,205.5737,212.7533,203.7143,214.6952,naive,False
 CPI (cleaned),sarimax,2026-08-01,2,2026-10-01,209.3889,202.776,216.2175,199.3602,219.9221,naive,False
 CPI (cleaned),sarimax,2026-08-01,3,2026-11-01,209.4662,200.0592,219.3155,195.2516,224.7155,naive,False
-CPI (cleaned),sarimax,2026-08-01,4,2026-12-01,209.5251,197.6167,222.1512,191.5892,229.1402,naive,False
-CPI (cleaned),sarimax,2026-08-01,5,2027-01-01,209.5593,195.4185,224.7234,188.3233,233.1901,naive,False
-CPI (cleaned),sarimax,2026-08-01,6,2027-02-01,209.5792,193.4358,227.0698,185.3997,236.9121,naive,False
-LKR/USD,naive,2026-10-01,1,2026-11-01,331.4029,,,,,naive,True
-LKR/USD,naive,2026-10-01,2,2026-12-01,331.4029,,,,,naive,True
-LKR/USD,naive,2026-10-01,3,2027-01-01,331.4029,,,,,naive,True
-LKR/USD,naive,2026-10-01,4,2027-02-01,331.4029,,,,,naive,True
-LKR/USD,naive,2026-10-01,5,2027-03-01,331.4029,,,,,naive,True
-LKR/USD,naive,2026-10-01,6,2027-04-01,331.4029,,,,,naive,True
-LKR/USD,seasonal_naive,2026-10-01,1,2026-11-01,306.1411,,,,,naive,False
-LKR/USD,seasonal_naive,2026-10-01,2,2026-12-01,309.1045,,,,,naive,False
-LKR/USD,seasonal_naive,2026-10-01,3,2027-01-01,309.4585,,,,,naive,False
-LKR/USD,seasonal_naive,2026-10-01,4,2027-02-01,309.2937,,,,,naive,False
-LKR/USD,seasonal_naive,2026-10-01,5,2027-03-01,311.7786,,,,,naive,False
-LKR/USD,seasonal_naive,2026-10-01,6,2027-04-01,316.2377,,,,,naive,False
-LKR/USD,sarima,2026-10-01,1,2026-11-01,333.6319,325.5101,341.9564,321.291,346.4469,naive,False
-LKR/USD,sarima,2026-10-01,2,2026-12-01,336.0411,321.084,351.695,313.4376,360.2747,naive,False
-LKR/USD,sarima,2026-10-01,3,2027-01-01,338.5634,317.3824,361.1579,306.7117,373.7228,naive,False
-LKR/USD,sarima,2026-10-01,4,2027-02-01,341.1617,314.3974,370.2043,301.09,386.5663,naive,False
-LKR/USD,sarima,2026-10-01,5,2027-03-01,343.8154,312.0266,378.8429,296.4062,398.8076,naive,False
-LKR/USD,sarima,2026-10-01,6,2027-04-01,346.5134,310.1582,387.13,292.4833,410.5243,naive,False
+CPI (cleaned),sarimax,2026-08-01,4,2026-12-01,209.5399,197.6306,222.1669,191.6027,229.1564,naive,False
+CPI (cleaned),sarimax,2026-08-01,5,2027-01-01,209.5741,195.4323,224.7393,188.3366,233.2065,naive,False
+CPI (cleaned),sarimax,2026-08-01,6,2027-02-01,209.594,193.4495,227.0858,185.4128,236.9288,naive,False
+LKR/USD,naive,2026-11-01,1,2026-12-01,332.5227,,,,,naive,True
+LKR/USD,naive,2026-11-01,2,2027-01-01,332.5227,,,,,naive,True
+LKR/USD,naive,2026-11-01,3,2027-02-01,332.5227,,,,,naive,True
+LKR/USD,naive,2026-11-01,4,2027-03-01,332.5227,,,,,naive,True
+LKR/USD,naive,2026-11-01,5,2027-04-01,332.5227,,,,,naive,True
+LKR/USD,naive,2026-11-01,6,2027-05-01,332.5227,,,,,naive,True
+LKR/USD,seasonal_naive,2026-11-01,1,2026-12-01,309.1045,,,,,naive,False
+LKR/USD,seasonal_naive,2026-11-01,2,2027-01-01,309.4585,,,,,naive,False
+LKR/USD,seasonal_naive,2026-11-01,3,2027-02-01,309.2937,,,,,naive,False
+LKR/USD,seasonal_naive,2026-11-01,4,2027-03-01,311.7786,,,,,naive,False
+LKR/USD,seasonal_naive,2026-11-01,5,2027-04-01,316.2377,,,,,naive,False
+LKR/USD,seasonal_naive,2026-11-01,6,2027-05-01,325.67,,,,,naive,False
+LKR/USD,sarima,2026-11-01,1,2026-12-01,334.2966,326.1707,342.6249,321.9494,347.1173,naive,False
+LKR/USD,sarima,2026-11-01,2,2027-01-01,336.446,321.4927,352.0947,313.8479,360.6712,naive,False
+LKR/USD,sarima,2026-11-01,3,2027-02-01,338.8168,317.6504,361.3936,306.9863,373.9478,naive,False
+LKR/USD,sarima,2026-11-01,4,2027-03-01,341.3238,314.5848,370.3357,301.2886,386.6789,naive,False
+LKR/USD,sarima,2026-11-01,5,2027-04-01,343.9197,312.1656,378.9039,296.5606,398.8417,naive,False
+LKR/USD,sarima,2026-11-01,6,2027-05-01,346.5782,310.2664,387.1398,292.6104,410.4995,naive,False
 Rice (white),naive,2026-11-01,1,2026-12-01,242.96,,,,,naive,True
 Rice (white),naive,2026-11-01,2,2027-01-01,242.96,,,,,naive,True
 Rice (white),naive,2026-11-01,3,2027-02-01,242.96,,,,,naive,True
@@ -167,12 +167,12 @@ Onions (imported),sarima,2026-11-01,3,2027-02-01,386.1009,252.9984,589.2286,202.
 Onions (imported),sarima,2026-11-01,4,2027-03-01,398.5941,244.6513,649.403,188.9427,840.8751,naive,False
 Onions (imported),sarima,2026-11-01,5,2027-04-01,406.821,235.7212,702.1147,176.5778,937.283,naive,False
 Onions (imported),sarima,2026-11-01,6,2027-05-01,434.5398,239.0033,790.0511,174.1672,1084.1582,naive,False
-Onions (imported),sarimax,2026-11-01,1,2026-12-01,368.7505,291.3819,466.6621,257.2315,528.6168,naive,False
-Onions (imported),sarimax,2026-11-01,2,2027-01-01,357.0086,246.4332,517.1997,202.5265,629.326,naive,False
-Onions (imported),sarimax,2026-11-01,3,2027-02-01,356.5168,223.1951,569.4759,174.1862,729.7034,naive,False
-Onions (imported),sarimax,2026-11-01,4,2027-03-01,357.1108,206.2639,618.2766,154.2526,826.7486,naive,False
-Onions (imported),sarimax,2026-11-01,5,2027-04-01,350.0456,188.4842,650.0914,135.8171,902.1836,naive,False
-Onions (imported),sarimax,2026-11-01,6,2027-05-01,363.3589,183.7105,718.6832,128.0366,1031.1866,naive,False
+Onions (imported),sarimax,2026-11-01,1,2026-12-01,372.3268,294.208,471.1881,259.7263,533.7437,naive,False
+Onions (imported),sarimax,2026-11-01,2,2027-01-01,360.4711,248.8233,522.2158,204.4907,635.4296,naive,False
+Onions (imported),sarimax,2026-11-01,3,2027-02-01,359.9746,225.3598,574.9991,175.8755,736.7806,naive,False
+Onions (imported),sarimax,2026-11-01,4,2027-03-01,360.5743,208.2644,624.2731,155.7486,834.767,naive,False
+Onions (imported),sarimax,2026-11-01,5,2027-04-01,353.4406,190.3122,656.3965,137.1343,910.9336,naive,False
+Onions (imported),sarimax,2026-11-01,6,2027-05-01,366.883,185.4923,725.6535,129.2784,1041.1877,naive,False
 Lentils,naive,2026-11-01,1,2026-12-01,270.15,,,,,lightgbm,False
 Lentils,naive,2026-11-01,2,2027-01-01,270.15,,,,,lightgbm,False
 Lentils,naive,2026-11-01,3,2027-02-01,270.15,,,,,lightgbm,False
@@ -191,12 +191,12 @@ Lentils,sarima,2026-11-01,3,2027-02-01,265.6326,246.6354,286.0931,237.1351,297.5
 Lentils,sarima,2026-11-01,4,2027-03-01,269.7665,247.7352,293.7571,236.8105,307.309,lightgbm,False
 Lentils,sarima,2026-11-01,5,2027-04-01,275.6823,250.7168,303.1338,238.4296,318.7556,lightgbm,False
 Lentils,sarima,2026-11-01,6,2027-05-01,265.5232,239.3572,294.5497,226.5663,311.1786,lightgbm,False
-Lentils,sarimax,2026-11-01,1,2026-12-01,270.3284,253.988,287.72,245.7417,297.375,lightgbm,False
-Lentils,sarimax,2026-11-01,2,2027-01-01,270.2302,248.2323,294.1775,237.3217,307.7019,lightgbm,False
-Lentils,sarimax,2026-11-01,3,2027-02-01,270.2842,243.562,299.9383,230.5027,316.9314,lightgbm,False
-Lentils,sarimax,2026-11-01,4,2027-03-01,270.2545,239.7991,304.5778,225.0919,324.4784,lightgbm,False
-Lentils,sarimax,2026-11-01,5,2027-04-01,270.2708,236.4733,308.8988,220.3281,331.5344,lightgbm,False
-Lentils,sarimax,2026-11-01,6,2027-05-01,270.2618,233.5252,312.7776,216.1448,337.9283,lightgbm,False
+Lentils,sarimax,2026-11-01,1,2026-12-01,270.497,254.1464,287.8994,245.895,297.5605,lightgbm,False
+Lentils,sarimax,2026-11-01,2,2027-01-01,270.3987,248.3871,294.361,237.4698,307.8938,lightgbm,False
+Lentils,sarimax,2026-11-01,3,2027-02-01,270.4528,243.7139,300.1254,230.6465,317.1291,lightgbm,False
+Lentils,sarimax,2026-11-01,4,2027-03-01,270.423,239.9487,304.7678,225.2323,324.6808,lightgbm,False
+Lentils,sarimax,2026-11-01,5,2027-04-01,270.4394,236.6208,309.0915,220.4655,331.7412,lightgbm,False
+Lentils,sarimax,2026-11-01,6,2027-05-01,270.4304,233.6709,312.9727,216.2796,338.1391,lightgbm,False
 Potatoes (local),naive,2026-11-01,1,2026-12-01,421.69,,,,,seasonal_naive,False
 Potatoes (local),naive,2026-11-01,2,2027-01-01,421.69,,,,,seasonal_naive,False
 Potatoes (local),naive,2026-11-01,3,2027-02-01,421.69,,,,,seasonal_naive,False
@@ -233,81 +233,81 @@ Sugar (CBSL),sarima,2026-11-01,3,2027-02-01,257.3272,236.7981,279.636,226.6022,2
 Sugar (CBSL),sarima,2026-11-01,4,2027-03-01,258.1217,234.4937,284.1304,222.8744,298.9433,sarimax,False
 Sugar (CBSL),sarima,2026-11-01,5,2027-04-01,258.9346,232.5818,288.2734,219.7351,305.1271,sarimax,False
 Sugar (CBSL),sarima,2026-11-01,6,2027-05-01,259.7661,230.9505,292.177,217.0139,310.9407,sarimax,False
-Sugar (CBSL),sarimax,2026-11-01,1,2026-12-01,255.0526,243.7628,266.8654,237.99,273.3386,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,2,2027-01-01,255.0526,239.234,271.9172,231.2612,281.2916,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,3,2027-02-01,255.0526,235.8161,275.8584,226.2274,287.5507,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,4,2027-03-01,255.0526,232.9726,279.2252,222.0688,292.9355,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,5,2027-04-01,255.0526,230.4959,282.2256,218.4685,297.7631,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,6,2027-05-01,255.0526,228.2795,284.9658,215.2638,302.196,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,1,2026-12-01,255.157,243.8625,266.9746,238.0874,273.4504,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,2,2027-01-01,255.157,239.3319,272.0285,231.3559,281.4067,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,3,2027-02-01,255.157,235.9126,275.9712,226.3199,287.6684,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,4,2027-03-01,255.157,233.068,279.3395,222.1597,293.0554,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,5,2027-04-01,255.157,230.5902,282.341,218.5579,297.8849,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,6,2027-05-01,255.157,228.3729,285.0824,215.3519,302.3196,sarimax,True
 CPI (cleaned),lightgbm,2026-08-01,1,2026-09-01,209.3564,,,,,naive,False
 CPI (cleaned),lightgbm,2026-08-01,2,2026-10-01,212.3768,,,,,naive,False
 CPI (cleaned),lightgbm,2026-08-01,3,2026-11-01,214.1342,,,,,naive,False
 CPI (cleaned),lightgbm,2026-08-01,4,2026-12-01,216.8722,,,,,naive,False
 CPI (cleaned),lightgbm,2026-08-01,5,2027-01-01,217.4194,,,,,naive,False
 CPI (cleaned),lightgbm,2026-08-01,6,2027-02-01,219.7419,,,,,naive,False
-LKR/USD,lightgbm,2026-10-01,1,2026-11-01,333.2422,,,,,naive,False
-LKR/USD,lightgbm,2026-10-01,2,2026-12-01,330.8132,,,,,naive,False
-LKR/USD,lightgbm,2026-10-01,3,2027-01-01,328.3479,,,,,naive,False
-LKR/USD,lightgbm,2026-10-01,4,2027-02-01,332.3919,,,,,naive,False
-LKR/USD,lightgbm,2026-10-01,5,2027-03-01,339.1584,,,,,naive,False
-LKR/USD,lightgbm,2026-10-01,6,2027-04-01,339.7534,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,1,2026-12-01,246.047,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,2,2027-01-01,247.9123,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,3,2027-02-01,244.9636,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,4,2027-03-01,239.5016,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,5,2027-04-01,230.7991,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,1,2026-12-01,333.0557,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,2,2027-01-01,331.8422,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,3,2027-02-01,334.6209,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,4,2027-03-01,343.083,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,5,2027-04-01,346.5487,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,6,2027-05-01,347.6962,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,1,2026-12-01,245.4479,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,2,2027-01-01,247.1117,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,3,2027-02-01,244.2143,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,4,2027-03-01,240.4495,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,5,2027-04-01,231.4098,,,,,naive,False
 Rice (white),lightgbm,2026-11-01,6,2027-05-01,228.2216,,,,,naive,False
-Coconut,lightgbm,2026-11-01,1,2026-12-01,144.2037,,,,,naive,False
-Beans,lightgbm,2026-11-01,1,2026-12-01,683.6406,,,,,naive,False
-Carrots,lightgbm,2026-11-01,1,2026-12-01,851.3935,,,,,lightgbm,True
-Tomatoes,lightgbm,2026-11-01,1,2026-12-01,794.7382,,,,,lightgbm,True
-Cabbage,lightgbm,2026-11-01,1,2026-12-01,632.056,,,,,lightgbm,True
-Onions (imported),lightgbm,2026-11-01,1,2026-12-01,389.3969,,,,,naive,False
-Lentils,lightgbm,2026-11-01,1,2026-12-01,273.9949,,,,,lightgbm,True
-Potatoes (local),lightgbm,2026-11-01,1,2026-12-01,452.8258,,,,,seasonal_naive,False
-Sugar (CBSL),lightgbm,2026-11-01,1,2026-12-01,259.8324,,,,,sarimax,False
-Coconut,lightgbm,2026-11-01,2,2027-01-01,141.9071,,,,,naive,False
-Beans,lightgbm,2026-11-01,2,2027-01-01,643.8673,,,,,naive,False
-Carrots,lightgbm,2026-11-01,2,2027-01-01,727.6486,,,,,lightgbm,True
-Tomatoes,lightgbm,2026-11-01,2,2027-01-01,568.5155,,,,,lightgbm,True
-Cabbage,lightgbm,2026-11-01,2,2027-01-01,472.6136,,,,,lightgbm,True
-Onions (imported),lightgbm,2026-11-01,2,2027-01-01,357.9059,,,,,naive,False
-Lentils,lightgbm,2026-11-01,2,2027-01-01,269.5522,,,,,lightgbm,True
-Potatoes (local),lightgbm,2026-11-01,2,2027-01-01,419.5754,,,,,seasonal_naive,False
-Sugar (CBSL),lightgbm,2026-11-01,2,2027-01-01,255.8554,,,,,sarimax,False
-Coconut,lightgbm,2026-11-01,3,2027-02-01,154.679,,,,,naive,False
-Beans,lightgbm,2026-11-01,3,2027-02-01,655.0235,,,,,naive,False
-Carrots,lightgbm,2026-11-01,3,2027-02-01,465.4179,,,,,lightgbm,True
-Tomatoes,lightgbm,2026-11-01,3,2027-02-01,328.8679,,,,,lightgbm,True
-Cabbage,lightgbm,2026-11-01,3,2027-02-01,437.9216,,,,,lightgbm,True
-Onions (imported),lightgbm,2026-11-01,3,2027-02-01,348.2009,,,,,naive,False
-Lentils,lightgbm,2026-11-01,3,2027-02-01,267.2386,,,,,lightgbm,True
-Potatoes (local),lightgbm,2026-11-01,3,2027-02-01,451.327,,,,,seasonal_naive,False
-Sugar (CBSL),lightgbm,2026-11-01,3,2027-02-01,283.7693,,,,,sarimax,False
-Coconut,lightgbm,2026-11-01,4,2027-03-01,149.1378,,,,,naive,False
-Beans,lightgbm,2026-11-01,4,2027-03-01,668.9718,,,,,naive,False
-Carrots,lightgbm,2026-11-01,4,2027-03-01,471.0559,,,,,lightgbm,True
-Tomatoes,lightgbm,2026-11-01,4,2027-03-01,397.1442,,,,,lightgbm,True
-Cabbage,lightgbm,2026-11-01,4,2027-03-01,347.1296,,,,,lightgbm,True
-Onions (imported),lightgbm,2026-11-01,4,2027-03-01,341.764,,,,,naive,False
-Lentils,lightgbm,2026-11-01,4,2027-03-01,270.4395,,,,,lightgbm,True
-Potatoes (local),lightgbm,2026-11-01,4,2027-03-01,444.4765,,,,,seasonal_naive,False
-Sugar (CBSL),lightgbm,2026-11-01,4,2027-03-01,283.1696,,,,,sarimax,False
-Coconut,lightgbm,2026-11-01,5,2027-04-01,160.0546,,,,,naive,False
-Beans,lightgbm,2026-11-01,5,2027-04-01,720.8988,,,,,naive,False
-Carrots,lightgbm,2026-11-01,5,2027-04-01,363.2408,,,,,lightgbm,True
-Tomatoes,lightgbm,2026-11-01,5,2027-04-01,493.6441,,,,,lightgbm,True
-Cabbage,lightgbm,2026-11-01,5,2027-04-01,381.203,,,,,lightgbm,True
-Onions (imported),lightgbm,2026-11-01,5,2027-04-01,314.5467,,,,,naive,False
-Lentils,lightgbm,2026-11-01,5,2027-04-01,259.8558,,,,,lightgbm,True
-Potatoes (local),lightgbm,2026-11-01,5,2027-04-01,400.4118,,,,,seasonal_naive,False
-Sugar (CBSL),lightgbm,2026-11-01,5,2027-04-01,278.2229,,,,,sarimax,False
-Coconut,lightgbm,2026-11-01,6,2027-05-01,166.3654,,,,,naive,False
-Beans,lightgbm,2026-11-01,6,2027-05-01,597.7059,,,,,naive,False
-Carrots,lightgbm,2026-11-01,6,2027-05-01,356.1139,,,,,lightgbm,True
-Tomatoes,lightgbm,2026-11-01,6,2027-05-01,605.412,,,,,lightgbm,True
-Cabbage,lightgbm,2026-11-01,6,2027-05-01,328.7223,,,,,lightgbm,True
-Onions (imported),lightgbm,2026-11-01,6,2027-05-01,287.2358,,,,,naive,False
-Lentils,lightgbm,2026-11-01,6,2027-05-01,261.1047,,,,,lightgbm,True
-Potatoes (local),lightgbm,2026-11-01,6,2027-05-01,396.3595,,,,,seasonal_naive,False
-Sugar (CBSL),lightgbm,2026-11-01,6,2027-05-01,289.647,,,,,sarimax,False
+Coconut,lightgbm,2026-11-01,1,2026-12-01,144.0448,,,,,naive,False
+Beans,lightgbm,2026-11-01,1,2026-12-01,670.0935,,,,,naive,False
+Carrots,lightgbm,2026-11-01,1,2026-12-01,814.8488,,,,,lightgbm,True
+Tomatoes,lightgbm,2026-11-01,1,2026-12-01,770.6738,,,,,lightgbm,True
+Cabbage,lightgbm,2026-11-01,1,2026-12-01,612.8325,,,,,lightgbm,True
+Onions (imported),lightgbm,2026-11-01,1,2026-12-01,386.5974,,,,,naive,False
+Lentils,lightgbm,2026-11-01,1,2026-12-01,273.693,,,,,lightgbm,True
+Potatoes (local),lightgbm,2026-11-01,1,2026-12-01,445.7172,,,,,seasonal_naive,False
+Sugar (CBSL),lightgbm,2026-11-01,1,2026-12-01,259.5461,,,,,sarimax,False
+Coconut,lightgbm,2026-11-01,2,2027-01-01,145.0193,,,,,naive,False
+Beans,lightgbm,2026-11-01,2,2027-01-01,672.3345,,,,,naive,False
+Carrots,lightgbm,2026-11-01,2,2027-01-01,716.3147,,,,,lightgbm,True
+Tomatoes,lightgbm,2026-11-01,2,2027-01-01,599.7783,,,,,lightgbm,True
+Cabbage,lightgbm,2026-11-01,2,2027-01-01,472.3478,,,,,lightgbm,True
+Onions (imported),lightgbm,2026-11-01,2,2027-01-01,369.7711,,,,,naive,False
+Lentils,lightgbm,2026-11-01,2,2027-01-01,275.4638,,,,,lightgbm,True
+Potatoes (local),lightgbm,2026-11-01,2,2027-01-01,433.0589,,,,,seasonal_naive,False
+Sugar (CBSL),lightgbm,2026-11-01,2,2027-01-01,261.4667,,,,,sarimax,False
+Coconut,lightgbm,2026-11-01,3,2027-02-01,156.9791,,,,,naive,False
+Beans,lightgbm,2026-11-01,3,2027-02-01,660.6175,,,,,naive,False
+Carrots,lightgbm,2026-11-01,3,2027-02-01,470.7007,,,,,lightgbm,True
+Tomatoes,lightgbm,2026-11-01,3,2027-02-01,334.3352,,,,,lightgbm,True
+Cabbage,lightgbm,2026-11-01,3,2027-02-01,441.9547,,,,,lightgbm,True
+Onions (imported),lightgbm,2026-11-01,3,2027-02-01,350.8597,,,,,naive,False
+Lentils,lightgbm,2026-11-01,3,2027-02-01,270.1004,,,,,lightgbm,True
+Potatoes (local),lightgbm,2026-11-01,3,2027-02-01,456.1601,,,,,seasonal_naive,False
+Sugar (CBSL),lightgbm,2026-11-01,3,2027-02-01,286.8081,,,,,sarimax,False
+Coconut,lightgbm,2026-11-01,4,2027-03-01,149.0858,,,,,naive,False
+Beans,lightgbm,2026-11-01,4,2027-03-01,696.3471,,,,,naive,False
+Carrots,lightgbm,2026-11-01,4,2027-03-01,482.2543,,,,,lightgbm,True
+Tomatoes,lightgbm,2026-11-01,4,2027-03-01,411.1924,,,,,lightgbm,True
+Cabbage,lightgbm,2026-11-01,4,2027-03-01,359.4715,,,,,lightgbm,True
+Onions (imported),lightgbm,2026-11-01,4,2027-03-01,349.1712,,,,,naive,False
+Lentils,lightgbm,2026-11-01,4,2027-03-01,270.3453,,,,,lightgbm,True
+Potatoes (local),lightgbm,2026-11-01,4,2027-03-01,446.6233,,,,,seasonal_naive,False
+Sugar (CBSL),lightgbm,2026-11-01,4,2027-03-01,283.0709,,,,,sarimax,False
+Coconut,lightgbm,2026-11-01,5,2027-04-01,160.9888,,,,,naive,False
+Beans,lightgbm,2026-11-01,5,2027-04-01,738.5271,,,,,naive,False
+Carrots,lightgbm,2026-11-01,5,2027-04-01,363.0402,,,,,lightgbm,True
+Tomatoes,lightgbm,2026-11-01,5,2027-04-01,490.6318,,,,,lightgbm,True
+Cabbage,lightgbm,2026-11-01,5,2027-04-01,379.3611,,,,,lightgbm,True
+Onions (imported),lightgbm,2026-11-01,5,2027-04-01,319.6178,,,,,naive,False
+Lentils,lightgbm,2026-11-01,5,2027-04-01,261.3724,,,,,lightgbm,True
+Potatoes (local),lightgbm,2026-11-01,5,2027-04-01,407.172,,,,,seasonal_naive,False
+Sugar (CBSL),lightgbm,2026-11-01,5,2027-04-01,279.8467,,,,,sarimax,False
+Coconut,lightgbm,2026-11-01,6,2027-05-01,165.8927,,,,,naive,False
+Beans,lightgbm,2026-11-01,6,2027-05-01,596.0078,,,,,naive,False
+Carrots,lightgbm,2026-11-01,6,2027-05-01,362.4536,,,,,lightgbm,True
+Tomatoes,lightgbm,2026-11-01,6,2027-05-01,623.8345,,,,,lightgbm,True
+Cabbage,lightgbm,2026-11-01,6,2027-05-01,337.8236,,,,,lightgbm,True
+Onions (imported),lightgbm,2026-11-01,6,2027-05-01,291.5323,,,,,naive,False
+Lentils,lightgbm,2026-11-01,6,2027-05-01,261.3198,,,,,lightgbm,True
+Potatoes (local),lightgbm,2026-11-01,6,2027-05-01,398.502,,,,,seasonal_naive,False
+Sugar (CBSL),lightgbm,2026-11-01,6,2027-05-01,288.8241,,,,,sarimax,False

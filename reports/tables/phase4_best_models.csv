@@ -4,7 +4,7 @@ CPI (cleaned),naive,1.9715,1.0
 Cabbage,lightgbm,105.0343,0.8942
 Carrots,lightgbm,175.4666,0.9141
 Coconut,naive,18.7876,1.0
-LKR/USD,naive,4.2305,1.0
+LKR/USD,naive,4.2222,1.0
 Lentils,lightgbm,12.656,0.9886
 Onions (imported),naive,49.9424,1.0
 Potatoes (local),seasonal_naive,33.3292,0.7624

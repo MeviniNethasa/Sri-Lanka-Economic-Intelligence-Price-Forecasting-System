@@ -24,7 +24,7 @@ LKR/USD,macro,dlog,ruptures,2016-01-01,2018-08-01,32,0.35,0.3728,0,True
 LKR/USD,macro,dlog,ruptures,2018-09-01,2021-02-01,30,0.6406,1.4923,0,True
 LKR/USD,macro,dlog,ruptures,2021-03-01,2022-02-01,12,0.3244,0.3807,0,True
 LKR/USD,macro,dlog,ruptures,2022-03-01,2023-07-01,17,2.6883,8.4508,0,True
-LKR/USD,macro,dlog,ruptures,2023-08-01,2026-10-01,39,0.0975,1.2116,0,True
+LKR/USD,macro,dlog,ruptures,2023-08-01,2026-11-01,40,0.1035,1.1969,0,True
 Brent (USD/bbl),macro,dlog,ruptures,2000-02-01,2012-08-01,151,0.987,9.1378,0,False
 Brent (USD/bbl),macro,dlog,ruptures,2012-09-01,2014-09-01,25,-0.6032,2.9168,0,True
 Brent (USD/bbl),macro,dlog,ruptures,2014-10-01,2026-10-01,145,0.0707,9.9579,0,True
@@ -64,15 +64,15 @@ Diesel,fuel,level,ruptures,2017-08-01,2018-03-01,8,458.6326,6.8552,0,True
 Diesel,fuel,level,ruptures,2023-01-01,2024-05-01,14,584.768,8.5233,57,True
 Diesel,fuel,level,ruptures,2024-06-01,2025-01-01,6,572.3956,4.4802,0,True
 Diesel,fuel,level,ruptures,2025-02-01,2026-03-01,6,565.6558,1.5575,0,True
-Diesel,fuel,level,ruptures,2026-04-01,2026-11-01,8,596.9514,1.0029,0,True
+Diesel,fuel,level,ruptures,2026-04-01,2026-12-01,9,597.1116,1.0486,0,True
 Petrol 92,fuel,level,ruptures,2015-09-01,2018-03-01,24,475.3495,4.1623,0,False
-Petrol 92,fuel,level,ruptures,2023-01-01,2024-07-01,16,587.996,4.7424,57,True
-Petrol 92,fuel,level,ruptures,2024-08-01,2025-04-01,6,576.4625,4.6475,0,True
-Petrol 92,fuel,level,ruptures,2025-08-01,2026-11-01,6,581.4775,14.5178,3,True
+Petrol 92,fuel,level,ruptures,2023-01-01,2024-08-01,17,587.7647,4.6929,57,True
+Petrol 92,fuel,level,ruptures,2024-09-01,2025-08-01,6,574.457,3.3495,0,True
+Petrol 92,fuel,level,ruptures,2025-09-01,2026-12-01,6,586.9679,16.0549,0,True
 Kerosene,fuel,level,ruptures,2023-01-01,2023-08-01,6,565.3869,15.7005,0,False
 Kerosene,fuel,level,ruptures,2023-09-01,2024-05-01,8,548.9585,4.7952,0,True
-Kerosene,fuel,level,ruptures,2024-06-01,2025-04-01,8,526.481,4.7213,0,True
-Kerosene,fuel,level,ruptures,2025-08-01,2026-11-01,6,536.484,17.4465,3,True
+Kerosene,fuel,level,ruptures,2024-06-01,2025-08-01,9,525.9871,4.6654,0,True
+Kerosene,fuel,level,ruptures,2025-09-01,2026-12-01,6,543.6862,18.8579,0,True
 LPG 12.5 kg,fuel,level,ruptures,2023-01-01,2023-12-01,9,823.2906,14.9861,0,False
 LPG 12.5 kg,fuel,level,ruptures,2024-01-01,2024-06-01,6,832.5581,4.9685,0,True
 LPG 12.5 kg,fuel,level,ruptures,2024-07-01,2026-04-01,12,824.6236,5.8838,0,True
