@@ -48,7 +48,7 @@ Potatoes (local),naive,routine,159.0,43.7026,54.7205,11.0613,1.0
 Potatoes (local),sarima,routine,159.0,47.9658,60.4889,12.0485,1.0976
 Potatoes (local),seasonal_naive,routine,159.0,33.2994,44.7898,8.3035,0.762
 Rice (white),lightgbm,crisis_2022,36.0,45.8935,53.2066,23.8471,0.9609
-Rice (white),lightgbm,routine,972.0,6.6007,9.8627,6.0702,1.324
+Rice (white),lightgbm,routine,972.0,6.5996,9.8624,6.0697,1.3237
 Rice (white),naive,crisis_2022,36.0,47.76,53.3602,25.0262,1.0
 Rice (white),naive,routine,972.0,4.9856,6.9948,4.867,1.0
 Rice (white),sarima,crisis_2022,36.0,38.873,44.8255,20.5324,0.8139

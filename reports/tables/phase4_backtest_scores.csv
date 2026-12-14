@@ -293,7 +293,7 @@ Rice (white),lightgbm,crisis_2022,3,6.0,45.6529,46.8558,23.8953,1.006
 Rice (white),lightgbm,crisis_2022,4,6.0,55.5105,57.5778,29.0037,0.9839
 Rice (white),lightgbm,crisis_2022,5,6.0,64.0348,67.0406,33.1692,0.9775
 Rice (white),lightgbm,crisis_2022,6,6.0,69.6367,74.9433,35.3738,0.9506
-Rice (white),lightgbm,routine,1,167.0,2.6755,3.7236,2.4828,1.1346
+Rice (white),lightgbm,routine,1,167.0,2.669,3.7201,2.4801,1.1318
 Rice (white),lightgbm,routine,2,165.0,4.8574,6.7755,4.4466,1.2061
 Rice (white),lightgbm,routine,3,163.0,6.8111,9.27,6.0429,1.3303
 Rice (white),lightgbm,routine,4,161.0,7.7579,11.0648,7.0254,1.3544
