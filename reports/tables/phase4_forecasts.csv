@@ -1,28 +1,28 @@
 series,model,origin,horizon,target_date,forecast,lo80,hi80,lo95,hi95,best_model,is_best_model
-CPI (cleaned),naive,2026-08-01,1,2026-09-01,208.8,,,,,naive,True
-CPI (cleaned),naive,2026-08-01,2,2026-10-01,208.8,,,,,naive,True
-CPI (cleaned),naive,2026-08-01,3,2026-11-01,208.8,,,,,naive,True
-CPI (cleaned),naive,2026-08-01,4,2026-12-01,208.8,,,,,naive,True
-CPI (cleaned),naive,2026-08-01,5,2027-01-01,208.8,,,,,naive,True
-CPI (cleaned),naive,2026-08-01,6,2027-02-01,208.8,,,,,naive,True
-CPI (cleaned),seasonal_naive,2026-08-01,1,2026-09-01,193.7,,,,,naive,False
-CPI (cleaned),seasonal_naive,2026-08-01,2,2026-10-01,193.8,,,,,naive,False
-CPI (cleaned),seasonal_naive,2026-08-01,3,2026-11-01,193.4,,,,,naive,False
-CPI (cleaned),seasonal_naive,2026-08-01,4,2026-12-01,195.8,,,,,naive,False
-CPI (cleaned),seasonal_naive,2026-08-01,5,2027-01-01,197.0,,,,,naive,False
-CPI (cleaned),seasonal_naive,2026-08-01,6,2027-02-01,195.3,,,,,naive,False
-CPI (cleaned),sarima,2026-08-01,1,2026-09-01,210.1051,206.56,213.7111,204.7076,215.645,naive,False
-CPI (cleaned),sarima,2026-08-01,2,2026-10-01,211.8102,205.2715,218.5572,201.8922,222.2154,naive,False
-CPI (cleaned),sarima,2026-08-01,3,2026-11-01,213.7489,204.4647,223.4547,199.7143,228.7698,naive,False
-CPI (cleaned),sarima,2026-08-01,4,2026-12-01,215.83,204.0606,228.2783,198.0923,235.156,naive,False
-CPI (cleaned),sarima,2026-08-01,5,2027-01-01,218.0036,203.9754,232.9966,196.9185,241.3464,naive,False
-CPI (cleaned),sarima,2026-08-01,6,2027-02-01,220.2422,204.1399,237.6146,196.098,247.3591,naive,False
-CPI (cleaned),sarimax,2026-08-01,1,2026-09-01,209.1327,205.5737,212.7533,203.7143,214.6952,naive,False
-CPI (cleaned),sarimax,2026-08-01,2,2026-10-01,209.3886,202.7757,216.2172,199.3599,219.9217,naive,False
-CPI (cleaned),sarimax,2026-08-01,3,2026-11-01,209.3722,199.9694,219.2171,195.164,224.6147,naive,False
-CPI (cleaned),sarimax,2026-08-01,4,2026-12-01,209.3291,197.4318,221.9434,191.4099,228.9259,naive,False
-CPI (cleaned),sarimax,2026-08-01,5,2027-01-01,209.3633,195.2357,224.5132,188.1471,232.9719,naive,False
-CPI (cleaned),sarimax,2026-08-01,6,2027-02-01,209.3831,193.2549,226.8573,185.2262,236.6905,naive,False
+CPI (cleaned),naive,2026-11-01,1,2026-12-01,211.6,,,,,sarimax,False
+CPI (cleaned),naive,2026-11-01,2,2027-01-01,211.6,,,,,sarimax,False
+CPI (cleaned),naive,2026-11-01,3,2027-02-01,211.6,,,,,sarimax,False
+CPI (cleaned),naive,2026-11-01,4,2027-03-01,211.6,,,,,sarimax,False
+CPI (cleaned),naive,2026-11-01,5,2027-04-01,211.6,,,,,sarimax,False
+CPI (cleaned),naive,2026-11-01,6,2027-05-01,211.6,,,,,sarimax,False
+CPI (cleaned),seasonal_naive,2026-11-01,1,2026-12-01,195.8,,,,,sarimax,False
+CPI (cleaned),seasonal_naive,2026-11-01,2,2027-01-01,197.0,,,,,sarimax,False
+CPI (cleaned),seasonal_naive,2026-11-01,3,2027-02-01,195.3,,,,,sarimax,False
+CPI (cleaned),seasonal_naive,2026-11-01,4,2027-03-01,195.8,,,,,sarimax,False
+CPI (cleaned),seasonal_naive,2026-11-01,5,2027-04-01,201.6,,,,,sarimax,False
+CPI (cleaned),seasonal_naive,2026-11-01,6,2027-05-01,203.4,,,,,sarimax,False
+CPI (cleaned),sarima,2026-11-01,1,2026-12-01,213.5274,209.9404,217.1757,208.066,219.1321,sarimax,False
+CPI (cleaned),sarima,2026-11-01,2,2027-01-01,215.5937,208.9658,222.4318,205.5401,226.1391,sarimax,False
+CPI (cleaned),sarima,2026-11-01,3,2027-02-01,217.7504,208.3297,227.597,203.5088,232.9885,sarimax,False
+CPI (cleaned),sarima,2026-11-01,4,2027-03-01,219.9707,208.0211,232.6068,201.9604,239.5871,sarimax,False
+CPI (cleaned),sarima,2026-11-01,5,2027-04-01,222.2402,207.9921,237.4645,200.8231,245.9414,sarimax,False
+CPI (cleaned),sarima,2026-11-01,6,2027-05-01,224.5511,208.1927,242.1948,200.0212,252.0893,sarimax,False
+CPI (cleaned),sarimax,2026-11-01,1,2026-12-01,212.5483,208.9471,216.2116,207.0655,218.1763,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,2,2027-01-01,213.1575,206.4684,220.0634,203.0127,223.8092,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,3,2027-02-01,213.5088,203.9953,223.4658,199.132,228.9234,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,4,2027-03-01,213.7111,201.6735,226.4671,195.5781,233.5252,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,5,2027-04-01,213.8275,199.5404,229.1377,192.3678,237.6812,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,6,2027-05-01,213.8946,197.5915,231.5428,189.4704,241.4672,sarimax,True
 LKR/USD,naive,2026-11-01,1,2026-12-01,332.5227,,,,,naive,True
 LKR/USD,naive,2026-11-01,2,2027-01-01,332.5227,,,,,naive,True
 LKR/USD,naive,2026-11-01,3,2027-02-01,332.5227,,,,,naive,True
@@ -239,12 +239,12 @@ Sugar (CBSL),sarimax,2026-11-01,3,2027-02-01,249.9846,231.1303,270.3769,221.7321
 Sugar (CBSL),sarimax,2026-11-01,4,2027-03-01,249.9846,228.3433,273.6769,217.6562,287.1147,sarimax,True
 Sugar (CBSL),sarimax,2026-11-01,5,2027-04-01,249.9846,225.9158,276.6176,214.1274,291.8463,sarimax,True
 Sugar (CBSL),sarimax,2026-11-01,6,2027-05-01,249.9846,223.7434,279.3033,210.9863,296.1911,sarimax,True
-CPI (cleaned),lightgbm,2026-08-01,1,2026-09-01,209.3564,,,,,naive,False
-CPI (cleaned),lightgbm,2026-08-01,2,2026-10-01,212.3768,,,,,naive,False
-CPI (cleaned),lightgbm,2026-08-01,3,2026-11-01,214.1342,,,,,naive,False
-CPI (cleaned),lightgbm,2026-08-01,4,2026-12-01,216.8722,,,,,naive,False
-CPI (cleaned),lightgbm,2026-08-01,5,2027-01-01,217.4194,,,,,naive,False
-CPI (cleaned),lightgbm,2026-08-01,6,2027-02-01,219.7419,,,,,naive,False
+CPI (cleaned),lightgbm,2026-11-01,1,2026-12-01,212.6287,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,2,2027-01-01,214.5741,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,3,2027-02-01,215.6186,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,4,2027-03-01,215.7714,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,5,2027-04-01,218.348,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,6,2027-05-01,219.3781,,,,,sarimax,False
 LKR/USD,lightgbm,2026-11-01,1,2026-12-01,333.0557,,,,,naive,False
 LKR/USD,lightgbm,2026-11-01,2,2027-01-01,331.8422,,,,,naive,False
 LKR/USD,lightgbm,2026-11-01,3,2027-02-01,334.6209,,,,,naive,False

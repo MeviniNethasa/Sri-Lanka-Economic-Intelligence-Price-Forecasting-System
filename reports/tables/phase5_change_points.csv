@@ -4,13 +4,15 @@ CPI (cleaned),macro,dlog,ruptures,2005-02-01,2006-03-01,14,0.5691,0.3643,0,True
 CPI (cleaned),macro,dlog,ruptures,2006-04-01,2008-06-01,27,1.5795,0.945,0,True
 CPI (cleaned),macro,dlog,ruptures,2008-07-01,2021-09-01,159,0.3986,0.9367,0,True
 CPI (cleaned),macro,dlog,ruptures,2021-10-01,2022-09-01,12,4.5453,3.1147,0,True
-CPI (cleaned),macro,dlog,ruptures,2022-10-01,2026-08-01,47,0.2159,0.958,0,True
+CPI (cleaned),macro,dlog,ruptures,2022-10-01,2026-11-01,50,0.2296,0.9328,0,True
 "CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2000-02-01,2005-01-01,60,0.8213,1.8385,0,False
 "CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2005-02-01,2006-03-01,14,0.5682,0.3621,0,True
 "CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2006-04-01,2008-06-01,27,1.5799,0.9425,0,True
 "CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2008-07-01,2021-09-01,159,0.3987,0.9366,0,True
 "CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2021-10-01,2022-09-01,12,4.5453,3.1144,0,True
-"CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2022-10-01,2026-08-01,47,0.0715,1.3865,0,True
+"CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2022-10-01,2023-10-01,13,0.0645,0.5876,0,True
+"CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2023-11-01,2024-10-01,12,-0.5805,2.2688,0,True
+"CPI (raw IMF, diagnostic)",macro,dlog,ruptures,2024-11-01,2026-11-01,25,0.4328,0.8092,0,True
 LKR/USD,macro,dlog,ruptures,2000-02-01,2002-04-01,27,1.0084,1.299,0,False
 LKR/USD,macro,dlog,ruptures,2002-05-01,2003-08-01,16,0.0612,0.1398,0,True
 LKR/USD,macro,dlog,ruptures,2003-09-01,2005-01-01,17,0.1173,1.7615,0,True

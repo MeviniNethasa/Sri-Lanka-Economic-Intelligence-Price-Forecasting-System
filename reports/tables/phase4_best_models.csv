@@ -1,6 +1,6 @@
 series,best_model,mean_MAE_h1_6,vs_naive
 Beans,naive,136.4201,1.0
-CPI (cleaned),naive,1.9715,1.0
+CPI (cleaned),sarimax,1.9886,0.9915
 Cabbage,lightgbm,105.0343,0.8942
 Carrots,lightgbm,175.4666,0.9141
 Coconut,naive,18.7876,1.0

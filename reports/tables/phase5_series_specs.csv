@@ -1,6 +1,6 @@
 series,group,first,last,observed_months,missing_months,residual_method,scale_floor,if_model,if_months_scored,if_rows_incomplete,cpd_signal,cpd_min_size,in_if_training,note
-CPI (cleaned),macro,2000-01,2026-08,320,0,stl,0.3,CPI,272,6,monthly log change (normal cost),12,True,chain-linked NCPI→CCPI (Phase 1)
-"CPI (raw IMF, diagnostic)",macro,2000-01,2026-08,320,0,stl,0.3,CPI,272,6,monthly log change (normal cost),12,False,uncleaned IMF series; contains the Sep-2024 index switch; scored with the model trained on cleaned CPI
+CPI (cleaned),macro,2000-01,2026-11,323,0,stl,0.3,CPI,275,6,monthly log change (normal cost),12,True,chain-linked NCPI→CCPI (Phase 1)
+"CPI (raw IMF, diagnostic)",macro,2000-01,2026-11,323,0,stl,0.3,CPI,275,6,monthly log change (normal cost),12,False,uncleaned IMF series; contains the Sep-2024 index switch; scored with the model trained on cleaned CPI
 LKR/USD,macro,2000-01,2026-11,323,0,rolling_median,0.5,LKR/USD,275,6,monthly log change (normal cost),12,True,
 Brent (USD/bbl),macro,2000-01,2026-11,323,0,rolling_median,1.0,Brent,275,6,monthly log change (normal cost),12,True,external driver of fuel revisions
 Rice (white),staple,2006-07,2026-11,234,11,stl,0.25,Rice (white),186,23,monthly log change (normal cost),12,True,

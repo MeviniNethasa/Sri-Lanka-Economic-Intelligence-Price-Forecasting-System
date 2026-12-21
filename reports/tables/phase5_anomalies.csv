@@ -33,69 +33,69 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-05-01,Brent (USD/bbl),macro,103.8424,,0.9956,-20.6268,,4.353,rolling_median,True,False,0.9346,False,1,False,0.0,economic_shock,fuel_2026
 2026-06-01,Brent (USD/bbl),macro,84.4877,,-20.6268,-0.896,,-4.2959,rolling_median,True,False,0.9052,False,1,False,0.0,economic_shock,fuel_2026
 2026-07-01,Brent (USD/bbl),macro,83.7341,,-0.896,5.047,,-5.2363,rolling_median,True,False,0.8824,False,1,False,0.2857,economic_shock,fuel_2026
-2003-01-01,CPI (cleaned),macro,30.71,,4.1555,-1.1133,,5.2656,stl,True,False,,False,1,False,0.0,unexplained,
-2004-12-01,CPI (cleaned),macro,35.21,,3.6441,-0.684,,4.1386,stl,True,False,0.881,True,2,False,0.0,economic_shock,tsunami_2004
-2008-04-01,CPI (cleaned),macro,54.96,,1.8363,1.3374,,4.1644,stl,True,False,0.7444,False,1,False,0.0,economic_shock,global_2008
-2008-05-01,CPI (cleaned),macro,55.7,,1.3374,4.0635,,4.4324,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
-2008-06-01,CPI (cleaned),macro,58.01,,4.0635,0.2238,,8.1009,stl,True,True,0.9778,True,3,False,0.0,economic_shock,global_2008
-2008-07-01,CPI (cleaned),macro,58.14,,0.2238,-0.1549,,7.858,stl,True,False,0.9333,True,2,False,0.0,economic_shock,global_2008
-2008-08-01,CPI (cleaned),macro,58.05,,-0.1549,0.1549,,7.562,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
-2008-09-01,CPI (cleaned),macro,58.14,,0.1549,-0.2928,,6.9527,stl,True,False,0.5333,True,2,False,0.0,economic_shock,global_2008
-2008-10-01,CPI (cleaned),macro,57.97,,-0.2928,-0.6056,,5.3241,stl,True,False,0.4889,False,1,False,0.0,economic_shock,global_2008
-2015-01-01,CPI (cleaned),macro,83.62,,3.7901,-3.5172,,5.6498,stl,True,False,0.9425,False,1,False,0.0,economic_shock,price_cuts_2015
-2015-02-01,CPI (cleaned),macro,80.73,,-3.5172,-1.2088,,1.5177,stl,False,True,0.9828,False,1,False,0.0,economic_shock,price_cuts_2015
-2021-09-01,CPI (cleaned),macro,109.34,,0.2656,2.0817,,-6.2818,stl,True,False,0.0691,True,2,False,0.0,economic_shock,crisis_2022
-2021-10-01,CPI (cleaned),macro,111.64,,2.0817,3.0696,,-7.5746,stl,True,False,0.6789,True,2,False,0.0,economic_shock,crisis_2022
-2021-11-01,CPI (cleaned),macro,115.12,,3.0696,3.6085,,-7.8789,stl,True,False,0.8577,True,2,False,0.0,economic_shock,crisis_2022
-2021-12-01,CPI (cleaned),macro,119.35,,3.6085,3.0612,,-7.8613,stl,True,True,0.9878,True,3,False,0.0,economic_shock,crisis_2022
-2022-01-01,CPI (cleaned),macro,123.06,,3.0612,0.906,,-7.4261,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
-2022-02-01,CPI (cleaned),macro,124.18,,0.906,3.2561,,-9.933,stl,True,False,0.9496,False,1,False,0.0,economic_shock,crisis_2022
-2022-03-01,CPI (cleaned),macro,128.29,,3.2561,9.9772,,-9.3849,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
-2022-04-01,CPI (cleaned),macro,141.75,,9.9772,9.1873,,0.0236,stl,False,True,1.0,False,1,False,0.0,economic_shock,crisis_2022
-2022-05-01,CPI (cleaned),macro,155.39,,9.1873,9.8412,,7.2013,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
-2022-06-01,CPI (cleaned),macro,171.46,,9.8412,5.0993,,14.7412,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
-2022-07-01,CPI (cleaned),macro,180.43,,5.0993,2.3552,,18.0676,stl,True,True,0.9961,False,2,False,0.0,economic_shock,crisis_2022
-2022-08-01,CPI (cleaned),macro,184.73,,2.3552,2.0998,,18.5516,stl,True,True,0.9922,True,3,False,0.0,economic_shock,crisis_2022
-2022-09-01,CPI (cleaned),macro,188.65,,2.0998,-0.1485,,17.6673,stl,True,True,0.9845,True,3,False,0.0,economic_shock,crisis_2022
-2022-10-01,CPI (cleaned),macro,188.37,,-0.1485,-0.6444,,14.0971,stl,True,False,0.9612,True,2,False,0.0,economic_shock,crisis_2022
-2022-11-01,CPI (cleaned),macro,187.16,,-0.6444,0.0481,,9.0076,stl,True,False,0.9186,True,2,False,0.0,economic_shock,crisis_2022
-2024-01-01,CPI (cleaned),macro,200.7,,2.8299,-0.0498,,4.7781,stl,True,False,0.7801,False,1,False,0.2353,economic_shock,vat_2024
-2024-02-01,CPI (cleaned),macro,200.6,,-0.0498,-1.9633,,3.9331,stl,True,False,0.6986,False,1,False,0.0,economic_shock,vat_2024
-2026-02-01,CPI (cleaned),macro,195.3,,-0.8667,0.2557,,-3.9414,stl,True,False,0.5882,False,1,False,0.3077,economic_shock,fuel_2026
-2026-03-01,CPI (cleaned),macro,195.8,,0.2557,2.9192,,-5.451,stl,True,False,0.4542,False,1,False,0.2353,economic_shock,fuel_2026
-2003-01-01,"CPI (raw IMF, diagnostic)",macro,49.7182,,4.1376,-1.1155,,4.7176,stl,True,False,,False,1,False,0.0,unexplained,
-2004-12-01,"CPI (raw IMF, diagnostic)",macro,57.0119,,3.6718,-0.6954,,3.7734,stl,True,False,0.881,True,2,False,0.0,economic_shock,tsunami_2004
-2008-04-01,"CPI (raw IMF, diagnostic)",macro,88.9854,,1.8378,1.337,,3.9056,stl,True,False,0.7444,False,1,False,0.0,economic_shock,global_2008
-2008-05-01,"CPI (raw IMF, diagnostic)",macro,90.1832,,1.337,4.0572,,4.0885,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
-2008-06-01,"CPI (raw IMF, diagnostic)",macro,93.9173,,4.0572,0.2248,,7.3782,stl,True,True,0.9778,True,3,False,0.0,economic_shock,global_2008
-2008-07-01,"CPI (raw IMF, diagnostic)",macro,94.1287,,0.2248,-0.1498,,7.1251,stl,True,False,0.9333,True,2,False,0.0,economic_shock,global_2008
-2008-08-01,"CPI (raw IMF, diagnostic)",macro,93.9878,,-0.1498,0.1498,,6.8424,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
-2008-09-01,"CPI (raw IMF, diagnostic)",macro,94.1287,,0.1498,-0.2999,,6.2683,stl,True,False,0.5333,True,2,False,0.0,economic_shock,global_2008
-2008-10-01,"CPI (raw IMF, diagnostic)",macro,93.8469,,-0.2999,-0.6024,,4.7458,stl,True,False,0.5,False,1,False,0.0,economic_shock,global_2008
-2015-01-01,"CPI (raw IMF, diagnostic)",macro,135.3764,,3.7945,-3.5186,,5.1686,stl,True,False,0.9425,False,1,False,0.0,economic_shock,price_cuts_2015
-2015-02-01,"CPI (raw IMF, diagnostic)",macro,130.6959,,-3.5186,-1.2009,,1.3963,stl,False,True,0.9828,False,1,False,0.0,economic_shock,price_cuts_2015
-2021-09-01,"CPI (raw IMF, diagnostic)",macro,177.0215,,0.2716,2.0799,,-5.8953,stl,True,False,0.061,True,2,False,0.0,economic_shock,crisis_2022
-2021-10-01,"CPI (raw IMF, diagnostic)",macro,180.7419,,2.0799,3.0731,,-7.1452,stl,True,False,0.6707,True,2,False,0.0,economic_shock,crisis_2022
-2021-11-01,"CPI (raw IMF, diagnostic)",macro,186.3826,,3.0731,3.6046,,-7.467,stl,True,False,0.8577,True,2,False,0.0,economic_shock,crisis_2022
-2021-12-01,"CPI (raw IMF, diagnostic)",macro,193.2235,,3.6046,3.0608,,-7.779,stl,True,True,0.9878,True,3,False,0.0,economic_shock,crisis_2022
-2022-01-01,"CPI (raw IMF, diagnostic)",macro,199.2291,,3.0608,0.907,,-6.3798,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
-2022-02-01,"CPI (raw IMF, diagnostic)",macro,201.0444,,0.907,3.2571,,-8.0749,stl,True,False,0.9496,False,1,False,0.0,economic_shock,crisis_2022
-2022-03-01,"CPI (raw IMF, diagnostic)",macro,207.7005,,3.2571,9.9737,,-7.1388,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
-2022-04-01,"CPI (raw IMF, diagnostic)",macro,229.4841,,9.9737,9.1888,,0.0001,stl,False,True,1.0,False,1,False,0.0,economic_shock,crisis_2022
-2022-05-01,"CPI (raw IMF, diagnostic)",macro,251.5702,,9.1888,9.8421,,6.4641,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
-2022-06-01,"CPI (raw IMF, diagnostic)",macro,277.5895,,9.8421,5.0994,,13.0769,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
-2022-07-01,"CPI (raw IMF, diagnostic)",macro,292.1119,,5.0994,2.3543,,15.8052,stl,True,True,0.9961,False,2,False,0.0,economic_shock,crisis_2022
-2022-08-01,"CPI (raw IMF, diagnostic)",macro,299.0705,,2.3543,2.1022,,15.8016,stl,True,True,0.9922,True,3,False,0.0,economic_shock,crisis_2022
-2022-09-01,"CPI (raw IMF, diagnostic)",macro,305.4241,,2.1022,-0.1487,,15.0611,stl,True,True,0.9845,True,3,False,0.0,economic_shock,crisis_2022
-2022-10-01,"CPI (raw IMF, diagnostic)",macro,304.9702,,-0.1487,-0.6469,,11.678,stl,True,False,0.9612,True,2,False,0.0,economic_shock,crisis_2022
-2022-11-01,"CPI (raw IMF, diagnostic)",macro,303.0037,,-0.6469,0.0499,,7.0249,stl,True,False,0.9186,True,2,False,0.0,economic_shock,crisis_2022
-2024-01-01,"CPI (raw IMF, diagnostic)",macro,325.2411,,2.9261,-0.2328,,5.6392,stl,True,False,0.7943,False,1,False,0.2353,economic_shock,vat_2024
-2024-02-01,"CPI (raw IMF, diagnostic)",macro,324.4847,,-0.2328,-2.1202,,5.8116,stl,True,False,0.7447,False,1,False,0.0,economic_shock,vat_2024
-2024-03-01,"CPI (raw IMF, diagnostic)",macro,317.6773,,-2.1202,-0.8608,,3.6779,stl,True,False,0.9007,False,1,False,0.0,economic_shock,vat_2024
-2024-09-01,"CPI (raw IMF, diagnostic)",macro,288.7838,,-6.686,-0.5252,,-5.8032,stl,True,True,0.9823,False,2,False,0.0,data_artifact,cpi_switch_2024_09
-2024-10-01,"CPI (raw IMF, diagnostic)",macro,287.2711,,-0.5252,-0.2636,,-5.4184,stl,True,False,0.9716,False,1,False,0.0,data_artifact,cpi_switch_2024_09
-2024-11-01,"CPI (raw IMF, diagnostic)",macro,286.5147,,-0.2636,1.207,,-4.9271,stl,True,False,0.922,False,1,False,0.0,data_artifact,cpi_switch_2024_09
-2024-12-01,"CPI (raw IMF, diagnostic)",macro,289.994,,1.207,0.4684,,-4.773,stl,True,False,0.6986,False,1,False,0.0,data_artifact,cpi_switch_2024_09
+2003-01-01,CPI (cleaned),macro,30.71,,4.1555,-1.1133,,5.2573,stl,True,False,,False,1,False,0.0,unexplained,
+2004-12-01,CPI (cleaned),macro,35.21,,3.6441,-0.684,,4.1231,stl,True,False,0.881,True,2,False,0.0,economic_shock,tsunami_2004
+2008-04-01,CPI (cleaned),macro,54.96,,1.8363,1.3374,,4.1417,stl,True,False,0.7444,False,1,False,0.0,economic_shock,global_2008
+2008-05-01,CPI (cleaned),macro,55.7,,1.3374,4.0635,,4.415,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
+2008-06-01,CPI (cleaned),macro,58.01,,4.0635,0.2238,,8.0884,stl,True,True,0.9778,True,3,False,0.0,economic_shock,global_2008
+2008-07-01,CPI (cleaned),macro,58.14,,0.2238,-0.1549,,7.848,stl,True,False,0.9333,True,2,False,0.0,economic_shock,global_2008
+2008-08-01,CPI (cleaned),macro,58.05,,-0.1549,0.1549,,7.5532,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
+2008-09-01,CPI (cleaned),macro,58.14,,0.1549,-0.2928,,6.9441,stl,True,False,0.5333,True,2,False,0.0,economic_shock,global_2008
+2008-10-01,CPI (cleaned),macro,57.97,,-0.2928,-0.6056,,5.3167,stl,True,False,0.4889,False,1,False,0.0,economic_shock,global_2008
+2015-01-01,CPI (cleaned),macro,83.62,,3.7901,-3.5172,,5.6332,stl,True,False,0.9425,False,1,False,0.0,economic_shock,price_cuts_2015
+2015-02-01,CPI (cleaned),macro,80.73,,-3.5172,-1.2088,,1.4998,stl,False,True,0.9828,False,1,False,0.0,economic_shock,price_cuts_2015
+2021-09-01,CPI (cleaned),macro,109.34,,0.2656,2.0817,,-6.3944,stl,True,False,0.0691,True,2,False,0.0,economic_shock,crisis_2022
+2021-10-01,CPI (cleaned),macro,111.64,,2.0817,3.0696,,-7.7086,stl,True,False,0.6789,True,2,False,0.0,economic_shock,crisis_2022
+2021-11-01,CPI (cleaned),macro,115.12,,3.0696,3.6085,,-8.0762,stl,True,False,0.8577,True,2,False,0.0,economic_shock,crisis_2022
+2021-12-01,CPI (cleaned),macro,119.35,,3.6085,3.0612,,-7.9474,stl,True,True,0.9878,True,3,False,0.0,economic_shock,crisis_2022
+2022-01-01,CPI (cleaned),macro,123.06,,3.0612,0.906,,-7.5125,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
+2022-02-01,CPI (cleaned),macro,124.18,,0.906,3.2561,,-10.0182,stl,True,False,0.9496,False,1,False,0.0,economic_shock,crisis_2022
+2022-03-01,CPI (cleaned),macro,128.29,,3.2561,9.9772,,-9.4514,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
+2022-04-01,CPI (cleaned),macro,141.75,,9.9772,9.1873,,0.0089,stl,False,True,1.0,False,1,False,0.0,economic_shock,crisis_2022
+2022-05-01,CPI (cleaned),macro,155.39,,9.1873,9.8412,,7.2025,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
+2022-06-01,CPI (cleaned),macro,171.46,,9.8412,5.0993,,14.7702,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
+2022-07-01,CPI (cleaned),macro,180.43,,5.0993,2.3552,,18.1275,stl,True,True,0.9961,False,2,False,0.0,economic_shock,crisis_2022
+2022-08-01,CPI (cleaned),macro,184.73,,2.3552,2.0998,,18.5948,stl,True,True,0.9922,True,3,False,0.0,economic_shock,crisis_2022
+2022-09-01,CPI (cleaned),macro,188.65,,2.0998,-0.1485,,17.5996,stl,True,True,0.9845,True,3,False,0.0,economic_shock,crisis_2022
+2022-10-01,CPI (cleaned),macro,188.37,,-0.1485,-0.6444,,13.9989,stl,True,False,0.9612,True,2,False,0.0,economic_shock,crisis_2022
+2022-11-01,CPI (cleaned),macro,187.16,,-0.6444,0.0481,,8.7839,stl,True,False,0.9186,True,2,False,0.0,economic_shock,crisis_2022
+2024-01-01,CPI (cleaned),macro,200.7,,2.8299,-0.0498,,4.7028,stl,True,False,0.7801,False,1,False,0.2353,economic_shock,vat_2024
+2024-02-01,CPI (cleaned),macro,200.6,,-0.0498,-1.9633,,3.8595,stl,True,False,0.6986,False,1,False,0.0,economic_shock,vat_2024
+2026-02-01,CPI (cleaned),macro,195.3,,-0.8667,0.2557,,-4.06,stl,True,False,0.5882,False,1,False,0.3077,economic_shock,fuel_2026
+2026-03-01,CPI (cleaned),macro,195.8,,0.2557,2.9192,,-5.6709,stl,True,False,0.4542,False,1,False,0.2353,economic_shock,fuel_2026
+2003-01-01,"CPI (raw IMF, diagnostic)",macro,49.7182,,4.1376,-1.1155,,4.9126,stl,True,False,,False,1,False,0.0,unexplained,
+2004-12-01,"CPI (raw IMF, diagnostic)",macro,57.0119,,3.6718,-0.6954,,3.9206,stl,True,False,0.881,True,2,False,0.0,economic_shock,tsunami_2004
+2008-04-01,"CPI (raw IMF, diagnostic)",macro,88.9854,,1.8378,1.337,,4.0281,stl,True,False,0.7444,False,1,False,0.0,economic_shock,global_2008
+2008-05-01,"CPI (raw IMF, diagnostic)",macro,90.1832,,1.337,4.0572,,4.2314,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
+2008-06-01,"CPI (raw IMF, diagnostic)",macro,93.9173,,4.0572,0.2248,,7.6509,stl,True,True,0.9778,True,3,False,0.0,economic_shock,global_2008
+2008-07-01,"CPI (raw IMF, diagnostic)",macro,94.1287,,0.2248,-0.1498,,7.3976,stl,True,False,0.9333,True,2,False,0.0,economic_shock,global_2008
+2008-08-01,"CPI (raw IMF, diagnostic)",macro,93.9878,,-0.1498,0.1498,,7.1096,stl,True,False,0.6889,True,2,False,0.0,economic_shock,global_2008
+2008-09-01,"CPI (raw IMF, diagnostic)",macro,94.1287,,0.1498,-0.2999,,6.5174,stl,True,False,0.5333,True,2,False,0.0,economic_shock,global_2008
+2008-10-01,"CPI (raw IMF, diagnostic)",macro,93.8469,,-0.2999,-0.6024,,4.9457,stl,True,False,0.5,False,1,False,0.0,economic_shock,global_2008
+2015-01-01,"CPI (raw IMF, diagnostic)",macro,135.3764,,3.7945,-3.5186,,5.3512,stl,True,False,0.9425,False,1,False,0.0,economic_shock,price_cuts_2015
+2015-02-01,"CPI (raw IMF, diagnostic)",macro,130.6959,,-3.5186,-1.2009,,1.4437,stl,False,True,0.9828,False,1,False,0.0,economic_shock,price_cuts_2015
+2021-09-01,"CPI (raw IMF, diagnostic)",macro,177.0215,,0.2716,2.0799,,-6.2586,stl,True,False,0.061,True,2,False,0.0,economic_shock,crisis_2022
+2021-10-01,"CPI (raw IMF, diagnostic)",macro,180.7419,,2.0799,3.0731,,-7.5527,stl,True,False,0.6707,True,2,False,0.0,economic_shock,crisis_2022
+2021-11-01,"CPI (raw IMF, diagnostic)",macro,186.3826,,3.0731,3.6046,,-7.9728,stl,True,False,0.8577,True,2,False,0.0,economic_shock,crisis_2022
+2021-12-01,"CPI (raw IMF, diagnostic)",macro,193.2235,,3.6046,3.0608,,-8.1735,stl,True,True,0.9878,True,3,False,0.0,economic_shock,crisis_2022
+2022-01-01,"CPI (raw IMF, diagnostic)",macro,199.2291,,3.0608,0.907,,-6.7661,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
+2022-02-01,"CPI (raw IMF, diagnostic)",macro,201.0444,,0.907,3.2571,,-8.3934,stl,True,False,0.9496,False,1,False,0.0,economic_shock,crisis_2022
+2022-03-01,"CPI (raw IMF, diagnostic)",macro,207.7005,,3.2571,9.9737,,-7.3257,stl,True,True,0.9806,False,2,False,0.0,economic_shock,crisis_2022
+2022-04-01,"CPI (raw IMF, diagnostic)",macro,229.4841,,9.9737,9.1888,,0.0084,stl,False,True,1.0,False,1,False,0.0,economic_shock,crisis_2022
+2022-05-01,"CPI (raw IMF, diagnostic)",macro,251.5702,,9.1888,9.8421,,6.7263,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
+2022-06-01,"CPI (raw IMF, diagnostic)",macro,277.5895,,9.8421,5.0994,,13.6038,stl,True,True,1.0,False,2,False,0.0,economic_shock,crisis_2022
+2022-07-01,"CPI (raw IMF, diagnostic)",macro,292.1119,,5.0994,2.3543,,16.4656,stl,True,True,0.9961,False,2,False,0.0,economic_shock,crisis_2022
+2022-08-01,"CPI (raw IMF, diagnostic)",macro,299.0705,,2.3543,2.1022,,16.4636,stl,True,True,0.9922,True,3,False,0.0,economic_shock,crisis_2022
+2022-09-01,"CPI (raw IMF, diagnostic)",macro,305.4241,,2.1022,-0.1487,,15.5507,stl,True,True,0.9845,True,3,False,0.0,economic_shock,crisis_2022
+2022-10-01,"CPI (raw IMF, diagnostic)",macro,304.9702,,-0.1487,-0.6469,,12.0758,stl,True,False,0.9612,True,2,False,0.0,economic_shock,crisis_2022
+2022-11-01,"CPI (raw IMF, diagnostic)",macro,303.0037,,-0.6469,0.0499,,7.1297,stl,True,False,0.9186,True,2,False,0.0,economic_shock,crisis_2022
+2024-01-01,"CPI (raw IMF, diagnostic)",macro,325.2411,,2.9261,-0.2328,,5.6953,stl,True,False,0.7943,True,2,False,0.2353,economic_shock,vat_2024
+2024-02-01,"CPI (raw IMF, diagnostic)",macro,324.4847,,-0.2328,-2.1202,,6.0493,stl,True,False,0.7447,False,1,False,0.0,economic_shock,vat_2024
+2024-03-01,"CPI (raw IMF, diagnostic)",macro,317.6773,,-2.1202,-0.8608,,3.9484,stl,True,False,0.9007,False,1,False,0.0,economic_shock,vat_2024
+2024-09-01,"CPI (raw IMF, diagnostic)",macro,288.7838,,-6.686,-0.5252,,-6.2844,stl,True,True,0.9823,True,3,False,0.0,data_artifact,cpi_switch_2024_09
+2024-10-01,"CPI (raw IMF, diagnostic)",macro,287.2711,,-0.5252,-0.2636,,-5.9123,stl,True,False,0.9716,True,2,False,0.0,data_artifact,cpi_switch_2024_09
+2024-11-01,"CPI (raw IMF, diagnostic)",macro,286.5147,,-0.2636,1.207,,-5.7161,stl,True,False,0.922,True,2,False,0.0,data_artifact,cpi_switch_2024_09
+2024-12-01,"CPI (raw IMF, diagnostic)",macro,289.994,,1.207,0.4684,,-5.2106,stl,True,False,0.6986,True,2,False,0.0,data_artifact,cpi_switch_2024_09
 2003-10-01,LKR/USD,macro,94.5595,,-0.7636,1.5229,,-3.8828,rolling_median,True,False,,True,2,False,0.0,unexplained,
 2005-01-01,LKR/USD,macro,98.9288,,-5.716,0.3469,,-1.4949,rolling_median,False,True,0.9815,True,2,False,0.0,unexplained,
 2009-04-01,LKR/USD,macro,117.3068,,2.611,-0.5426,,4.3199,rolling_median,True,False,0.8529,False,1,False,0.0,unexplained,
@@ -155,7 +155,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-08-01,Lentils,staple,257.13,cbsl_scaled,0.1635,2.3788,,-16.5621,rolling_median,True,False,0.1051,False,1,False,0.0,unexplained,
 2026-09-01,Lentils,staple,263.32,cbsl_scaled,2.3788,2.3866,,-3.5234,rolling_median,True,False,0.0455,False,1,True,0.0,unexplained,
 2026-10-01,Lentils,staple,269.68,cbsl_scaled,2.3866,0.1741,,9.5464,rolling_median,True,False,0.071,False,1,True,0.0,unexplained,
-2026-11-01,Lentils,staple,270.15,cbsl_scaled,0.1741,,,5.4697,rolling_median,True,False,0.0455,False,1,True,0.3333,economic_shock,broad: 33% of series flagged
+2026-11-01,Lentils,staple,270.15,cbsl_scaled,0.1741,,,5.4697,rolling_median,True,False,0.0455,False,1,True,0.3125,economic_shock,broad: 31% of series flagged
 2020-01-01,Onions (imported),staple,118.9,wfp,,20.1137,,-4.761,rolling_median,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Onions (imported),staple,145.39,wfp,20.1137,7.3253,,5.6171,rolling_median,True,False,,False,1,True,0.5385,economic_shock,covid
 2020-03-01,Onions (imported),staple,156.44,wfp,7.3253,,,9.3501,rolling_median,True,False,,False,1,True,0.3077,economic_shock,covid
@@ -174,7 +174,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2024-04-01,Onions (imported),staple,606.0,wfp,12.3455,-87.349,2.1197,14.8885,rolling_median,True,False,0.8603,False,1,False,0.0,unexplained,same-direction move in CBSL
 2024-11-01,Onions (imported),staple,343.08,wfp,17.7924,-15.3024,15.5682,8.4066,rolling_median,True,False,0.2868,True,2,False,0.0,unexplained,same-direction move in CBSL
 2025-12-01,Onions (imported),staple,232.05,cbsl_scaled,20.3039,-12.0145,,4.6351,rolling_median,True,False,0.7992,False,1,False,0.0,unexplained,
-2026-11-01,Onions (imported),staple,348.61,cbsl_scaled,10.8805,,,3.6176,rolling_median,True,False,0.4318,False,1,True,0.3333,economic_shock,broad: 33% of series flagged
+2026-11-01,Onions (imported),staple,348.61,cbsl_scaled,10.8805,,,3.6176,rolling_median,True,False,0.4318,False,1,True,0.3125,economic_shock,broad: 31% of series flagged
 2007-07-01,Rice (white),staple,36.36,wfp,1.6639,2.0148,,-8.6755,stl,True,False,,False,1,False,0.0,unexplained,
 2007-08-01,Rice (white),staple,37.1,wfp,2.0148,1.4185,,-7.6538,stl,True,False,,False,1,False,0.0,unexplained,
 2007-09-01,Rice (white),staple,37.63,wfp,1.4185,0.6622,,-7.7153,stl,True,False,,False,1,False,0.0,economic_shock,global_2008
@@ -223,7 +223,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2026-06-01,Sugar (CBSL),staple,231.119,,3.1783,-3.7802,,3.6457,rolling_median,True,False,0.392,False,1,False,0.0,unexplained,
 2026-07-01,Sugar (CBSL),staple,222.5455,,-3.7802,3.5234,,-9.2545,rolling_median,True,False,0.3011,False,1,False,0.2857,economic_shock,broad: 29% of series flagged
 2026-09-01,Sugar (CBSL),staple,241.3864,,4.6034,0.2821,,5.7084,rolling_median,True,False,0.3778,False,1,True,0.0,unexplained,
-2026-11-01,Sugar (CBSL),staple,255.0526,,5.225,,,14.0946,rolling_median,True,False,0.3949,False,1,True,0.3333,economic_shock,broad: 33% of series flagged
+2026-11-01,Sugar (CBSL),staple,255.0526,,5.225,,,14.0946,rolling_median,True,False,0.3949,False,1,True,0.3125,economic_shock,broad: 31% of series flagged
 2004-11-01,Wheat flour,staple,39.6,,34.1282,54.0679,,30.2266,rolling_median,True,False,,False,1,False,0.0,unexplained,
 2004-12-01,Wheat flour,staple,68.0,,54.0679,-66.0168,,72.9384,rolling_median,True,False,,False,1,False,0.0,possible_data_artifact,isolated spike +54 then -66 (100×log) in a normally smooth series
 2005-01-01,Wheat flour,staple,35.14,,-66.0168,-18.2777,,6.9216,rolling_median,True,False,,True,2,False,0.0,unexplained,
@@ -256,7 +256,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2023-03-01,Cabbage,vegetable,160.74,wfp,120.8587,50.7985,14.7992,-4.7352,stl,True,False,,True,2,False,0.4375,possible_data_artifact,CBSL moved +15 vs +121 (100×log)
 2025-05-01,Cabbage,vegetable,524.5,wfp,22.2191,-8.0898,31.7371,3.5177,stl,True,False,0.5738,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
 2026-10-01,Cabbage,vegetable,529.13,cbsl_scaled,38.3243,44.2014,,6.7605,stl,True,False,0.8523,False,1,True,0.0,seasonal_or_unverified,veg_nov_2026
-2026-11-01,Cabbage,vegetable,823.24,cbsl_scaled,44.2014,,,8.8665,stl,True,False,0.9517,False,1,True,0.3333,seasonal_or_unverified,veg_nov_2026
+2026-11-01,Cabbage,vegetable,823.24,cbsl_scaled,44.2014,,,8.8665,stl,True,False,0.9517,False,1,True,0.3125,seasonal_or_unverified,veg_nov_2026
 2020-01-01,Carrots,vegetable,397.52,wfp,,-36.8074,,9.6901,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Carrots,vegetable,275.11,wfp,-36.8074,-46.1685,,8.4935,stl,True,False,,False,1,True,0.5385,economic_shock,covid
 2023-02-01,Carrots,vegetable,97.0,wfp,-120.1392,74.0119,-23.306,-11.4629,stl,True,False,,False,1,False,0.4167,possible_data_artifact,CBSL moved -23 vs -120 (100×log)
@@ -266,7 +266,7 @@ date,series,group,price,source,r1,next_r1,alt_r1,stl_z,stl_method,stl_flag,if_fl
 2025-05-01,Carrots,vegetable,942.5,wfp,49.6325,-37.4645,45.8338,6.6812,stl,True,False,0.9221,False,1,False,0.3077,economic_shock,broad: 31% of series flagged
 2026-02-01,Carrots,vegetable,388.5,cbsl_scaled,-25.2275,6.9209,,-7.2399,stl,True,False,0.6761,False,1,False,0.3077,economic_shock,ditwah
 2026-10-01,Carrots,vegetable,386.67,cbsl_scaled,15.9085,66.6334,,5.9662,stl,True,False,0.3494,False,1,True,0.0,seasonal_or_unverified,veg_nov_2026
-2026-11-01,Carrots,vegetable,752.88,cbsl_scaled,66.6334,,,9.0938,stl,True,False,0.9403,False,1,True,0.3333,seasonal_or_unverified,veg_nov_2026
+2026-11-01,Carrots,vegetable,752.88,cbsl_scaled,66.6334,,,9.0938,stl,True,False,0.9403,False,1,True,0.3125,seasonal_or_unverified,veg_nov_2026
 2020-01-01,Potatoes (local),vegetable,181.94,wfp,,-1.2722,,8.7831,stl,True,False,,False,1,True,0.3846,economic_shock,broad: 38% of series flagged
 2020-02-01,Potatoes (local),vegetable,179.64,wfp,-1.2722,-20.1679,,7.6565,stl,True,False,,False,1,True,0.5385,economic_shock,covid
 2020-05-01,Potatoes (local),vegetable,63.75,wfp,-59.4301,105.2,,-16.5477,stl,True,False,,False,1,False,0.3636,economic_shock,covid

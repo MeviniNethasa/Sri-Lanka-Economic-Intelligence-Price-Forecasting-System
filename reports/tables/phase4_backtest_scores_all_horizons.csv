@@ -4,15 +4,15 @@ Beans,naive,routine,159.0,136.3628,193.6897,23.7257,1.0
 Beans,sarima,routine,159.0,203.245,335.9886,36.6555,1.4905
 Beans,seasonal_naive,routine,159.0,141.7839,183.5569,23.7938,1.0398
 CPI (cleaned),lightgbm,crisis_2022,108.0,16.8083,21.4978,9.7676,1.1176
-CPI (cleaned),lightgbm,routine,1071.0,1.9816,3.257,1.7486,1.0082
+CPI (cleaned),lightgbm,routine,1089.0,2.0058,3.2778,1.7468,1.0032
 CPI (cleaned),naive,crisis_2022,108.0,15.0398,22.6743,9.0358,1.0
-CPI (cleaned),naive,routine,1071.0,1.9656,2.8327,1.8256,1.0
+CPI (cleaned),naive,routine,1089.0,1.9994,2.8898,1.827,1.0
 CPI (cleaned),sarima,crisis_2022,108.0,12.6269,18.1634,7.4559,0.8396
-CPI (cleaned),sarima,routine,1071.0,2.4641,3.8433,2.1913,1.2536
+CPI (cleaned),sarima,routine,1089.0,2.4908,3.8704,2.1872,1.2458
 CPI (cleaned),sarimax,crisis_2022,108.0,12.688,19.9802,7.6636,0.8436
-CPI (cleaned),sarimax,routine,1071.0,1.973,2.8925,1.8095,1.0038
+CPI (cleaned),sarimax,routine,1089.0,1.9825,2.9111,1.7996,0.9916
 CPI (cleaned),seasonal_naive,crisis_2022,108.0,52.5983,56.8925,29.7245,3.4973
-CPI (cleaned),seasonal_naive,routine,1071.0,4.527,5.24,4.5709,2.3032
+CPI (cleaned),seasonal_naive,routine,1089.0,4.726,5.6181,4.6256,2.3638
 Cabbage,lightgbm,routine,159.0,104.4388,150.249,29.4938,0.899
 Cabbage,naive,routine,159.0,116.1781,158.62,32.9879,1.0
 Cabbage,sarima,routine,159.0,142.0844,190.0884,42.4669,1.223
