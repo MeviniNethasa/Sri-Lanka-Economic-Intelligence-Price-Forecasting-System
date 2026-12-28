@@ -17,30 +17,30 @@ CPI (cleaned),sarima,2026-11-01,3,2027-02-01,217.7504,208.3297,227.597,203.5088,
 CPI (cleaned),sarima,2026-11-01,4,2027-03-01,219.9707,208.0211,232.6068,201.9604,239.5871,sarimax,False
 CPI (cleaned),sarima,2026-11-01,5,2027-04-01,222.2402,207.9921,237.4645,200.8231,245.9414,sarimax,False
 CPI (cleaned),sarima,2026-11-01,6,2027-05-01,224.5511,208.1927,242.1948,200.0212,252.0893,sarimax,False
-CPI (cleaned),sarimax,2026-11-01,1,2026-12-01,212.5483,208.9471,216.2116,207.0655,218.1763,sarimax,True
-CPI (cleaned),sarimax,2026-11-01,2,2027-01-01,213.1575,206.4684,220.0634,203.0127,223.8092,sarimax,True
-CPI (cleaned),sarimax,2026-11-01,3,2027-02-01,213.5088,203.9953,223.4658,199.132,228.9234,sarimax,True
-CPI (cleaned),sarimax,2026-11-01,4,2027-03-01,213.7111,201.6735,226.4671,195.5781,233.5252,sarimax,True
-CPI (cleaned),sarimax,2026-11-01,5,2027-04-01,213.8275,199.5404,229.1377,192.3678,237.6812,sarimax,True
-CPI (cleaned),sarimax,2026-11-01,6,2027-05-01,213.8946,197.5915,231.5428,189.4704,241.4672,sarimax,True
-LKR/USD,naive,2026-11-01,1,2026-12-01,332.5227,,,,,naive,True
-LKR/USD,naive,2026-11-01,2,2027-01-01,332.5227,,,,,naive,True
-LKR/USD,naive,2026-11-01,3,2027-02-01,332.5227,,,,,naive,True
-LKR/USD,naive,2026-11-01,4,2027-03-01,332.5227,,,,,naive,True
-LKR/USD,naive,2026-11-01,5,2027-04-01,332.5227,,,,,naive,True
-LKR/USD,naive,2026-11-01,6,2027-05-01,332.5227,,,,,naive,True
+CPI (cleaned),sarimax,2026-11-01,1,2026-12-01,212.5498,208.9481,216.2136,207.0663,218.1785,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,2,2027-01-01,213.1569,206.4674,220.0632,203.0116,223.8092,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,3,2027-02-01,213.5069,203.9935,223.4639,199.1302,228.9215,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,4,2027-03-01,213.7084,201.6713,226.4639,195.5762,233.5216,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,5,2027-04-01,213.8244,199.5383,229.1333,192.3662,237.6762,sarimax,True
+CPI (cleaned),sarimax,2026-11-01,6,2027-05-01,213.8911,197.5896,231.5375,189.4693,241.4608,sarimax,True
+LKR/USD,naive,2026-11-01,1,2026-12-01,332.5632,,,,,naive,True
+LKR/USD,naive,2026-11-01,2,2027-01-01,332.5632,,,,,naive,True
+LKR/USD,naive,2026-11-01,3,2027-02-01,332.5632,,,,,naive,True
+LKR/USD,naive,2026-11-01,4,2027-03-01,332.5632,,,,,naive,True
+LKR/USD,naive,2026-11-01,5,2027-04-01,332.5632,,,,,naive,True
+LKR/USD,naive,2026-11-01,6,2027-05-01,332.5632,,,,,naive,True
 LKR/USD,seasonal_naive,2026-11-01,1,2026-12-01,309.1045,,,,,naive,False
 LKR/USD,seasonal_naive,2026-11-01,2,2027-01-01,309.4585,,,,,naive,False
 LKR/USD,seasonal_naive,2026-11-01,3,2027-02-01,309.2937,,,,,naive,False
 LKR/USD,seasonal_naive,2026-11-01,4,2027-03-01,311.7786,,,,,naive,False
 LKR/USD,seasonal_naive,2026-11-01,5,2027-04-01,316.2377,,,,,naive,False
 LKR/USD,seasonal_naive,2026-11-01,6,2027-05-01,325.67,,,,,naive,False
-LKR/USD,sarima,2026-11-01,1,2026-12-01,334.2966,326.1707,342.6249,321.9494,347.1173,naive,False
-LKR/USD,sarima,2026-11-01,2,2027-01-01,336.446,321.4927,352.0947,313.8479,360.6712,naive,False
-LKR/USD,sarima,2026-11-01,3,2027-02-01,338.8168,317.6504,361.3936,306.9863,373.9478,naive,False
-LKR/USD,sarima,2026-11-01,4,2027-03-01,341.3238,314.5848,370.3357,301.2886,386.6789,naive,False
-LKR/USD,sarima,2026-11-01,5,2027-04-01,343.9197,312.1656,378.9039,296.5606,398.8417,naive,False
-LKR/USD,sarima,2026-11-01,6,2027-05-01,346.5782,310.2664,387.1398,292.6104,410.4995,naive,False
+LKR/USD,sarima,2026-11-01,1,2026-12-01,334.3603,326.2329,342.6901,322.0108,347.1834,naive,False
+LKR/USD,sarima,2026-11-01,2,2027-01-01,336.5233,321.5666,352.1755,313.9201,360.7539,naive,False
+LKR/USD,sarima,2026-11-01,3,2027-02-01,338.9024,317.7308,361.4848,307.064,374.0421,naive,False
+LKR/USD,sarima,2026-11-01,4,2027-03-01,341.4149,314.6688,370.4343,301.3691,386.7818,naive,False
+LKR/USD,sarima,2026-11-01,5,2027-04-01,344.0145,312.2518,379.0081,296.6426,398.9514,naive,False
+LKR/USD,sarima,2026-11-01,6,2027-05-01,346.6759,310.354,387.2487,292.6932,410.6149,naive,False
 Rice (white),naive,2026-11-01,1,2026-12-01,242.96,,,,,naive,True
 Rice (white),naive,2026-11-01,2,2027-01-01,242.96,,,,,naive,True
 Rice (white),naive,2026-11-01,3,2027-02-01,242.96,,,,,naive,True
@@ -167,12 +167,12 @@ Onions (imported),sarima,2026-11-01,3,2027-02-01,386.1009,252.9984,589.2286,202.
 Onions (imported),sarima,2026-11-01,4,2027-03-01,398.5941,244.6513,649.403,188.9427,840.8751,naive,False
 Onions (imported),sarima,2026-11-01,5,2027-04-01,406.821,235.7212,702.1147,176.5778,937.283,naive,False
 Onions (imported),sarima,2026-11-01,6,2027-05-01,434.5398,239.0033,790.0511,174.1672,1084.1582,naive,False
-Onions (imported),sarimax,2026-11-01,1,2026-12-01,372.3268,294.208,471.1881,259.7263,533.7437,naive,False
-Onions (imported),sarimax,2026-11-01,2,2027-01-01,360.4711,248.8233,522.2158,204.4907,635.4296,naive,False
-Onions (imported),sarimax,2026-11-01,3,2027-02-01,359.9746,225.3598,574.9991,175.8755,736.7806,naive,False
-Onions (imported),sarimax,2026-11-01,4,2027-03-01,360.5743,208.2644,624.2731,155.7486,834.767,naive,False
-Onions (imported),sarimax,2026-11-01,5,2027-04-01,353.4406,190.3122,656.3965,137.1343,910.9336,naive,False
-Onions (imported),sarimax,2026-11-01,6,2027-05-01,366.883,185.4923,725.6535,129.2784,1041.1877,naive,False
+Onions (imported),sarimax,2026-11-01,1,2026-12-01,372.4566,294.3105,471.3523,259.8169,533.9297,naive,False
+Onions (imported),sarimax,2026-11-01,2,2027-01-01,360.5968,248.91,522.3978,204.562,635.6511,naive,False
+Onions (imported),sarimax,2026-11-01,3,2027-02-01,360.1,225.4383,575.1995,175.9368,737.0374,naive,False
+Onions (imported),sarimax,2026-11-01,4,2027-03-01,360.7,208.3369,624.4906,155.8029,835.0579,naive,False
+Onions (imported),sarimax,2026-11-01,5,2027-04-01,353.5638,190.3785,656.6253,137.1821,911.2511,naive,False
+Onions (imported),sarimax,2026-11-01,6,2027-05-01,367.0108,185.5569,725.9064,129.3235,1041.5506,naive,False
 Lentils,naive,2026-11-01,1,2026-12-01,270.15,,,,,lightgbm,False
 Lentils,naive,2026-11-01,2,2027-01-01,270.15,,,,,lightgbm,False
 Lentils,naive,2026-11-01,3,2027-02-01,270.15,,,,,lightgbm,False
@@ -191,12 +191,12 @@ Lentils,sarima,2026-11-01,3,2027-02-01,265.6326,246.6354,286.0931,237.1351,297.5
 Lentils,sarima,2026-11-01,4,2027-03-01,269.7665,247.7352,293.7571,236.8105,307.309,lightgbm,False
 Lentils,sarima,2026-11-01,5,2027-04-01,275.6823,250.7168,303.1338,238.4296,318.7556,lightgbm,False
 Lentils,sarima,2026-11-01,6,2027-05-01,265.5232,239.3572,294.5497,226.5663,311.1786,lightgbm,False
-Lentils,sarimax,2026-11-01,1,2026-12-01,270.497,254.1464,287.8994,245.895,297.5605,lightgbm,False
-Lentils,sarimax,2026-11-01,2,2027-01-01,270.3987,248.3871,294.361,237.4698,307.8938,lightgbm,False
-Lentils,sarimax,2026-11-01,3,2027-02-01,270.4528,243.7139,300.1254,230.6465,317.1291,lightgbm,False
-Lentils,sarimax,2026-11-01,4,2027-03-01,270.423,239.9487,304.7678,225.2323,324.6808,lightgbm,False
-Lentils,sarimax,2026-11-01,5,2027-04-01,270.4394,236.6208,309.0915,220.4655,331.7412,lightgbm,False
-Lentils,sarimax,2026-11-01,6,2027-05-01,270.4304,233.6709,312.9727,216.2796,338.1391,lightgbm,False
+Lentils,sarimax,2026-11-01,1,2026-12-01,270.5031,254.1522,287.9059,245.9005,297.5672,lightgbm,False
+Lentils,sarimax,2026-11-01,2,2027-01-01,270.4048,248.3927,294.3676,237.4751,307.9008,lightgbm,False
+Lentils,sarimax,2026-11-01,3,2027-02-01,270.4589,243.7194,300.1321,230.6517,317.1362,lightgbm,False
+Lentils,sarimax,2026-11-01,4,2027-03-01,270.4291,239.9541,304.7746,225.2374,324.6881,lightgbm,False
+Lentils,sarimax,2026-11-01,5,2027-04-01,270.4455,236.6262,309.0984,220.4704,331.7487,lightgbm,False
+Lentils,sarimax,2026-11-01,6,2027-05-01,270.4365,233.6761,312.9798,216.2845,338.1467,lightgbm,False
 Potatoes (local),naive,2026-11-01,1,2026-12-01,421.69,,,,,seasonal_naive,False
 Potatoes (local),naive,2026-11-01,2,2027-01-01,421.69,,,,,seasonal_naive,False
 Potatoes (local),naive,2026-11-01,3,2027-02-01,421.69,,,,,seasonal_naive,False
@@ -233,30 +233,30 @@ Sugar (CBSL),sarima,2026-11-01,3,2027-02-01,257.3272,236.7981,279.636,226.6022,2
 Sugar (CBSL),sarima,2026-11-01,4,2027-03-01,258.1217,234.4937,284.1304,222.8744,298.9433,sarimax,False
 Sugar (CBSL),sarima,2026-11-01,5,2027-04-01,258.9346,232.5818,288.2734,219.7351,305.1271,sarimax,False
 Sugar (CBSL),sarima,2026-11-01,6,2027-05-01,259.7661,230.9505,292.177,217.0139,310.9407,sarimax,False
-Sugar (CBSL),sarimax,2026-11-01,1,2026-12-01,249.9846,238.919,261.5626,233.261,267.9072,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,2,2027-01-01,249.9846,234.4803,266.514,226.6659,275.7022,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,3,2027-02-01,249.9846,231.1303,270.3769,221.7321,281.8369,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,4,2027-03-01,249.9846,228.3433,273.6769,217.6562,287.1147,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,5,2027-04-01,249.9846,225.9158,276.6176,214.1274,291.8463,sarimax,True
-Sugar (CBSL),sarimax,2026-11-01,6,2027-05-01,249.9846,223.7434,279.3033,210.9863,296.1911,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,1,2026-12-01,249.9883,238.9226,261.5665,233.2644,267.9111,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,2,2027-01-01,249.9883,234.4837,266.518,226.6693,275.7062,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,3,2027-02-01,249.9883,231.1337,270.3809,221.7354,281.8411,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,4,2027-03-01,249.9883,228.3467,273.6809,217.6594,287.1189,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,5,2027-04-01,249.9883,225.9192,276.6216,214.1305,291.8506,sarimax,True
+Sugar (CBSL),sarimax,2026-11-01,6,2027-05-01,249.9883,223.7467,279.3075,210.9895,296.1955,sarimax,True
 CPI (cleaned),lightgbm,2026-11-01,1,2026-12-01,212.6287,,,,,sarimax,False
 CPI (cleaned),lightgbm,2026-11-01,2,2027-01-01,214.5741,,,,,sarimax,False
-CPI (cleaned),lightgbm,2026-11-01,3,2027-02-01,215.6186,,,,,sarimax,False
-CPI (cleaned),lightgbm,2026-11-01,4,2027-03-01,215.7714,,,,,sarimax,False
-CPI (cleaned),lightgbm,2026-11-01,5,2027-04-01,218.348,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,3,2027-02-01,215.7639,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,4,2027-03-01,216.3567,,,,,sarimax,False
+CPI (cleaned),lightgbm,2026-11-01,5,2027-04-01,218.4497,,,,,sarimax,False
 CPI (cleaned),lightgbm,2026-11-01,6,2027-05-01,219.3781,,,,,sarimax,False
-LKR/USD,lightgbm,2026-11-01,1,2026-12-01,333.0557,,,,,naive,False
-LKR/USD,lightgbm,2026-11-01,2,2027-01-01,331.8422,,,,,naive,False
-LKR/USD,lightgbm,2026-11-01,3,2027-02-01,334.6209,,,,,naive,False
-LKR/USD,lightgbm,2026-11-01,4,2027-03-01,343.083,,,,,naive,False
-LKR/USD,lightgbm,2026-11-01,5,2027-04-01,346.5487,,,,,naive,False
-LKR/USD,lightgbm,2026-11-01,6,2027-05-01,347.6962,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,1,2026-12-01,333.11,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,2,2027-01-01,331.6493,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,3,2027-02-01,334.6628,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,4,2027-03-01,343.6447,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,5,2027-04-01,345.6888,,,,,naive,False
+LKR/USD,lightgbm,2026-11-01,6,2027-05-01,347.9939,,,,,naive,False
 Rice (white),lightgbm,2026-11-01,1,2026-12-01,244.7558,,,,,naive,False
 Rice (white),lightgbm,2026-11-01,2,2027-01-01,248.2951,,,,,naive,False
 Rice (white),lightgbm,2026-11-01,3,2027-02-01,244.6756,,,,,naive,False
 Rice (white),lightgbm,2026-11-01,4,2027-03-01,243.8129,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,5,2027-04-01,236.9563,,,,,naive,False
-Rice (white),lightgbm,2026-11-01,6,2027-05-01,236.0728,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,5,2027-04-01,237.1755,,,,,naive,False
+Rice (white),lightgbm,2026-11-01,6,2027-05-01,236.9398,,,,,naive,False
 Coconut,lightgbm,2026-11-01,1,2026-12-01,144.0448,,,,,naive,False
 Beans,lightgbm,2026-11-01,1,2026-12-01,670.0935,,,,,naive,False
 Carrots,lightgbm,2026-11-01,1,2026-12-01,814.8488,,,,,lightgbm,True
